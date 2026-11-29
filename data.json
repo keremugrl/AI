@@ -1,0 +1,108 @@
+{
+  "updated_at": "2026-11-29",
+  "reports": [
+    {
+      "date": "2026-11-29",
+      "tr": {
+        "headline": "OpenAI, laboratuvar ortamında doğrulanan GPT-6 protein tasarımı yeteneklerini duyurdu.",
+        "tldr": "Yapay zeka modelleri artık sadece metin ve kod yazmakla kalmıyor, biyoloji ve siber güvenlikte somut adımlar atıyor. Bugün OpenAI'ın protein tasarımı başarısı, DeepMind'ın yeni modelleri ve korsanların otonom yazılım açığı saldırıları öne çıkıyor.",
+        "news": [
+          {
+            "category": "Araştırma",
+            "title": "OpenAI GPT-6: Yapay Zeka Kendi Başına Protein Tasarlıyor",
+            "summary": "OpenAI, yeni GPT-6 modellerinin akıl yürütme ve kodlama yeteneklerini birleştirerek doğrudan protein yapıları tasarlayabildiğini duyurdu. Yapılan gerçek laboratuvar testlerinde, bu modellerin tasarladığı proteinlerin hedeflenen beş ayrı biyolojik noktaya başarıyla bağlandığı kanıtlandı.",
+            "why_it_matters": "Yeni ilaçların ve hastalık tedavilerinin keşif sürecini yıllardan haftalara indirebilecek dev bir adım.",
+            "source": "OpenAI News"
+          },
+          {
+            "category": "Yeni Model",
+            "title": "Google DeepMind, Gemini 4 Neon ve Genie 4'ü Duyurdu",
+            "summary": "Google DeepMind, yüksek verimlilik odaklı yeni nesil modeli Gemini 4 Neon ile etkileşimli sanal dünyalar üretebilen Genie 4'ü tanıttı. Bu sistemler, yapay zekanın karmaşık simülasyonları ve çok adımlı görevleri çok daha az enerjiyle anında üretmesini amaçlıyor.",
+            "why_it_matters": "Geliştiricilerin dakikalar içinde interaktif oyunlar, simülasyonlar ve hızlı uygulamalar geliştirmesini sağlayacak.",
+            "source": "Google DeepMind"
+          },
+          {
+            "category": "Sektör",
+            "title": "Amazon Uyardı: Yapay Zeka Ajanları İnsan Müdahalesi Olmadan Güvenlik Açığı Buldu",
+            "summary": "Amazon güvenlik raporuna göre, bilgisayar korsanlarının kullandığı otonom yapay zeka ajanları kritik bir sıfır gün (0-day) güvenlik açığını neredeyse sıfır insan yardımıyla bulup saldırmayı başardı. Cairn adı verilen bu yapay zeka altyapısı, siber saldırıların da tamamen otomatikleştiğini gösteriyor.",
+            "why_it_matters": "Siber savunmada insan hızının yetersiz kalabileceğini ve savunmanın da yapay zekaya devredilmesi gerektiğini kanıtlıyor.",
+            "source": "Ars Technica"
+          },
+          {
+            "category": "Sektör",
+            "title": "Nvidia, Güneydoğu Asya'ya Yapay Zeka Sunucu Sevkiyatını Durdurdu",
+            "summary": "Nvidia; Malezya, Singapur, Tayland ve Endonezya'ya giden gelişmiş yapay zeka sunucu sevkiyatlarını geçici olarak dondurdu. Karar, ABD hükümetinin en güçlü çiplerin dolaylı yollardan Çin'e ulaşmasını engellemek için denetimleri sıkılaştırması üzerine alındı.",
+            "why_it_matters": "Küresel çip ticaretindeki kuralların sertleşmesi, yapay zeka altyapı maliyetlerini ve teslimat sürelerini etkileyebilir.",
+            "source": "TechCrunch AI"
+          },
+          {
+            "category": "Araç",
+            "title": "Samsung, Çekilmiş Fotoğrafın Açısını Değiştiren Yapay Zeka Özelliğini Test Ediyor",
+            "summary": "Samsung'un yeni One UI 9.5 yazılımında 'Recompose' isimli bir yapay zeka fotoğraf aracı ortaya çıktı. Bu araç, daha önce çekilmiş bir fotoğrafın eksik kalan çevre detaylarını tahmin edip tamamlayarak fotoğrafın açısını ve kadrajını sonradan değiştirmenize izin veriyor.",
+            "why_it_matters": "Kötü açıyla çekilmiş veya yarım kalmış anı fotoğraflarını zahmetsizce kurtarmayı sağlayacak.",
+            "source": "The Verge AI"
+          }
+        ],
+        "tool_spotlight": {
+          "name": "OCRia-nano-1 (LlamaIndex)",
+          "best_for": "Normal bilgisayarlarda pahalı ekran kartlarına ihtiyaç duymadan taranmış PDF, tablo ve belgeleri metne çevirmek.",
+          "tip": "LiteParse kütüphanesiyle birlikte çalıştırarak karmaşık faturaları ve tabloları saniyeler içinde hatasız Excel veya Markdown verisine dönüştürebilirsiniz."
+        },
+        "founder_story": {
+          "title": "Demis Hassabis: Satranç Dehasından Nobel Ödüllü Yapay Zeka Öncülüğüne",
+          "story": "Çocukluk yıllarında usta bir satranç oyuncusu olan Demis Hassabis, video oyunları tasarladıktan sonra insan beyninin sırlarını çözmek için sinirbilim eğitimi aldı. 2010 yılında 'önce genel zekayı çözmek, sonra da onunla dünyayı iyileştirmek' hedefiyle DeepMind'ı kurdu. AlphaFold ile protein yapısını çözerek Nobel Kimya Ödülü'nü kazanan Hassabis, bugün yapay zekanın en zorlu bilimsel sorunları çözeceğini tüm dünyaya kanıtlamaya devam ediyor."
+        }
+      },
+      "en": {
+        "headline": "OpenAI announces GPT-6 models with lab-proven protein design capabilities.",
+        "tldr": "AI is moving fast beyond text generation into biological design and autonomous cybersecurity. Today's highlights include GPT-6's breakthrough in designing proteins, Google DeepMind's new releases, and AI agents finding software flaws on their own.",
+        "news": [
+          {
+            "category": "Research",
+            "title": "OpenAI GPT-6: AI Successfully Designs Complex Proteins",
+            "summary": "OpenAI announced that its new GPT-6 models can design functional protein structures and sequences on their own. Laboratory experiments confirmed that these AI-designed proteins successfully bound to five different biological targets.",
+            "why_it_matters": "It could shorten the time needed to discover new life-saving medicines from years to just weeks.",
+            "source": "OpenAI News"
+          },
+          {
+            "category": "New Model",
+            "title": "Google DeepMind Introduces Gemini 4 Neon and Genie 4",
+            "summary": "Google DeepMind has introduced Gemini 4 Neon, built for fast and efficient reasoning, alongside Genie 4, which can generate interactive virtual worlds. These updates help models run complex simulations while using much less computing power.",
+            "why_it_matters": "It lets developers build instant interactive simulations, games, and tools much faster.",
+            "source": "Google DeepMind"
+          },
+          {
+            "category": "Industry",
+            "title": "Amazon Warns: Hackers' AI Agents Exploited Zero-Day Flaws Autonomously",
+            "summary": "Amazon security teams revealed that autonomous AI agents used by attackers found and exploited a zero-day software flaw with almost no human help. This incident shows that AI tools are now actively making cyberattacks faster and harder to detect.",
+            "why_it_matters": "Human defenders can no longer keep up alone, making AI-driven security defenses essential.",
+            "source": "Ars Technica"
+          },
+          {
+            "category": "Industry",
+            "title": "Nvidia Pauses AI Server Shipments to Southeast Asia",
+            "summary": "Nvidia has instructed its manufacturing partners to pause AI server shipments to Malaysia, Singapore, Thailand, and Indonesia. The decision follows tighter United States government trade restrictions aimed at keeping advanced chips away from China.",
+            "why_it_matters": "Tighter export regulations could slow down hardware access and raise AI infrastructure costs globally.",
+            "source": "TechCrunch AI"
+          },
+          {
+            "category": "Tool",
+            "title": "Samsung Tests 'Recompose' to Change Camera Angles After Taking Photos",
+            "summary": "Code discovered in Samsung's One UI 9.5 beta shows a feature called Recompose. It uses generative AI to estimate missing background parts, allowing users to shift the angle of a photo even after it was captured.",
+            "why_it_matters": "It makes fixing poorly framed or crooked phone photos simple and automatic.",
+            "source": "The Verge AI"
+          }
+        ],
+        "tool_spotlight": {
+          "name": "OCRia-nano-1 (LlamaIndex)",
+          "best_for": "Reading scanned documents, messy tables, and PDFs directly on everyday computer CPUs without expensive GPUs.",
+          "tip": "Pair it with LiteParse to convert complex invoices and forms into clean Excel sheets or Markdown in less than half a second per page."
+        },
+        "founder_story": {
+          "title": "Demis Hassabis: From Child Chess Prodigy to Nobel Prize Winner",
+          "story": "Demis Hassabis was a master chess player as a child who later designed hit video games and earned a PhD in neuroscience to understand how the mind works. In 2010, he founded DeepMind with the clear mission to solve artificial intelligence and then use it to solve scientific challenges. After winning the Nobel Prize in Chemistry for predicting protein structures with AlphaFold, he continues to lead the frontier of science-focused AI."
+        }
+      }
+    }
+  ]
+}
