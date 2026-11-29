@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI PULSE — Günlük Yapay Zeka Özeti</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #050816;
+      --card: rgba(15, 23, 42, 0.65);
+      --border: rgba(148, 163, 184, 0.16);
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent1: #6366f1;
+      --accent2: #06b6d4;
+      --accent3: #a855f7;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      overflow-x: hidden;
+      line-height: 1.6;
+    }
+
+    /* Hareketli Arka Plan Işıkları */
+    .bg-orbs {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      overflow: hidden;
+      pointer-events: none;
+    }
+    .orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(110px);
+      opacity: 0.35;
+      animation: float 16s ease-in-out infinite;
+    }
+    .orb-1 { width: 420px; height: 420px; background: var(--accent1); top: -100px; left: -100px; }
+    .orb-2 { width: 380px; height: 380px; background: var(--accent2); bottom: -80px; right: -80px; animation-delay: -5s; }
+    .orb-3 { width: 300px; height: 300px; background: var(--accent3); top: 40%; left: 55%; animation-delay: -10s; }
+
+    .bg-grid {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      background-image: radial-gradient(rgba(255,255,255,0.06) 1px, transparent 1px);
+      background-size: 28px 28px;
+      pointer-events: none;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translate(0, 0) scale(1); }
+      33% { transform: translate(40px, -30px) scale(1.08); }
+      66% { transform: translate(-30px, 40px) scale(0.95); }
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(24px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes pulseDot {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.6); opacity: 0.4; }
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 24px 20px 80px;
+    }
+
+    /* Üst Menü */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+      padding: 14px 20px;
+      background: rgba(15, 23, 42, 0.72);
+      backdrop-filter: blur(16px);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      position: sticky;
+      top: 16px;
+      z-index: 50;
+      animation: fadeUp 0.6s ease both;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.35rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      background: linear-gradient(90deg, #fff, #38bdf8, #a855f7);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .live-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: #22c55e;
+      box-shadow: 0 0 12px #22c55e;
+      animation: pulseDot 2s infinite;
+    }
+
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    select, .lang-btn {
+      background: rgba(30, 41, 59, 0.85);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 8px 14px;
+      border-radius: 12px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+
+    .lang-btn:hover, select:hover {
+      border-color: var(--accent2);
+      box-shadow: 0 0 16px rgba(6, 182, 212, 0.25);
+      transform: translateY(-1px);
+    }
+
+    /* Hero Alanı */
+    .hero {
+      margin-top: 28px;
+      padding: 32px;
+      border-radius: 24px;
+      background: linear-gradient(135deg, rgba(99, 102, 241, 0.16), rgba(6, 182, 212, 0.10));
+      backdrop-filter: blur(18px);
+      border: 1px solid rgba(99, 102, 241, 0.3);
+      position: relative;
+      overflow: hidden;
+      animation: fadeUp 0.7s ease 0.1s both;
+    }
+
+    .meta-row {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+
+    .pill {
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid var(--border);
+      color: #cbd5e1;
+    }
+
+    .hero h1 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(1.6rem, 4vw, 2.35rem);
+      line-height: 1.25;
+      margin-bottom: 14px;
+    }
+
+    .hero p {
+      color: #cbd5e1;
+      font-size: 1.02rem;
+      max-width: 760px;
+    }
+
+    .share-bar {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 22px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 18px;
+      border-radius: 12px;
+      border: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-wa { background: #22c55e; color: #052e16; box-shadow: 0 4px 20px rgba(34, 197, 94, 0.3); }
+    .btn-copy { background: rgba(255,255,255,0.1); color: #fff; border: 1px solid var(--border); }
+
+    /* Bölüm Başlıkları */
+    .section-title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.3rem;
+      margin: 36px 0 16px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    /* Haber Kartları */
+    .news-grid {
+      display: grid;
+      gap: 16px;
+    }
+
+    .card {
+      background: var(--card);
+      backdrop-filter: blur(14px);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px;
+      transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+      animation: fadeUp 0.6s ease both;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(6, 182, 212, 0.5);
+      box-shadow: 0 12px 32px rgba(6, 182, 212, 0.14);
+    }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .badge {
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 4px 11px;
+      border-radius: 8px;
+      background: rgba(99, 102, 241, 0.2);
+      color: #a5b4fc;
+      border: 1px solid rgba(99, 102, 241, 0.35);
+    }
+
+    .source { font-size: 0.8rem; color: var(--muted); }
+
+    .card h3 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.18rem;
+      margin-bottom: 10px;
+    }
+
+    .card p { color: #cbd5e1; font-size: 0.96rem; }
+
+    .why-box {
+      margin-top: 14px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(6, 182, 212, 0.08);
+      border-left: 3px solid var(--accent2);
+      font-size: 0.9rem;
+      color: #e2e8f0;
+    }
+
+    /* Alt 2'li Özel Kartlar */
+    .spotlight-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+      margin-top: 28px;
+    }
+
+    .tool-card {
+      background: linear-gradient(145deg, rgba(168, 85, 247, 0.15), rgba(15, 23, 42, 0.8));
+      border-color: rgba(168, 85, 247, 0.35);
+    }
+
+    .founder-card {
+      background: linear-gradient(145deg, rgba(6, 182, 212, 0.15), rgba(15, 23, 42, 0.8));
+      border-color: rgba(6, 182, 212, 0.35);
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 60px 20px;
+      color: var(--muted);
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 50px;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="bg-orbs">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+  <div class="bg-grid"></div>
+
+  <div class="container">
+    <header>
+      <div class="brand">
+        <span class="live-dot"></span>
+        <span>AI PULSE</span>
+      </div>
+      <div class="controls">
+        <select id="dateSelect" aria-label="Tarih seç"></select>
+        <button id="langBtn" class="lang-btn">🌐 EN</button>
+      </div>
+    </header>
+
+    <main id="app">
+      <div class="empty-state">Yükleniyor...</div>
+    </main>
+
+    <footer>
+      AI PULSE • Global yapay zeka gelişmelerinin günlük otomatik özeti
+    </footer>
+  </div>
+
+  <script>
+    let allReports = [];
+    let currentLang = 'tr';
+    let currentIndex = 0;
+
+    const uiText = {
+      tr: {
+        readTime: '⏱️ ~2 dk okuma',
+        topNews: '⚡ Günün Öne Çıkan Gelişmeleri',
+        why: 'Neden önemli?',
+        toolTitle: '🛠️ Günün Yapay Zeka Aracı',
+        bestFor: 'En iyi olduğu alan:',
+        founderTitle: '🚀 Kurucu & Sektör Hikayesi',
+        shareWa: "WhatsApp'ta Paylaş",
+        copy: 'Özeti Kopyala',
+        copied: 'Kopyalandı ✓',
+        noData: 'Henüz ilk rapor oluşturulmadı. GitHub Actions sekmesinden "Run workflow" butonuna basarak ilk raporu hemen üretebilirsin!'
+      },
+      en: {
+        readTime: '⏱️ ~2 min read',
+        topNews: '⚡ Top AI Developments Today',
+        why: 'Why it matters:',
+        toolTitle: '🛠️ AI Tool of the Day',
+        bestFor: 'Best for:',
+        founderTitle: '🚀 Founder & Industry Story',
+        shareWa: 'Share on WhatsApp',
+        copy: 'Copy Summary',
+        copied: 'Copied ✓',
+        noData: 'No report generated yet. Run the workflow in GitHub Actions to generate your first daily brief!'
+      }
+    };
+
+    async function init() {
+      try {
+        const res = await fetch('data.json?t=' + Date.now());
+        if (!res.ok) throw new Error('No data');
+        const data = await res.json();
+        allReports = data.reports || [];
+        if (!allReports.length) throw new Error('Empty');
+
+        const select = document.getElementById('dateSelect');
+        select.innerHTML = allReports.map((r, i) => `<option value="${i}">${r.date}</option>`).join('');
+        select.addEventListener('change', (e) => {
+          currentIndex = Number(e.target.value);
+          render();
+        });
+
+        render();
+      } catch {
+        document.getElementById('app').innerHTML = `<div class="card empty-state">${uiText[currentLang].noData}</div>`;
+      }
+    }
+
+    document.getElementById('langBtn').addEventListener('click', () => {
+      currentLang = currentLang === 'tr' ? 'en' : 'tr';
+      document.getElementById('langBtn').textContent = currentLang === 'tr' ? '🌐 EN' : '🌐 TR';
+      render();
+    });
+
+    function buildShareText(report, r) {
+      const lines = [
+        `⚡ AI PULSE — ${report.date}`,
+        `*${r.headline}*`,
+        '',
+        ...r.news.map((n, i) => `${i + 1}. ${n.title}: ${n.why_it_matters}`),
+        '',
+        `🛠️ ${r.tool_spotlight.name}: ${r.tool_spotlight.best_for}`,
+        `🔗 ${window.location.href}`
+      ];
+      return lines.join('\n');
+    }
+
+    function render() {
+      if (!allReports.length) return;
+      const report = allReports[currentIndex];
+      const r = report[currentLang];
+      const t = uiText[currentLang];
+
+      const newsHtml = r.news.map((item, idx) => `
+        <article class="card" style="animation-delay: ${0.12 + idx * 0.08}s">
+          <div class="card-top">
+            <span class="badge">${item.category}</span>
+            <span class="source">${item.source}</span>
+          </div>
+          <h3>${item.title}</h3>
+          <p>${item.summary}</p>
+          <div class="why-box"><strong>${t.why}</strong> ${item.why_it_matters}</div>
+        </article>
+      `).join('');
+
+      document.getElementById('app').innerHTML = `
+        <section class="hero">
+          <div class="meta-row">
+            <span class="pill">📅 ${report.date}</span>
+            <span class="pill">${t.readTime}</span>
+            <span class="pill">🌐 ${currentLang.toUpperCase()}</span>
+          </div>
+          <h1>${r.headline}</h1>
+          <p>${r.tldr}</p>
+          <div class="share-bar">
+            <button class="btn btn-wa" id="waBtn">💬 ${t.shareWa}</button>
+            <button class="btn btn-copy" id="copyBtn">📋 ${t.copy}</button>
+          </div>
+        </section>
+
+        <h2 class="section-title">${t.topNews}</h2>
+        <div class="news-grid">${newsHtml}</div>
+
+        <div class="spotlight-grid">
+          <div class="card tool-card" style="animation-delay: 0.4s">
+            <span class="badge">${t.toolTitle}</span>
+            <h3 style="margin-top:12px">${r.tool_spotlight.name}</h3>
+            <p style="margin-bottom:10px"><strong>${t.bestFor}</strong> ${r.tool_spotlight.best_for}</p>
+            <p>${r.tool_spotlight.tip}</p>
+          </div>
+          <div class="card founder-card" style="animation-delay: 0.5s">
+            <span class="badge">${t.founderTitle}</span>
+            <h3 style="margin-top:12px">${r.founder_story.title}</h3>
+            <p>${r.founder_story.story}</p>
+          </div>
+        </div>
+      `;
+
+      const shareText = buildShareText(report, r);
+      document.getElementById('waBtn').onclick = () => {
+        window.open('https://wa.me/?text=' + encodeURIComponent(shareText), '_blank');
+      };
+      document.getElementById('copyBtn').onclick = async (e) => {
+        await navigator.clipboard.writeText(shareText);
+        e.target.textContent = '✓ ' + t.copied;
+        setTimeout(() => e.target.textContent = '📋 ' + t.copy, 2000);
+      };
+    }
+
+    init();
+  </script>
+</body>
+</html>
