@@ -1,6 +1,109 @@
 {
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-12-05",
   "reports": [
+    {
+      "date": "2026-12-05",
+      "tr": {
+        "headline": "Nvidia CEO'su Kongre'de sorgulanırken, açık kaynaklı yeni dev yapay zeka modelleri peş peşe tanıtıldı.",
+        "tldr": "Nvidia ve kurucusu Jensen Huang ABD Senatosu'ndaki zorlu soruşturmayla sarsılırken, TSMC çip talebini karşılamak için Arizona fabrikasına 100 milyar dolar daha ekledi. Aynı zamanda Mistral ve Alibaba, araç çarpışma simülasyonundan cihaz üstü yapay zekaya kadar uzanan güçlü yeni açık modellerini duyurdu.",
+        "news": [
+          {
+            "category": "Sektör",
+            "title": "Nvidia CEO'su Jensen Huang Senato'da Zorlu Sorularla Karşılaştı",
+            "summary": "Nvidia CEO'su Jensen Huang, şirketin iş uygulamaları ve geciken finansal raporları nedeniyle ABD Senatosu Bankacılık Komitesi önünde saatlerce ifade verdi. Şirket, SEC bildiriminde yönetim kademesindeki iç iletişim sorunlarına dikkat çekerken, Başkan Trump ise Huang'ın yasa dışı bir şey yapmadığına inandığını belirtti.",
+            "why_it_matters": "Yapay zeka devriminin donanım lideri olan Nvidia'daki belirsizlikler, tüm teknoloji ekosistemini doğrudan etkiliyor.",
+            "source": "The Verge AI / TechCrunch AI"
+          },
+          {
+            "category": "Sektör",
+            "title": "TSMC, Çip Talebine Yetişmek İçin Arizona Tesisine 100 Milyar Dolar Daha Yatırıyor",
+            "summary": "Dünyanın en büyük mikroçip üreticisi TSMC, küresel yapay zeka çipi talebini karşılamak amacıyla ABD Arizona'daki yeni fabrikasına 100 milyar dolar ek yatırım yapacağını açıkladı. Bu hamle, küresel çip tedarik zincirini çeşitlendirmeyi ve üretim krizlerini önlemeyi amaçlıyor.",
+            "why_it_matters": "Yapay zeka modellerinin eğitilmesi için gereken işlemci arzı küresel rekabette kilit rol oynamaya devam ediyor.",
+            "source": "TechCrunch AI"
+          },
+          {
+            "category": "Yeni Model",
+            "title": "Alibaba, Yeni Qwen 4 Açık Ağırlıklı Yapay Zeka Modelini Tanıttı",
+            "summary": "Alibaba, cihazlarda ve sunucularda yüksek verimle çalışabilen açık kaynaklı yeni modeli Qwen4-35B-A3B'yi duyurdu. Yalnızca 3 milyar aktif parametre kullanan ve 1 milyon kelimelik devasa bağlam penceresine sahip olan model; metin, görsel ve video verilerini aynı anda işleyebiliyor.",
+            "why_it_matters": "Geliştiriciler artık devasa süper bilgisayarlara ihtiyaç duymadan kendi cihazlarında güçlü ve ücretsiz yapay zekalar çalıştırabilecek.",
+            "source": "MarkTechPost / Hugging Face"
+          },
+          {
+            "category": "Yeni Model",
+            "title": "Mistral AI'dan Çarpışma Testlerini Dijitale Taşıyan Model: Crashtral",
+            "summary": "Mistral AI, otomotiv sektöründe araçların çarpışma anındaki hasar ve deformasyonlarını tahmin eden Crashtral adlı fizik odaklı temel modelini çıkardı. Model, mühendislerin gerçek dünyadaki pahalı fiziksel çarpışma testlerine olan bağımlılığını 27 kata kadar azaltmayı hedefliyor.",
+            "why_it_matters": "Yapay zeka sadece metin yazmakla kalmayıp mühendislik ve yolcu güvenliği alanında somut maliyetleri düşürüyor.",
+            "source": "MarkTechPost"
+          },
+          {
+            "category": "Araştırma",
+            "title": "Google DeepMind, Kanser Araştırmalarını Hızlandıracak CellGemma'yı Duyurdu",
+            "summary": "Google DeepMind, insan hücrelerinin ilaçlara ve dış etkenlere nasıl tepki vereceğini önceden tahmin eden CellGemma yapay zeka modelini yayınladı. Biyoloji alanındaki bu gelişme, kanser tedavilerinde kişiselleştirilmiş ilaç geliştirme süreçlerini hızlandırmayı amaçlıyor.",
+            "why_it_matters": "Yapay zeka modelleri biyomedikal alanda doğrudan hayat kurtaracak bilimsel keşiflerin önünü açıyor.",
+            "source": "Google DeepMind"
+          }
+        ],
+        "tool_spotlight": {
+          "name": "Google Antigravity",
+          "best_for": "Bilimsel makale analizi ve laboratuvar verilerini doğrulamak.",
+          "tip": "Karmaşık bir araştırma raporu yüklediğinizde, 'Citation Verification' özelliğini açarak makaledeki kaynakların doğruluğunu ve moleküler veri eşleşmelerini saniyeler içinde kontrol edebilirsiniz."
+        },
+        "founder_story": {
+          "title": "Jensen Huang: Bulaşıkçılıktan Yapay Zeka Çağının Merkezine",
+          "story": "Jensen Huang, gençlik yıllarında Denny's restoranında bulaşık yıkayıp garsonluk yaparken bilgisayarların dünyayı değiştireceğine inanıyordu. 1993 yılında arkadaşlarıyla aynı restoranda oturup Nvidia'yı kurduğunda hedefi sadece video oyunlarına grafik üretmekti. Huang'ın onlarca yıl önce grafik çiplerinin yapay zekayı besleyeceğine dair aldığı riskli karar, onu bugün dünya ekonomisinin tam kalbinde yer alan bir lidere dönüştürdü."
+        }
+      },
+      "en": {
+        "headline": "Nvidia CEO Faces US Senate Pressure While New Open-Source AI Models Rush to Market",
+        "tldr": "Nvidia CEO Jensen Huang faced intense questioning in Congress as chipmaker TSMC committed an additional $100B to its Arizona factory. Meanwhile, Mistral and Alibaba rolled out impressive new open models targeting automotive safety and on-device processing.",
+        "news": [
+          {
+            "category": "Industry",
+            "title": "Nvidia CEO Jensen Huang Grilled by US Senate Committee",
+            "summary": "Nvidia CEO Jensen Huang testified for hours before the Senate Banking Committee regarding business practices and delayed company filings. While an SEC filing acknowledged internal leadership issues, President Trump stated he believes Huang engaged in nothing criminal.",
+            "why_it_matters": "As the backbone of global AI hardware, Nvidia's stability directly influences the entire tech industry.",
+            "source": "The Verge AI / TechCrunch AI"
+          },
+          {
+            "category": "Industry",
+            "title": "TSMC Injects $100 Billion More into Arizona Chip Factory",
+            "summary": "Chipmaking giant TSMC announced an extra $100 billion investment in its Arizona site to keep up with massive global demand for AI chips. The move aims to diversify supply chains and protect against semiconductor shortages.",
+            "why_it_matters": "Having enough advanced computer chips remains the biggest bottleneck in the global AI race.",
+            "source": "TechCrunch AI"
+          },
+          {
+            "category": "New Model",
+            "title": "Alibaba Launches Qwen 4 Open-Weight AI Model",
+            "summary": "Alibaba's AI team released Qwen4-35B-A3B, a flexible open model designed to run smoothly on edge devices and servers. It activates only 3 billion parameters at a time and can process text, images, and video with a massive 1-million-token memory window.",
+            "why_it_matters": "Developers can now build fast, private AI systems on local hardware without costly computing setups.",
+            "source": "MarkTechPost / Hugging Face"
+          },
+          {
+            "category": "New Model",
+            "title": "Mistral AI Unveils Crashtral for Car Crash Simulations",
+            "summary": "Mistral AI released Crashtral, a specialized physics model that predicts vehicle damage and structural stress during crashes. The system can reduce the need for expensive physical car crash tests by up to 27 times.",
+            "why_it_matters": "AI is expanding beyond chatbots to help engineers design safer cars at a lower cost.",
+            "source": "MarkTechPost"
+          },
+          {
+            "category": "Research",
+            "title": "Google DeepMind Launches CellGemma for Cancer Research",
+            "summary": "Google DeepMind introduced CellGemma, a biology AI model trained to predict how cells respond to different drug treatments. The model is built to speed up medical discoveries and help researchers find tailored therapies for cancer patients.",
+            "why_it_matters": "AI is becoming a vital scientific partner in finding faster treatments for life-threatening diseases.",
+            "source": "Google DeepMind"
+          }
+        ],
+        "tool_spotlight": {
+          "name": "Google Antigravity",
+          "best_for": "Scientific paper analysis and research citation checks.",
+          "tip": "Upload an academic paper and turn on 'Citation Verification' to automatically cross-check references and complex molecular datasets within seconds."
+        },
+        "founder_story": {
+          "title": "Jensen Huang: From Denny's Dishwasher to the Center of AI",
+          "story": "As a young immigrant, Jensen Huang worked as a dishwasher and waiter at a local Denny's diner. In 1993, he sat in that same diner booth with friends and decided to co-found Nvidia, originally focusing only on video game graphics. His bold decision decades ago to bet everything on AI computing transformed his company into the powerhouse that drives modern intelligence today."
+        }
+      }
+    },
     {
       "date": "2026-11-29",
       "tr": {
