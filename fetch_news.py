@@ -28,15 +28,15 @@ def fetch_articles():
         try:
             resp = requests.get(url, headers=headers, timeout=10)
             feed = feedparser.parse(resp.content)
-            for entry in feed.entries[:4]:
+            for entry in feed.entries[:5]:
                 title = entry.get("title", "").strip()
                 summary = entry.get("summary", entry.get("description", ""))[:300].strip()
-                link = entry.get("link", "")
-                if title:
-                    articles.append(f"[{source_name}] {title} | {summary} | {link}")
+                link = entry.get("link", "").strip()
+                if title and link:
+                    articles.append(f"[{source_name}] BAŞLIK: {title} | ÖZET: {summary} | LINK: {link}")
         except Exception as e:
             print(f"Hata ({source_name}): {e}")
-    return articles[:40]
+    return articles[:45]
 
 def generate_report(articles, today_str):
     client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
@@ -44,7 +44,7 @@ def generate_report(articles, today_str):
 
     prompt = f"""
 Bugünün tarihi: {today_str}.
-Aşağıda global yapay zeka haber sitelerinden çekilen güncel başlıklar var:
+Aşağıda global yapay zeka haber sitelerinden çekilen güncel başlıklar ve orijinal linkleri var:
 
 {articles_text}
 
@@ -59,20 +59,22 @@ Sadece aşağıdaki JSON formatında yanıt ver:
     "tldr": "Bugün yapay zeka dünyasında neler olduğunu özetleyen 2 cümlelik giriş",
     "news": [
       {{
+        "ai_tag": "OpenAI / Google / Anthropic / Meta / xAI / Genel (sadece bu 6 değerden birini seç)",
         "category": "Yeni Model / Sektör / Araç / Araştırma",
         "title": "Haber başlığı",
         "summary": "2-3 cümlelik net ve herkesin anlayacağı özet",
         "why_it_matters": "Bu gelişme neden önemli? (1 kısa cümle)",
-        "source": "Kaynak adı"
+        "source": "Haber sitesinin adı (ör: TechCrunch AI, OpenAI News)",
+        "url": "Yukarıdaki listeden bu haberin BİREBİR orijinal LINK değeri"
       }}
     ],
     "tool_spotlight": {{
-      "name": "Günün Yapay Zeka Aracı (ör: Perplexity, Cursor, Claude, NotebookLM vb.)",
+      "name": "Günün Yapay Zeka Aracı",
       "best_for": "En çok hangi işte iyi?",
       "tip": "Hemen denenebilecek 1-2 cümlelik pratik kullanım ipucu"
     }},
     "founder_story": {{
-      "title": "Bir YZ kurucusu veya şirketi hakkında kısa başlık (ör: Demis Hassabis, Dario Amodei, Jensen Huang vb.)",
+      "title": "Bir YZ kurucusu veya şirketi hakkında kısa başlık",
       "story": "İlham verici, 3-4 cümlelik kısa hikaye"
     }}
   }},
@@ -81,11 +83,13 @@ Sadece aşağıdaki JSON formatında yanıt ver:
     "tldr": "2-sentence intro in simple English",
     "news": [
       {{
+        "ai_tag": "Aynı ai_tag değeri (OpenAI / Google / Anthropic / Meta / xAI / Genel)",
         "category": "New Model / Industry / Tool / Research",
         "title": "News title",
         "summary": "2-3 sentences clear summary",
         "why_it_matters": "Why it matters in 1 short sentence",
-        "source": "Source name"
+        "source": "Same source site name",
+        "url": "Same exact original LINK from above"
       }}
     ],
     "tool_spotlight": {{
@@ -101,8 +105,10 @@ Sadece aşağıdaki JSON formatında yanıt ver:
 }}
 
 Kurallar:
-- "news" listesinde tam olarak 5 önemli haber olsun.
-- Akrabaların da rahatça anlayabileceği sade, akıcı bir dil kullan; teknik terimleri kısaca açıkla.
+- "news" listesinde tam olarak 8 önemli haber olsun ve mümkün olduğunca farklı yapay zeka şirketlerini (OpenAI, Google, Anthropic, Meta, xAI vb.) kapsasın.
+- "ai_tag" alanı KESİNLİKLE şu 6 kelimeden biri olmalı: "OpenAI", "Google", "Anthropic", "Meta", "xAI", "Genel".
+- "url" alanına mutlaka yukarıdaki listede verilen gerçek linki birebir yaz, asla uydurma link üretme.
+- Sade, akıcı bir dil kullan; teknik terimleri kısaca açıkla.
 """
 
     response = client.models.generate_content(
@@ -132,7 +138,6 @@ def main():
     else:
         data = {"updated_at": today_str, "reports": []}
 
-    # Aynı günün raporu varsa güncelle, yoksa başa ekle
     reports = [r for r in data.get("reports", []) if r.get("date") != today_str]
     reports.insert(0, report)
     data["updated_at"] = today_str
