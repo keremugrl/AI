@@ -39,6 +39,25 @@ def fetch_articles():
             print(f"Hata ({source_name}): {e}")
     return articles[:45]
 
+def get_candidate_models(client):
+    models = ["gemini-3.8-flash"]
+    try:
+        for m in client.models.list():
+            name = getattr(m, "name", "")
+            actions = getattr(m, "supported_actions", []) or []
+            clean_name = name.replace("models/", "")
+            lower = clean_name.lower()
+            if (
+                "generateContent" in actions
+                and "flash" in lower
+                and not any(x in lower for x in ["image", "audio", "tts", "thinking", "exp", "2.0"])
+                and clean_name not in models
+            ):
+                models.append(clean_name)
+    except Exception as e:
+        print(f"Yedek model listesi alınamadı: {e}")
+    return models
+
 def generate_report(articles, today_str):
     client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
     articles_text = "\n".join(articles)
@@ -112,23 +131,29 @@ Kurallar:
 - Sade, akıcı bir dil kullan; teknik terimleri kısaca açıkla.
 """
 
-    for attempt in range(4):
+    candidate_models = get_candidate_models(client)
+    print(f"Denenebilecek modeller: {candidate_models}")
+
+    last_error = None
+    for model_name in candidate_models:
         try:
+            print(f"Model deneniyor: {model_name}")
             response = client.models.generate_content(
-                model="gemini-3.8-flash",
+                model=model_name,
                 contents=prompt,
                 config=types.GenerateContentConfig(
                     response_mime_type="application/json",
                     temperature=0.7,
                 ),
             )
+            print(f"Başarılı model: {model_name}")
             return json.loads(response.text)
         except Exception as e:
-            if attempt < 3:
-                print(f"Sunucu yoğun ({e}), 20 saniye bekleyip tekrar deneniyor... (Deneme {attempt + 2}/4)")
-                time.sleep(20)
-            else:
-                raise
+            print(f"{model_name} başarısız oldu: {e}")
+            last_error = e
+            time.sleep(5)
+
+    raise RuntimeError(f"Tüm modeller yoğun veya erişilemez durumda. Son hata: {last_error}")
 
 def main():
     tr_tz = timezone(timedelta(hours=3))
@@ -159,4 +184,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-    
