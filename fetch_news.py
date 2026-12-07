@@ -11,33 +11,39 @@ RSS_FEEDS = [
     ("OpenAI News", "https://openai.com/news/rss.xml"),
     ("Google DeepMind", "https://deepmind.google/blog/rss.xml"),
     ("Hugging Face", "https://huggingface.co/blog/feed.xml"),
-    ("The Verge AI", "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"),
-    ("TechCrunch AI", "https://techcrunch.com/category/artificial-intelligence/feed/"),
-    ("MIT Tech Review", "https://www.technologyreview.com/topic/artificial-intelligence/feed"),
-    ("MarkTechPost", "https://www.marktechpost.com/feed/"),
-    ("WIRED AI", "https://www.wired.com/feed/tag/ai/latest/rss"),
-    ("VentureBeat AI", "https://venturebeat.com/category/ai/feed/"),
+    ("a16z", "https://a16z.com/feed/"),
+    ("Growth Unhinged (Kyle Poyar)", "https://www.growthunhinged.com/feed"),
+    ("Lenny's Newsletter", "https://www.lennysnewsletter.com/feed"),
+    ("One Useful Thing (Ethan Mollick)", "https://www.oneusefulthing.org/feed"),
+    ("Simon Willison", "https://simonwillison.net/atom/everything/"),
+    ("Ahead of AI (Sebastian Raschka)", "https://magazine.sebastianraschka.com/feed"),
     ("Latent Space", "https://www.latent.space/feed"),
     ("Import AI", "https://importai.substack.com/feed"),
+    ("TechCrunch AI", "https://techcrunch.com/category/artificial-intelligence/feed/"),
+    ("The Verge AI", "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"),
+    ("MIT Tech Review", "https://www.technologyreview.com/topic/artificial-intelligence/feed"),
+    ("WIRED AI", "https://www.wired.com/feed/tag/ai/latest/rss"),
+    ("VentureBeat AI", "https://venturebeat.com/category/ai/feed/"),
+    ("MarkTechPost", "https://www.marktechpost.com/feed/"),
     ("Ars Technica", "https://feeds.arstechnica.com/arstechnica/technology-lab"),
 ]
 
 def fetch_articles():
     articles = []
-    headers = {"User-Agent": "Mozilla/5.0 (AI-Pulse-Bot/1.0)"}
+    headers = {"User-Agent": "Mozilla/5.0 (AI-Pulse-Bot/2.0)"}
     for source_name, url in RSS_FEEDS:
         try:
-            resp = requests.get(url, headers=headers, timeout=10)
+            resp = requests.get(url, headers=headers, timeout=8)
             feed = feedparser.parse(resp.content)
-            for entry in feed.entries[:5]:
+            for entry in feed.entries[:4]:
                 title = entry.get("title", "").strip()
-                summary = entry.get("summary", entry.get("description", ""))[:300].strip()
+                summary = entry.get("summary", entry.get("description", ""))[:320].strip()
                 link = entry.get("link", "").strip()
                 if title and link:
                     articles.append(f"[{source_name}] BAŞLIK: {title} | ÖZET: {summary} | LINK: {link}")
         except Exception as e:
             print(f"Hata ({source_name}): {e}")
-    return articles[:45]
+    return articles[:60]
 
 def get_candidate_models(client):
     models = ["gemini-3.8-flash"]
@@ -64,12 +70,17 @@ def generate_report(articles, today_str):
 
     prompt = f"""
 Bugünün tarihi: {today_str}.
-Aşağıda global yapay zeka haber sitelerinden çekilen güncel başlıklar ve orijinal linkleri var:
+Aşağıda global yapay zeka haber sitelerinden, VC bloglarından (a16z vb.) ve uzman bültenlerinden (Kyle Poyar, Ethan Mollick, Simon Willison vb.) çekilen güncel içerikler ve orijinal linkleri var:
 
 {articles_text}
 
 Görevin: Bunları analiz et, tekrar edenleri ele ve 2-3 dakikada okunabilecek harika bir günlük yapay zeka raporu hazırla.
 Raporu HEM Türkçe (tr) HEM de A2-B1 seviyesinde akıcı, anlaşılır İngilizce (en) olarak üret.
+
+İÇERİK ÖNCELİKLERİ:
+1. Öncelik dünyanın gittiği yönde olsun: yeni yapay zeka ajanları (AI Agents), neler yapabildikleri, yeni model yetenekleri, ürün/satış/büyüme stratejileri ve yeni teknolojiler.
+2. Kripto, blockchain ve kriptografi gibi niş konuları önceliklendirme (kritik YZ bağlantısı yoksa alma).
+3. a16z ve uzman bültenlerinden gelen stratejik analizlere ve araçlara mutlaka yer ver.
 
 Sadece aşağıdaki JSON formatında yanıt ver:
 {{
@@ -79,12 +90,15 @@ Sadece aşağıdaki JSON formatında yanıt ver:
     "tldr": "Bugün yapay zeka dünyasında neler olduğunu özetleyen 2 cümlelik giriş",
     "news": [
       {{
-        "ai_tag": "OpenAI / Google / Anthropic / Meta / xAI / Genel (sadece bu 6 değerden birini seç)",
-        "category": "Yeni Model / Sektör / Araç / Araştırma",
+        "ai_tag": "OpenAI / Google / Anthropic / Meta / xAI / Genel",
+        "category": "AI Ajanları / Yeni Model / Ürün & Strateji / Araç / Araştırma",
+        "topics": ["Kısa Konu 1", "Kısa Konu 2"],
+        "importance": 9,
         "title": "Haber başlığı",
-        "summary": "2-3 cümlelik net ve herkesin anlayacağı özet",
+        "summary": "2-3 cümlelik net özet",
+        "simple_summary": "Hiç teknik bilgisi olmayan birinin bile anlayacağı tam 2 cümlelik aşırı sade anlatım",
         "why_it_matters": "Bu gelişme neden önemli? (1 kısa cümle)",
-        "source": "Haber sitesinin adı (ör: TechCrunch AI, OpenAI News)",
+        "source": "Haber sitesinin veya bültenin adı",
         "url": "Yukarıdaki listeden bu haberin BİREBİR orijinal LINK değeri"
       }}
     ],
@@ -103,12 +117,15 @@ Sadece aşağıdaki JSON formatında yanıt ver:
     "tldr": "2-sentence intro in simple English",
     "news": [
       {{
-        "ai_tag": "Aynı ai_tag değeri (OpenAI / Google / Anthropic / Meta / xAI / Genel)",
-        "category": "New Model / Industry / Tool / Research",
+        "ai_tag": "Same ai_tag (OpenAI / Google / Anthropic / Meta / xAI / Genel)",
+        "category": "AI Agents / New Model / Product & Strategy / Tool / Research",
+        "topics": ["Short Topic 1", "Short Topic 2"],
+        "importance": 9,
         "title": "News title",
         "summary": "2-3 sentences clear summary",
+        "simple_summary": "Exactly 2 super simple, jargon-free sentences anyone can understand",
         "why_it_matters": "Why it matters in 1 short sentence",
-        "source": "Same source site name",
+        "source": "Same source name",
         "url": "Same exact original LINK from above"
       }}
     ],
@@ -125,10 +142,11 @@ Sadece aşağıdaki JSON formatında yanıt ver:
 }}
 
 Kurallar:
-- "news" listesinde tam olarak 8 önemli haber olsun ve mümkün olduğunca farklı yapay zeka şirketlerini (OpenAI, Google, Anthropic, Meta, xAI vb.) kapsasın.
-- "ai_tag" alanı KESİNLİKLE şu 6 kelimeden biri olmalı: "OpenAI", "Google", "Anthropic", "Meta", "xAI", "Genel".
-- "url" alanına mutlaka yukarıdaki listede verilen gerçek linki birebir yaz, asla uydurma link üretme.
-- Sade, akıcı bir dil kullan; teknik terimleri kısaca açıkla.
+- "news" listesinde tam olarak 8 önemli haber olsun ve önem sırasına göre sıralansın.
+- "importance" 1-10 arası tam sayı olsun (en büyük 3 haber 9-10 alsın).
+- "topics" her haber için 2-3 kısa ve tutarlı etiket içersin (ör: "AI Ajanları", "Kodlama", "Otomasyon", "Fiyatlandırma", "Video", "Açık Kaynak").
+- "ai_tag" KESİNLİKLE şu 6 kelimeden biri olsun: "OpenAI", "Google", "Anthropic", "Meta", "xAI", "Genel".
+- "url" alanına yukarıdaki listeden gerçek linki birebir yaz, asla link uydurma.
 """
 
     candidate_models = get_candidate_models(client)
