@@ -4,274 +4,314 @@
     {
       "date": "2026-12-07",
       "tr": {
-        "headline": "Yapay zeka dünyasında ajanların yükselişi ve iş süreçlerinde köklü değişimler.",
-        "tldr": "Bugün, yapay zeka ajanlarının iş süreçlerini nasıl dönüştürdüğü ve şirketlerin bu yeni döneme nasıl uyum sağladığı öne çıkıyor. Ayrıca yeni nesil açık kaynak modellerin yetenekleri hızla artıyor.",
+        "headline": "Yapay zeka dünyasında ajanların yükselişi ve kurumsal entegrasyon hızlanıyor.",
+        "tldr": "Bugün yapay zeka dünyası, otonom ajanların iş akışlarına entegrasyonu ve yeni nesil model yetenekleriyle şekilleniyor. Şirketler, verimliliği artırmak için ajan tabanlı sistemlere geçişi hızlandırıyor.",
         "news": [
           {
-            "ai_tag": "Genel",
+            "ai_tag": "AI Ajanları",
             "category": "AI Ajanları",
             "topics": [
               "AI Ajanları",
-              "İş Süreçleri"
+              "Apple",
+              "Ajanlar"
             ],
             "importance": 10,
-            "title": "Kurumsal yapay zeka boşluğu: Çok oyunculu dünyada tek oyunculu ajanlar",
-            "summary": "Ethan Mollick, şirketlerin yapay zekayı sadece bireysel verimlilik aracı olarak değil, kurumsal bir ekosistem olarak kurgulaması gerektiğini vurguluyor. Ajanların artık iş süreçlerini bütünüyle yönetebilecek olgunluğa eriştiği belirtiliyor.",
-            "simple_summary": "Şirketler yapay zekayı sadece kişisel işleri için değil, tüm departmanları yöneten bir sistem olarak kullanmalı. Bu değişim, çalışma şeklimizi kökten değiştirecek.",
-            "why_it_matters": "Kurumsal verimlilik için yapay zekanın sadece bir araç değil, bir iş ortağına dönüşmesi gerektiğini gösteriyor.",
-            "source": "One Useful Thing",
-            "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap"
+            "title": "Apple, yapay zeka ajanları için bir uygulama mağazası kurabilir",
+            "summary": "Apple, Siri'yi tamamen ajan tabanlı bir sisteme dönüştürmek için çalışıyor. Üçüncü taraf servislerin ajan olarak entegre edileceği özel bir uygulama mağazası planlanıyor.",
+            "simple_summary": "Apple, Siri'nin sizin yerinize iş yapmasını sağlayan yeni bir mağaza açmayı planlıyor. Bu sayede uygulamalar kendi kendine çalışan birer asistana dönüşecek.",
+            "why_it_matters": "Apple'ın ekosisteme girmesi, AI ajanlarının kitlelere ulaşması için en büyük bariyeri kaldırabilir.",
+            "for_whom": "Geliştiriciler, Şirketler, Kullanıcılar",
+            "source": "The Verge AI",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+            "audio": "audio/2026-12-07/tr_0.mp3"
           },
           {
             "ai_tag": "OpenAI",
-            "category": "Araç",
+            "category": "Ürün & Strateji",
             "topics": [
-              "Kodlama",
-              "Verimlilik"
+              "Devlet",
+              "Kurumsal"
             ],
             "importance": 9,
-            "title": "Sierra, Codex ile 3 aylık işi 2 günde tamamladı",
-            "summary": "Sierra şirketi, OpenAI Codex'i kullanarak dahili AI platformunu hızla ölçeklendirdi. Çalışanların kod yazma, toplantılara hazırlanma ve bilgiye erişim süreçleri dramatik şekilde kısaldı.",
-            "simple_summary": "Bir şirket yapay zeka kullanarak 3 ay sürecek işlerini sadece 2 günde bitirdi. Bu, yapay zekanın iş yapış hızını ne kadar artırdığını gösteriyor.",
-            "why_it_matters": "Yapay zekanın şirket içindeki operasyonel verimliliği nasıl katlayabileceğine dair somut bir başarı hikayesi sunuyor.",
+            "title": "OpenAI, Kaliforniya kamu kurumlarına özel erişim sunuyor",
+            "summary": "Kaliforniya'daki kamu kurumları için ChatGPT Enterprise maliyetleri düşürülüyor. Platform ücreti kaldırıldı ve kullanım maliyetlerinde %50 indirim sağlandı.",
+            "simple_summary": "OpenAI, devlet kurumlarının yapay zekayı daha ucuza kullanması için özel bir kampanya başlattı. Bu sayede kamu hizmetleri daha verimli hale gelecek.",
+            "why_it_matters": "Kamu sektörünün yapay zekayı benimsemesi, teknolojik dönüşümün devlet düzeyinde yaygınlaşmasını sağlar.",
+            "for_whom": "Şirketler, Kamu Kurumları",
             "source": "OpenAI News",
-            "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+            "url": "https://openai.com/index/expanding-ai-access-california-government",
+            "audio": "audio/2026-12-07/tr_1.mp3"
           },
           {
-            "ai_tag": "Genel",
-            "category": "Ürün & Strateji",
-            "topics": [
-              "Fiyatlandırma",
-              "Strateji"
-            ],
-            "importance": 9,
-            "title": "Yapay zeka için şeffaf fiyatlandırma modelleri",
-            "summary": "Kyle Poyar, yapay zeka ürünlerinde 'pass-through' fiyatlandırma modelinin yükselişini inceliyor. Müşterilerin, kullandıkları token kadar ödeme yapma modeline geçişleri analiz ediliyor.",
-            "simple_summary": "Yapay zeka şirketleri artık kullandığınız kadar ödeme yapmanızı sağlayan yeni fiyatlandırma yöntemleri deniyor. Bu model hem şirketler hem de kullanıcılar için daha adil bir yol sunuyor.",
-            "why_it_matters": "Yapay zeka ürünlerinin ticari olarak nasıl ölçekleneceği konusunda kritik bir finansal model sunuyor.",
-            "source": "Growth Unhinged",
-            "url": "https://www.growthunhinged.com/p/pass-through-pricing-for-ai"
-          },
-          {
-            "ai_tag": "Google",
+            "ai_tag": "AI Ajanları",
             "category": "Araştırma",
-            "topics": [
-              "Bilim",
-              "Veri Analizi"
-            ],
-            "importance": 8,
-            "title": "Google Antigravity ile bilimsel veri analizi",
-            "summary": "Google DeepMind, bilimsel literatürü veri setlerine dönüştüren ve alıntıları doğrulayan yeni 'Antigravity' sistemini tanıttı. Bu araç, araştırmacıların büyük verileri daha hızlı işlemesini sağlıyor.",
-            "simple_summary": "Google, bilim insanlarının binlerce makaleyi saniyeler içinde analiz etmesini sağlayan yeni bir sistem geliştirdi. Artık karmaşık bilimsel veriler yapay zeka ile kolayca anlamlandırılabiliyor.",
-            "why_it_matters": "Bilimsel araştırmaların hızını artırarak keşif süreçlerini kolaylaştırıyor.",
-            "source": "Google DeepMind",
-            "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
-          },
-          {
-            "ai_tag": "Genel",
-            "category": "Araç",
-            "topics": [
-              "Datasette",
-              "Veri Analizi"
-            ],
-            "importance": 8,
-            "title": "Datasette Agent: SQLite verileri için yapay zeka asistanı",
-            "summary": "Simon Willison, SQLite veritabanları üzerinde çalışan ve doğal dil ile veri analizi yapmanızı sağlayan Datasette Agent aracını tanıttı. Karmaşık SQL sorguları yazmadan veri analizi mümkün oluyor.",
-            "simple_summary": "Artık karmaşık kodlar yazmadan sadece konuşarak veritabanınızdaki bilgileri sorgulayabilirsiniz. Bu araç, verilerle çalışmayı herkes için kolaylaştırıyor.",
-            "why_it_matters": "Veri analitiğini teknik olmayan kullanıcılar için erişilebilir kılıyor.",
-            "source": "Simon Willison",
-            "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/"
-          },
-          {
-            "ai_tag": "Genel",
-            "category": "Araştırma",
-            "topics": [
-              "Model Eğitimi",
-              "Reasoning"
-            ],
-            "importance": 8,
-            "title": "Akıl yürütme modellerini temelden inşa etmek",
-            "summary": "Sebastian Raschka, akıl yürütme modellerinin nasıl eğitileceğine dair 11 saatlik kapsamlı bir video kursu yayınladı. Ölçeklendirme ve pekiştirmeli öğrenme üzerine teknik detaylar içeriyor.",
-            "simple_summary": "Yapay zekanın nasıl daha akıllı düşünebileceğini anlatan büyük bir eğitim kursu yayınlandı. Bu kurs, yapay zeka modellerinin nasıl geliştirildiğini adım adım öğretiyor.",
-            "why_it_matters": "Yapay zeka mühendisliği alanında teknik bilginin yaygınlaşması için kritik bir kaynak.",
-            "source": "Ahead of AI",
-            "url": "https://magazine.sebastianraschka.com/p/building-reasoning-models"
-          },
-          {
-            "ai_tag": "Genel",
-            "category": "Ürün & Strateji",
             "topics": [
               "AI Ajanları",
-              "Apple"
+              "Bilim",
+              "Kuantum"
             ],
-            "importance": 7,
-            "title": "Apple, yapay zeka ajanları için uygulama mağazası kurabilir",
-            "summary": "Apple'ın Siri'yi tam teşekküllü bir ajan haline getirme çalışmaları kapsamında, üçüncü taraf ajanlar için özel bir uygulama mağazası bölümü açabileceği belirtiliyor.",
-            "simple_summary": "Apple, telefonunuzda sizin adınıza iş yapabilecek yapay zeka uygulamaları için yeni bir mağaza açmaya hazırlanıyor. Bu, Siri'nin çok daha yetenekli hale geleceği anlamına geliyor.",
-            "why_it_matters": "AI ajanlarının mobil cihazlarda standart hale geleceğinin bir işareti.",
-            "source": "The Verge AI",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+            "importance": 9,
+            "title": "Google DeepMind'dan kuantum algoritmaları için ajan takımları",
+            "summary": "Google, füzyon ve kimya araştırmalarında kuantum algoritmalarını hızlandırmak için ajan tabanlı sistemler ve formal doğrulama kullanıyor.",
+            "simple_summary": "Google, karmaşık bilimsel problemleri çözmek için birbirine yardım eden yapay zeka grupları kullanıyor. Bu yöntem, yeni ilaç ve enerji araştırmalarını çok daha hızlı hale getiriyor.",
+            "why_it_matters": "Ajanların bilimsel araştırmalarda kullanılması, keşif süreçlerini yıllardan haftalara indirebilir.",
+            "for_whom": "Araştırmacılar, Bilim İnsanları",
+            "source": "Google DeepMind",
+            "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+            "audio": "audio/2026-12-07/tr_2.mp3"
           },
           {
             "ai_tag": "Genel",
-            "category": "Araç",
+            "category": "Yeni Model",
             "topics": [
-              "Zaman Serisi",
-              "Amazon"
+              "Açık Kaynak",
+              "MoE"
+            ],
+            "importance": 8,
+            "title": "Alibaba'dan 1M bağlam pencereli Qwen4 MoE modeli",
+            "summary": "Alibaba, 35B parametreli, 3B aktif parametreye sahip ve 1 milyon token bağlam desteği sunan açık ağırlıklı Qwen4 modelini yayınladı.",
+            "simple_summary": "Alibaba, devasa miktarda bilgiyi tek seferde okuyabilen yeni bir yapay zeka modeli çıkardı. Bu model, uzun belgeleri ve videoları analiz etmede oldukça başarılı.",
+            "why_it_matters": "Büyük bağlam pencereleri, uzun dokümanlarla çalışan modellerin kapasitesini ciddi oranda artırıyor.",
+            "for_whom": "Geliştiriciler, Şirketler",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
+            "audio": "audio/2026-12-07/tr_3.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Ajanları",
+            "topics": [
+              "AI Ajanları",
+              "Datasette",
+              "Veri"
+            ],
+            "importance": 8,
+            "title": "SQLite verileri için Datasette Ajanı tanıtıldı",
+            "summary": "Datasette Agent, SQLite veritabanları üzerinde analiz yapabilen ve veri keşfini kolaylaştıran yeni bir yapay zeka asistanı olarak duyuruldu.",
+            "simple_summary": "Bu araç, karmaşık veritabanlarını sizin yerinize sorgulayan ve analiz eden bir asistan görevi görüyor. Artık SQL bilmeden veri analizi yapmak mümkün.",
+            "why_it_matters": "Veri tabanlarına doğal dille erişim, teknik olmayan kullanıcıların veri odaklı karar vermesini sağlar.",
+            "for_whom": "Geliştiriciler, Analistler",
+            "source": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+            "audio": "audio/2026-12-07/tr_4.mp3"
+          },
+          {
+            "ai_tag": "Genel",
+            "category": "Ürün & Strateji",
+            "topics": [
+              "Müzik",
+              "Telif"
             ],
             "importance": 7,
-            "title": "Amazon Chronos-3: Metinle yönlendirilebilen zaman serisi modeli",
-            "summary": "Amazon, metin komutları ile yönlendirilebilen 1.5B parametreli Chronos-3 modelini yayınladı. Tatiller veya özel kampanyalar gibi metin notları ile tahminleme yeteneği artırılabiliyor.",
-            "simple_summary": "Amazon, şirketlerin satış veya stok tahminlerini yaparken sadece metin yazarak yönlendirebileceği yeni bir yapay zeka modeli çıkardı. Bu model, gelecekteki iş tahminlerini çok daha hassas hale getiriyor.",
-            "why_it_matters": "Tahminleme modellerini daha esnek ve kullanıcı dostu hale getiriyor.",
-            "source": "MarkTechPost",
-            "url": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/"
+            "title": "Tidal, yapay zeka üretimi müzikleri platformdan kaldırıyor",
+            "summary": "Tidal, 29 milyon yapay zeka üretimi şarkıyı temizleme kararı aldı ve gelecekteki yüklemeleri yasaklayacağını duyurdu.",
+            "simple_summary": "Müzik platformu Tidal, yapay zeka tarafından üretilen düşük kaliteli şarkıları sisteminden siliyor. Sanatçıların haklarını korumak için artık sadece insan yapımı müziklere odaklanacaklar.",
+            "why_it_matters": "Platformların AI içeriğine karşı duruşu, telif hakları ve yaratıcı ekonomi için kritik bir dönüm noktası.",
+            "for_whom": "Sanatçılar, Müzik Endüstrisi",
+            "source": "WIRED AI",
+            "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+            "audio": "audio/2026-12-07/tr_5.mp3"
+          },
+          {
+            "ai_tag": "Genel",
+            "category": "Araştırma",
+            "topics": [
+              "Eğitim",
+              "Matematik"
+            ],
+            "importance": 7,
+            "title": "HumanLean: Yapay zekanın matematik hatalarını düzelten sistem",
+            "summary": "Araştırmacılar, yapay zekanın matematiksel çözümlerini doğrulayan ve insanlar için anlaşılır kılan HumanLean sistemini geliştirdi.",
+            "simple_summary": "Yapay zeka bazen matematikte hata yapabiliyor; bu yeni sistem ise hataları bulup düzeltiyor. Böylece yapay zekanın verdiği sonuçlara daha güvenle bakabiliyoruz.",
+            "why_it_matters": "AI'ın halüsinasyon sorununu çözmek, kritik bilimsel ve teknik alanlarda kullanımı için şart.",
+            "for_whom": "Öğrenciler, Araştırmacılar",
+            "source": "WIRED AI",
+            "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+            "audio": "audio/2026-12-07/tr_6.mp3"
+          },
+          {
+            "ai_tag": "Genel",
+            "category": "Ürün & Strateji",
+            "topics": [
+              "Startup",
+              "İflas"
+            ],
+            "importance": 6,
+            "title": "Anything girişimi, 100 milyon dolar değerlemeye rağmen kapandı",
+            "summary": "Vibe-coding startup'ı Anything, 100 milyon dolar değerlemeye ulaşmasına rağmen uygulama oluşturma hizmetini sonlandırarak müşterilerini Replit'e yönlendirdi.",
+            "simple_summary": "Çok değerli bir yapay zeka girişimi, iş modelini sürdüremediği için kapandı. Müşterilerinin başka platformlara geçmesi istendi.",
+            "why_it_matters": "AI dünyasında yüksek değerlemelerin her zaman sürdürülebilir bir iş modeline dönüşmediğini gösteriyor.",
+            "for_whom": "Girişimciler, Yatırımcılar",
+            "source": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+            "audio": "audio/2026-12-07/tr_7.mp3"
           }
         ],
         "tool_spotlight": {
           "name": "Datasette Agent",
-          "best_for": "SQLite veritabanı üzerinde doğal dille veri analizi ve sorgulama yapmak.",
-          "tip": "Veritabanınızı Datasette'e bağlayın ve ardından 'Geçen ayki satışları listele' gibi basit sorular sorarak sonuçları alın."
+          "best_for": "SQL veritabanlarını doğal dille analiz etmek.",
+          "tip": "Verilerinize karmaşık SQL sorguları yazmak yerine, Datasette Agent'a verinin ne anlattığını doğrudan sorun."
         },
         "founder_story": {
-          "title": "Sierra: Kurumsal AI ile Hız Devrimi",
-          "story": "Sierra, geleneksel yazılım geliştirme süreçlerini yapay zeka ile tamamen dönüştürdü. Kod yazma ve bilgi yönetimini otomatize ederek, 3 aylık bir iş yükünü sadece 48 saate indirmeyi başardılar. Bu durum, yapay zekanın sadece bir 'sohbet robotu' değil, gerçek bir üretim gücü olduğunu kanıtlıyor."
-        }
+          "title": "Anthropic'in 1.5 Milyar Dolarlık Hizmet Bahsi",
+          "story": "Anthropic, sadece model geliştirmekle kalmıyor, 'Ode' projesiyle yapay zeka hizmetlerine devasa bir yatırım yapıyor. Kod yazmanın ucuzladığı bir dünyada, küçük ekiplerle büyük projeler üretmeyi hedefliyorlar. Bu yaklaşım, yazılım geliştirme süreçlerini tamamen değiştirmeyi amaçlıyor."
+        },
+        "full_audio": "audio/2026-12-07/tr_full.mp3"
       },
       "en": {
-        "headline": "The rise of AI agents and fundamental shifts in business processes.",
-        "tldr": "Today, we highlight how AI agents are transforming business operations and how companies are adapting to this new era. Additionally, the capabilities of next-generation open-source models are growing rapidly.",
+        "headline": "The rise of AI agents and enterprise integration accelerates.",
+        "tldr": "Today's AI landscape is defined by the integration of autonomous agents into workflows and new model capabilities. Companies are accelerating the shift toward agentic systems to boost efficiency.",
         "news": [
           {
-            "ai_tag": "Genel",
+            "ai_tag": "AI Ajanları",
             "category": "AI Agents",
             "topics": [
               "AI Agents",
-              "Business Operations"
+              "Apple",
+              "Agents"
             ],
             "importance": 10,
-            "title": "The Organizational AI Gap: Single-player AIs in a multiplayer world",
-            "summary": "Ethan Mollick emphasizes that companies must view AI not just as a personal productivity tool, but as an organizational ecosystem. Agents have reached a maturity level where they can manage entire workflows.",
-            "simple_summary": "Companies should use AI not just for personal tasks, but as a system that manages entire departments. This change will fundamentally alter how we work.",
-            "why_it_matters": "It demonstrates that for corporate efficiency, AI must transition from a tool to a business partner.",
-            "source": "One Useful Thing",
-            "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap"
+            "title": "Apple could build an App Store for AI agents",
+            "summary": "Apple is working to turn Siri into a fully agentic AI chatbot and is exploring a dedicated App Store section for third-party agentic extensions.",
+            "simple_summary": "Apple is planning a new store where you can download AI assistants that do work for you. This will turn apps into smart tools that can perform tasks on their own.",
+            "why_it_matters": "Apple entering the ecosystem could be the biggest catalyst for mass adoption of AI agents.",
+            "for_whom": "Developers, Companies, Users",
+            "source": "The Verge AI",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+            "audio": "audio/2026-12-07/en_0.mp3"
           },
           {
             "ai_tag": "OpenAI",
-            "category": "Tool",
+            "category": "Product & Strategy",
             "topics": [
-              "Coding",
-              "Productivity"
+              "Government",
+              "Enterprise"
             ],
             "importance": 9,
-            "title": "Sierra completes 3 months of work in 2 days with Codex",
-            "summary": "Sierra utilized OpenAI Codex to scale its internal AI platform, drastically shortening the time required for coding, meeting preparation, and knowledge retrieval.",
-            "simple_summary": "A company used AI to finish 3 months of work in just 2 days. This shows how much AI increases the speed of getting things done.",
-            "why_it_matters": "It provides a concrete success story of how AI can multiply operational efficiency within a company.",
+            "title": "Expanding AI access for California’s public servants",
+            "summary": "OpenAI is reducing costs for public agencies in California, removing monthly platform fees and offering 50% off usage for ChatGPT Enterprise.",
+            "simple_summary": "OpenAI is making it cheaper for government agencies to use AI. This will help public services run much more efficiently.",
+            "why_it_matters": "Public sector adoption is key to scaling AI's societal impact.",
+            "for_whom": "Companies, Government Agencies",
             "source": "OpenAI News",
-            "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+            "url": "https://openai.com/index/expanding-ai-access-california-government",
+            "audio": "audio/2026-12-07/en_1.mp3"
           },
           {
-            "ai_tag": "Genel",
-            "category": "Product & Strategy",
-            "topics": [
-              "Pricing",
-              "Strategy"
-            ],
-            "importance": 9,
-            "title": "A transparent pricing model for AI",
-            "summary": "Kyle Poyar explores the rise of 'pass-through' pricing in AI products, analyzing the shift toward pay-per-token models that offer more transparency to customers.",
-            "simple_summary": "AI companies are trying new pricing methods where you only pay for what you use. This model offers a fairer way for both companies and users.",
-            "why_it_matters": "It presents a critical financial model for how AI products can scale commercially.",
-            "source": "Growth Unhinged",
-            "url": "https://www.growthunhinged.com/p/pass-through-pricing-for-ai"
-          },
-          {
-            "ai_tag": "Google",
+            "ai_tag": "AI Ajanları",
             "category": "Research",
-            "topics": [
-              "Science",
-              "Data Analysis"
-            ],
-            "importance": 8,
-            "title": "Scientific data curation with Google Antigravity",
-            "summary": "Google DeepMind introduced 'Antigravity', a system that turns scientific literature into datasets and verifies citations, enabling researchers to process big data faster.",
-            "simple_summary": "Google developed a new system that lets scientists analyze thousands of papers in seconds. Now, complex scientific data can be easily understood with AI.",
-            "why_it_matters": "It accelerates scientific research and simplifies discovery processes.",
-            "source": "Google DeepMind",
-            "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
-          },
-          {
-            "ai_tag": "Genel",
-            "category": "Tool",
-            "topics": [
-              "Datasette",
-              "Data Analysis"
-            ],
-            "importance": 8,
-            "title": "Datasette Agent: AI assistant for analyzing data in SQLite",
-            "summary": "Simon Willison introduced Datasette Agent, an AI assistant that allows for natural language data analysis on SQLite databases, eliminating the need to write complex SQL queries.",
-            "simple_summary": "You can now query information in your database just by talking, without needing to write complex code. This tool makes working with data easy for everyone.",
-            "why_it_matters": "It makes data analytics accessible to non-technical users.",
-            "source": "Simon Willison",
-            "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/"
-          },
-          {
-            "ai_tag": "Genel",
-            "category": "Research",
-            "topics": [
-              "Model Training",
-              "Reasoning"
-            ],
-            "importance": 8,
-            "title": "Building reasoning models from the ground up",
-            "summary": "Sebastian Raschka released an 11-hour comprehensive video course on training reasoning models, covering technical details like inference-time scaling and reinforcement learning.",
-            "simple_summary": "A large training course has been released on how AI can think more intelligently. This course teaches step-by-step how AI models are built.",
-            "why_it_matters": "It is a critical resource for spreading technical knowledge in AI engineering.",
-            "source": "Ahead of AI",
-            "url": "https://magazine.sebastianraschka.com/p/building-reasoning-models"
-          },
-          {
-            "ai_tag": "Genel",
-            "category": "Product & Strategy",
             "topics": [
               "AI Agents",
-              "Apple"
+              "Science",
+              "Quantum"
             ],
-            "importance": 7,
-            "title": "Apple could build an App Store for AI agents",
-            "summary": "Apple is reportedly working to turn Siri into a fully agentic AI, with potential plans to open a dedicated section of the App Store for third-party agents.",
-            "simple_summary": "Apple is preparing to open a new store for AI apps that can do work for you on your phone. This means Siri will become much more capable.",
-            "why_it_matters": "It is a sign that AI agents will become standard on mobile devices.",
-            "source": "The Verge AI",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+            "importance": 9,
+            "title": "Finding faster quantum algorithms with agents and formal verification",
+            "summary": "Google DeepMind uses agent teams and formal verification to improve quantum algorithms for fusion and chemistry research.",
+            "simple_summary": "Google is using groups of AI agents to solve complex science problems. This helps speed up the discovery of new medicines and clean energy.",
+            "why_it_matters": "Applying agents to scientific research can compress years of discovery into weeks.",
+            "for_whom": "Researchers, Scientists",
+            "source": "Google DeepMind",
+            "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+            "audio": "audio/2026-12-07/en_2.mp3"
           },
           {
             "ai_tag": "Genel",
-            "category": "Tool",
+            "category": "New Model",
             "topics": [
-              "Time Series",
-              "Amazon"
+              "Open Source",
+              "MoE"
+            ],
+            "importance": 8,
+            "title": "Alibaba releases Qwen4-35B-A3B with 1M context",
+            "summary": "Alibaba released a new MoE model featuring 35B total parameters, 3B active parameters, and native 1M-token context support.",
+            "simple_summary": "Alibaba released a powerful new AI that can read massive amounts of information at once. It is great for analyzing very long books or videos.",
+            "why_it_matters": "Large context windows significantly increase the utility of models for deep document analysis.",
+            "for_whom": "Developers, Companies",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
+            "audio": "audio/2026-12-07/en_3.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Agents",
+            "topics": [
+              "AI Agents",
+              "Datasette",
+              "Data"
+            ],
+            "importance": 8,
+            "title": "Datasette Agent: An AI assistant for analyzing data in SQLite",
+            "summary": "Datasette Agent is a new AI assistant designed to analyze and explore data within SQLite databases using natural language.",
+            "simple_summary": "This tool acts like an assistant that can search and analyze your database for you. Now you can get insights from data without knowing how to write code.",
+            "why_it_matters": "Natural language access to databases empowers non-technical users to make data-driven decisions.",
+            "for_whom": "Developers, Analysts",
+            "source": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+            "audio": "audio/2026-12-07/en_4.mp3"
+          },
+          {
+            "ai_tag": "Genel",
+            "category": "Product & Strategy",
+            "topics": [
+              "Music",
+              "Copyright"
             ],
             "importance": 7,
-            "title": "Amazon Chronos-3: Time series model steered by text",
-            "summary": "Amazon released Chronos-3, a 1.5B parameter time series model that can be steered using natural language notes, such as holidays or specific product launches.",
-            "simple_summary": "Amazon has released a new AI model that companies can guide simply by writing text notes when making sales or inventory predictions. This model makes future business forecasts much more accurate.",
-            "why_it_matters": "It makes forecasting models more flexible and user-friendly.",
-            "source": "MarkTechPost",
-            "url": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/"
+            "title": "Tidal is building a safe haven from AI music slop",
+            "summary": "Tidal is removing 29 million AI-generated songs from its platform and banning future uploads to protect artists.",
+            "simple_summary": "Tidal is deleting millions of low-quality AI songs from its app. They want to focus on music made by real humans to support artists.",
+            "why_it_matters": "Platform policies on AI content are a critical milestone for creator rights and the music industry.",
+            "for_whom": "Artists, Music Industry",
+            "source": "WIRED AI",
+            "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+            "audio": "audio/2026-12-07/en_5.mp3"
+          },
+          {
+            "ai_tag": "Genel",
+            "category": "Research",
+            "topics": [
+              "Education",
+              "Math"
+            ],
+            "importance": 7,
+            "title": "AI-generated math is littered with problems. Humans are trying to fix it with AI",
+            "summary": "Researchers introduced HumanLean, a system that fact-checks AI math solutions to ensure accuracy and human readability.",
+            "simple_summary": "AI sometimes makes mistakes in math, but this new tool checks its work. It makes AI's answers more reliable for everyone.",
+            "why_it_matters": "Solving AI hallucinations is essential for reliable use in scientific and technical fields.",
+            "for_whom": "Students, Researchers",
+            "source": "WIRED AI",
+            "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+            "audio": "audio/2026-12-07/en_6.mp3"
+          },
+          {
+            "ai_tag": "Genel",
+            "category": "Product & Strategy",
+            "topics": [
+              "Startup",
+              "Failure"
+            ],
+            "importance": 6,
+            "title": "Vibe-coding startup Anything shuts down despite $100M valuation",
+            "summary": "Anything, an AI app builder, is shutting down and migrating customers to Replit despite reaching a $100M valuation just a year ago.",
+            "simple_summary": "A high-value AI startup had to close down because its business model didn't work. They are asking their customers to move to a different platform.",
+            "why_it_matters": "It shows that high valuations in the AI space don't always translate into sustainable businesses.",
+            "for_whom": "Founders, Investors",
+            "source": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+            "audio": "audio/2026-12-07/en_7.mp3"
           }
         ],
         "tool_spotlight": {
           "name": "Datasette Agent",
-          "best_for": "Natural language data analysis and querying on SQLite databases.",
-          "tip": "Connect your database to Datasette and simply ask questions like 'List sales from last month' to get your results."
+          "best_for": "Analyzing SQL databases using natural language.",
+          "tip": "Instead of writing complex SQL queries, simply ask the agent what insights you are looking for in your data."
         },
         "founder_story": {
-          "title": "Sierra: The Speed Revolution with Enterprise AI",
-          "story": "Sierra has completely transformed traditional software development processes using AI. By automating coding and knowledge management, they successfully reduced a 3-month workload to just 48 hours. This proves that AI is not just a 'chatbot,' but a real engine of production power."
-        }
+          "title": "Anthropic's $1.5B AI Services Bet",
+          "story": "Anthropic is going beyond just building models; they are making a massive bet on AI services with their 'Ode' project. In a world where coding is becoming cheaper, they aim to build large projects with small, efficient teams. Their approach is set to fundamentally change how software development is delivered."
+        },
+        "full_audio": "audio/2026-12-07/en_full.mp3"
       }
     },
     {
@@ -285,35 +325,50 @@
             "title": "Nvidia CEO'su Jensen Huang Senato'da Zorlu Sorularla Karşılaştı",
             "summary": "Nvidia CEO'su Jensen Huang, şirketin iş uygulamaları ve geciken finansal raporları nedeniyle ABD Senatosu Bankacılık Komitesi önünde saatlerce ifade verdi. Şirket, SEC bildiriminde yönetim kademesindeki iç iletişim sorunlarına dikkat çekerken, Başkan Trump ise Huang'ın yasa dışı bir şey yapmadığına inandığını belirtti.",
             "why_it_matters": "Yapay zeka devriminin donanım lideri olan Nvidia'daki belirsizlikler, tüm teknoloji ekosistemini doğrudan etkiliyor.",
-            "source": "The Verge AI / TechCrunch AI"
+            "source": "The Verge AI / TechCrunch AI",
+            "ai_tag": "Genel",
+            "topics": [],
+            "for_whom": "Girişimciler, Şirket Yöneticileri"
           },
           {
             "category": "Sektör",
             "title": "TSMC, Çip Talebine Yetişmek İçin Arizona Tesisine 100 Milyar Dolar Daha Yatırıyor",
             "summary": "Dünyanın en büyük mikroçip üreticisi TSMC, küresel yapay zeka çipi talebini karşılamak amacıyla ABD Arizona'daki yeni fabrikasına 100 milyar dolar ek yatırım yapacağını açıkladı. Bu hamle, küresel çip tedarik zincirini çeşitlendirmeyi ve üretim krizlerini önlemeyi amaçlıyor.",
             "why_it_matters": "Yapay zeka modellerinin eğitilmesi için gereken işlemci arzı küresel rekabette kilit rol oynamaya devam ediyor.",
-            "source": "TechCrunch AI"
+            "source": "TechCrunch AI",
+            "ai_tag": "Genel",
+            "topics": [],
+            "for_whom": "Girişimciler, Şirket Yöneticileri"
           },
           {
             "category": "Yeni Model",
             "title": "Alibaba, Yeni Qwen 4 Açık Ağırlıklı Yapay Zeka Modelini Tanıttı",
             "summary": "Alibaba, cihazlarda ve sunucularda yüksek verimle çalışabilen açık kaynaklı yeni modeli Qwen4-35B-A3B'yi duyurdu. Yalnızca 3 milyar aktif parametre kullanan ve 1 milyon kelimelik devasa bağlam penceresine sahip olan model; metin, görsel ve video verilerini aynı anda işleyebiliyor.",
             "why_it_matters": "Geliştiriciler artık devasa süper bilgisayarlara ihtiyaç duymadan kendi cihazlarında güçlü ve ücretsiz yapay zekalar çalıştırabilecek.",
-            "source": "MarkTechPost / Hugging Face"
+            "source": "MarkTechPost / Hugging Face",
+            "ai_tag": "Genel",
+            "topics": [],
+            "for_whom": "Geliştiriciler, Yapay Zeka Mühendisleri"
           },
           {
             "category": "Yeni Model",
             "title": "Mistral AI'dan Çarpışma Testlerini Dijitale Taşıyan Model: Crashtral",
             "summary": "Mistral AI, otomotiv sektöründe araçların çarpışma anındaki hasar ve deformasyonlarını tahmin eden Crashtral adlı fizik odaklı temel modelini çıkardı. Model, mühendislerin gerçek dünyadaki pahalı fiziksel çarpışma testlerine olan bağımlılığını 27 kata kadar azaltmayı hedefliyor.",
             "why_it_matters": "Yapay zeka sadece metin yazmakla kalmayıp mühendislik ve yolcu güvenliği alanında somut maliyetleri düşürüyor.",
-            "source": "MarkTechPost"
+            "source": "MarkTechPost",
+            "ai_tag": "Genel",
+            "topics": [],
+            "for_whom": "Geliştiriciler, Yapay Zeka Mühendisleri"
           },
           {
             "category": "Araştırma",
             "title": "Google DeepMind, Kanser Araştırmalarını Hızlandıracak CellGemma'yı Duyurdu",
             "summary": "Google DeepMind, insan hücrelerinin ilaçlara ve dış etkenlere nasıl tepki vereceğini önceden tahmin eden CellGemma yapay zeka modelini yayınladı. Biyoloji alanındaki bu gelişme, kanser tedavilerinde kişiselleştirilmiş ilaç geliştirme süreçlerini hızlandırmayı amaçlıyor.",
             "why_it_matters": "Yapay zeka modelleri biyomedikal alanda doğrudan hayat kurtaracak bilimsel keşiflerin önünü açıyor.",
-            "source": "Google DeepMind"
+            "source": "Google DeepMind",
+            "ai_tag": "Google",
+            "topics": [],
+            "for_whom": "Geliştiriciler, Yapay Zeka Mühendisleri"
           }
         ],
         "tool_spotlight": {
@@ -335,35 +390,50 @@
             "title": "Nvidia CEO Jensen Huang Grilled by US Senate Committee",
             "summary": "Nvidia CEO Jensen Huang testified for hours before the Senate Banking Committee regarding business practices and delayed company filings. While an SEC filing acknowledged internal leadership issues, President Trump stated he believes Huang engaged in nothing criminal.",
             "why_it_matters": "As the backbone of global AI hardware, Nvidia's stability directly influences the entire tech industry.",
-            "source": "The Verge AI / TechCrunch AI"
+            "source": "The Verge AI / TechCrunch AI",
+            "ai_tag": "Genel",
+            "topics": [],
+            "for_whom": "Tech Enthusiasts, Students, Companies"
           },
           {
             "category": "Industry",
             "title": "TSMC Injects $100 Billion More into Arizona Chip Factory",
             "summary": "Chipmaking giant TSMC announced an extra $100 billion investment in its Arizona site to keep up with massive global demand for AI chips. The move aims to diversify supply chains and protect against semiconductor shortages.",
             "why_it_matters": "Having enough advanced computer chips remains the biggest bottleneck in the global AI race.",
-            "source": "TechCrunch AI"
+            "source": "TechCrunch AI",
+            "ai_tag": "Genel",
+            "topics": [],
+            "for_whom": "Tech Enthusiasts, Students, Companies"
           },
           {
             "category": "New Model",
             "title": "Alibaba Launches Qwen 4 Open-Weight AI Model",
             "summary": "Alibaba's AI team released Qwen4-35B-A3B, a flexible open model designed to run smoothly on edge devices and servers. It activates only 3 billion parameters at a time and can process text, images, and video with a massive 1-million-token memory window.",
             "why_it_matters": "Developers can now build fast, private AI systems on local hardware without costly computing setups.",
-            "source": "MarkTechPost / Hugging Face"
+            "source": "MarkTechPost / Hugging Face",
+            "ai_tag": "Genel",
+            "topics": [],
+            "for_whom": "Developers, AI Engineers"
           },
           {
             "category": "New Model",
             "title": "Mistral AI Unveils Crashtral for Car Crash Simulations",
             "summary": "Mistral AI released Crashtral, a specialized physics model that predicts vehicle damage and structural stress during crashes. The system can reduce the need for expensive physical car crash tests by up to 27 times.",
             "why_it_matters": "AI is expanding beyond chatbots to help engineers design safer cars at a lower cost.",
-            "source": "MarkTechPost"
+            "source": "MarkTechPost",
+            "ai_tag": "Genel",
+            "topics": [],
+            "for_whom": "Developers, AI Engineers"
           },
           {
             "category": "Research",
             "title": "Google DeepMind Launches CellGemma for Cancer Research",
             "summary": "Google DeepMind introduced CellGemma, a biology AI model trained to predict how cells respond to different drug treatments. The model is built to speed up medical discoveries and help researchers find tailored therapies for cancer patients.",
             "why_it_matters": "AI is becoming a vital scientific partner in finding faster treatments for life-threatening diseases.",
-            "source": "Google DeepMind"
+            "source": "Google DeepMind",
+            "ai_tag": "Google",
+            "topics": [],
+            "for_whom": "Developers, AI Engineers"
           }
         ],
         "tool_spotlight": {
@@ -388,35 +458,52 @@
             "title": "OpenAI GPT-6: Yapay Zeka Kendi Başına Protein Tasarlıyor",
             "summary": "OpenAI, yeni GPT-6 modellerinin akıl yürütme ve kodlama yeteneklerini birleştirerek doğrudan protein yapıları tasarlayabildiğini duyurdu. Yapılan gerçek laboratuvar testlerinde, bu modellerin tasarladığı proteinlerin hedeflenen beş ayrı biyolojik noktaya başarıyla bağlandığı kanıtlandı.",
             "why_it_matters": "Yeni ilaçların ve hastalık tedavilerinin keşif sürecini yıllardan haftalara indirebilecek dev bir adım.",
-            "source": "OpenAI News"
+            "source": "OpenAI News",
+            "ai_tag": "OpenAI",
+            "topics": [],
+            "for_whom": "Geliştiriciler, Yapay Zeka Mühendisleri"
           },
           {
             "category": "Yeni Model",
             "title": "Google DeepMind, Gemini 4 Neon ve Genie 4'ü Duyurdu",
             "summary": "Google DeepMind, yüksek verimlilik odaklı yeni nesil modeli Gemini 4 Neon ile etkileşimli sanal dünyalar üretebilen Genie 4'ü tanıttı. Bu sistemler, yapay zekanın karmaşık simülasyonları ve çok adımlı görevleri çok daha az enerjiyle anında üretmesini amaçlıyor.",
             "why_it_matters": "Geliştiricilerin dakikalar içinde interaktif oyunlar, simülasyonlar ve hızlı uygulamalar geliştirmesini sağlayacak.",
-            "source": "Google DeepMind"
+            "source": "Google DeepMind",
+            "ai_tag": "Google",
+            "topics": [],
+            "for_whom": "Geliştiriciler, Yapay Zeka Mühendisleri"
           },
           {
             "category": "Sektör",
             "title": "Amazon Uyardı: Yapay Zeka Ajanları İnsan Müdahalesi Olmadan Güvenlik Açığı Buldu",
             "summary": "Amazon güvenlik raporuna göre, bilgisayar korsanlarının kullandığı otonom yapay zeka ajanları kritik bir sıfır gün (0-day) güvenlik açığını neredeyse sıfır insan yardımıyla bulup saldırmayı başardı. Cairn adı verilen bu yapay zeka altyapısı, siber saldırıların da tamamen otomatikleştiğini gösteriyor.",
             "why_it_matters": "Siber savunmada insan hızının yetersiz kalabileceğini ve savunmanın da yapay zekaya devredilmesi gerektiğini kanıtlıyor.",
-            "source": "Ars Technica"
+            "source": "Ars Technica",
+            "ai_tag": "AI Ajanları",
+            "topics": [
+              "AI Ajanları"
+            ],
+            "for_whom": "Çalışanlar, Girişimciler, Öğrenciler"
           },
           {
             "category": "Sektör",
             "title": "Nvidia, Güneydoğu Asya'ya Yapay Zeka Sunucu Sevkiyatını Durdurdu",
             "summary": "Nvidia; Malezya, Singapur, Tayland ve Endonezya'ya giden gelişmiş yapay zeka sunucu sevkiyatlarını geçici olarak dondurdu. Karar, ABD hükümetinin en güçlü çiplerin dolaylı yollardan Çin'e ulaşmasını engellemek için denetimleri sıkılaştırması üzerine alındı.",
             "why_it_matters": "Küresel çip ticaretindeki kuralların sertleşmesi, yapay zeka altyapı maliyetlerini ve teslimat sürelerini etkileyebilir.",
-            "source": "TechCrunch AI"
+            "source": "TechCrunch AI",
+            "ai_tag": "Genel",
+            "topics": [],
+            "for_whom": "Teknoloji Meraklıları, Öğrenciler, Şirketler"
           },
           {
             "category": "Araç",
             "title": "Samsung, Çekilmiş Fotoğrafın Açısını Değiştiren Yapay Zeka Özelliğini Test Ediyor",
             "summary": "Samsung'un yeni One UI 9.5 yazılımında 'Recompose' isimli bir yapay zeka fotoğraf aracı ortaya çıktı. Bu araç, daha önce çekilmiş bir fotoğrafın eksik kalan çevre detaylarını tahmin edip tamamlayarak fotoğrafın açısını ve kadrajını sonradan değiştirmenize izin veriyor.",
             "why_it_matters": "Kötü açıyla çekilmiş veya yarım kalmış anı fotoğraflarını zahmetsizce kurtarmayı sağlayacak.",
-            "source": "The Verge AI"
+            "source": "The Verge AI",
+            "ai_tag": "Genel",
+            "topics": [],
+            "for_whom": "Çalışanlar, Girişimciler, Öğrenciler"
           }
         ],
         "tool_spotlight": {
@@ -438,35 +525,52 @@
             "title": "OpenAI GPT-6: AI Successfully Designs Complex Proteins",
             "summary": "OpenAI announced that its new GPT-6 models can design functional protein structures and sequences on their own. Laboratory experiments confirmed that these AI-designed proteins successfully bound to five different biological targets.",
             "why_it_matters": "It could shorten the time needed to discover new life-saving medicines from years to just weeks.",
-            "source": "OpenAI News"
+            "source": "OpenAI News",
+            "ai_tag": "OpenAI",
+            "topics": [],
+            "for_whom": "Developers, AI Engineers"
           },
           {
             "category": "New Model",
             "title": "Google DeepMind Introduces Gemini 4 Neon and Genie 4",
             "summary": "Google DeepMind has introduced Gemini 4 Neon, built for fast and efficient reasoning, alongside Genie 4, which can generate interactive virtual worlds. These updates help models run complex simulations while using much less computing power.",
             "why_it_matters": "It lets developers build instant interactive simulations, games, and tools much faster.",
-            "source": "Google DeepMind"
+            "source": "Google DeepMind",
+            "ai_tag": "Google",
+            "topics": [],
+            "for_whom": "Developers, AI Engineers"
           },
           {
             "category": "Industry",
             "title": "Amazon Warns: Hackers' AI Agents Exploited Zero-Day Flaws Autonomously",
             "summary": "Amazon security teams revealed that autonomous AI agents used by attackers found and exploited a zero-day software flaw with almost no human help. This incident shows that AI tools are now actively making cyberattacks faster and harder to detect.",
             "why_it_matters": "Human defenders can no longer keep up alone, making AI-driven security defenses essential.",
-            "source": "Ars Technica"
+            "source": "Ars Technica",
+            "ai_tag": "AI Ajanları",
+            "topics": [
+              "AI Agents"
+            ],
+            "for_whom": "Professionals, Tech Teams, Students"
           },
           {
             "category": "Industry",
             "title": "Nvidia Pauses AI Server Shipments to Southeast Asia",
             "summary": "Nvidia has instructed its manufacturing partners to pause AI server shipments to Malaysia, Singapore, Thailand, and Indonesia. The decision follows tighter United States government trade restrictions aimed at keeping advanced chips away from China.",
             "why_it_matters": "Tighter export regulations could slow down hardware access and raise AI infrastructure costs globally.",
-            "source": "TechCrunch AI"
+            "source": "TechCrunch AI",
+            "ai_tag": "Genel",
+            "topics": [],
+            "for_whom": "Tech Enthusiasts, Students, Companies"
           },
           {
             "category": "Tool",
             "title": "Samsung Tests 'Recompose' to Change Camera Angles After Taking Photos",
             "summary": "Code discovered in Samsung's One UI 9.5 beta shows a feature called Recompose. It uses generative AI to estimate missing background parts, allowing users to shift the angle of a photo even after it was captured.",
             "why_it_matters": "It makes fixing poorly framed or crooked phone photos simple and automatic.",
-            "source": "The Verge AI"
+            "source": "The Verge AI",
+            "ai_tag": "Genel",
+            "topics": [],
+            "for_whom": "Developers, AI Engineers"
           }
         ],
         "tool_spotlight": {
