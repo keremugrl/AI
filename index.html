@@ -29,7 +29,6 @@
       line-height: 1.6;
     }
 
-    /* Hareketli Arka Plan Işıkları */
     .bg-orbs {
       position: fixed;
       inset: 0;
@@ -64,7 +63,7 @@
     }
 
     @keyframes fadeUp {
-      from { opacity: 0; transform: translateY(24px); }
+      from { opacity: 0; transform: translateY(20px); }
       to { opacity: 1; transform: translateY(0); }
     }
 
@@ -79,7 +78,6 @@
       padding: 24px 20px 80px;
     }
 
-    /* Üst Menü */
     header {
       display: flex;
       justify-content: space-between;
@@ -87,7 +85,7 @@
       flex-wrap: wrap;
       gap: 14px;
       padding: 14px 20px;
-      background: rgba(15, 23, 42, 0.72);
+      background: rgba(15, 23, 42, 0.75);
       backdrop-filter: blur(16px);
       border: 1px solid var(--border);
       border-radius: 18px;
@@ -119,11 +117,7 @@
       animation: pulseDot 2s infinite;
     }
 
-    .controls {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
+    .controls { display: flex; align-items: center; gap: 10px; }
 
     select, .lang-btn {
       background: rgba(30, 41, 59, 0.85);
@@ -143,25 +137,61 @@
       transform: translateY(-1px);
     }
 
-    /* Hero Alanı */
+    /* Yapay Zeka Filtre Çubuğu */
+    .filter-bar {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin: 22px 0 8px;
+      animation: fadeUp 0.65s ease 0.08s both;
+    }
+
+    .filter-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(15, 23, 42, 0.72);
+      color: #cbd5e1;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.22s ease;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--accent2);
+      color: #fff;
+      transform: translateY(-1px);
+    }
+
+    .filter-btn.active {
+      background: linear-gradient(135deg, var(--accent1), var(--accent2));
+      border-color: transparent;
+      color: #fff;
+      box-shadow: 0 0 20px rgba(99, 102, 241, 0.45);
+    }
+
+    .filter-count {
+      font-size: 0.74rem;
+      padding: 1px 7px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.14);
+    }
+
     .hero {
-      margin-top: 28px;
-      padding: 32px;
+      margin-top: 20px;
+      padding: 30px;
       border-radius: 24px;
       background: linear-gradient(135deg, rgba(99, 102, 241, 0.16), rgba(6, 182, 212, 0.10));
       backdrop-filter: blur(18px);
       border: 1px solid rgba(99, 102, 241, 0.3);
-      position: relative;
-      overflow: hidden;
       animation: fadeUp 0.7s ease 0.1s both;
     }
 
-    .meta-row {
-      display: flex;
-      gap: 10px;
-      flex-wrap: wrap;
-      margin-bottom: 14px;
-    }
+    .meta-row { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 14px; }
 
     .pill {
       font-size: 0.78rem;
@@ -175,23 +205,14 @@
 
     .hero h1 {
       font-family: 'Space Grotesk', sans-serif;
-      font-size: clamp(1.6rem, 4vw, 2.35rem);
+      font-size: clamp(1.55rem, 4vw, 2.3rem);
       line-height: 1.25;
       margin-bottom: 14px;
     }
 
-    .hero p {
-      color: #cbd5e1;
-      font-size: 1.02rem;
-      max-width: 760px;
-    }
+    .hero p { color: #cbd5e1; font-size: 1rem; max-width: 760px; }
 
-    .share-bar {
-      display: flex;
-      gap: 10px;
-      flex-wrap: wrap;
-      margin-top: 22px;
-    }
+    .share-bar { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 20px; }
 
     .btn {
       display: inline-flex;
@@ -209,21 +230,16 @@
     .btn-wa { background: #22c55e; color: #052e16; box-shadow: 0 4px 20px rgba(34, 197, 94, 0.3); }
     .btn-copy { background: rgba(255,255,255,0.1); color: #fff; border: 1px solid var(--border); }
 
-    /* Bölüm Başlıkları */
     .section-title {
       font-family: 'Space Grotesk', sans-serif;
       font-size: 1.3rem;
-      margin: 36px 0 16px;
+      margin: 30px 0 14px;
       display: flex;
       align-items: center;
       gap: 10px;
     }
 
-    /* Haber Kartları */
-    .news-grid {
-      display: grid;
-      gap: 16px;
-    }
+    .news-grid { display: grid; gap: 16px; }
 
     .card {
       background: var(--card);
@@ -232,7 +248,7 @@
       border-radius: 20px;
       padding: 24px;
       transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
-      animation: fadeUp 0.6s ease both;
+      animation: fadeUp 0.55s ease both;
     }
 
     .card:hover {
@@ -245,9 +261,12 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 10px;
-      margin-bottom: 10px;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
     }
+
+    .badges-left { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 
     .badge {
       font-size: 0.75rem;
@@ -259,13 +278,47 @@
       border: 1px solid rgba(99, 102, 241, 0.35);
     }
 
-    .source { font-size: 0.8rem; color: var(--muted); }
+    .ai-badge {
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 4px 11px;
+      border-radius: 8px;
+      background: rgba(6, 182, 212, 0.18);
+      color: #67e8f9;
+      border: 1px solid rgba(6, 182, 212, 0.35);
+    }
+
+    .source-link {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: #38bdf8;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 4px 10px;
+      border-radius: 8px;
+      background: rgba(56, 189, 248, 0.1);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      transition: all 0.2s ease;
+    }
+    .source-link:hover {
+      background: rgba(56, 189, 248, 0.22);
+      color: #fff;
+    }
 
     .card h3 {
       font-family: 'Space Grotesk', sans-serif;
       font-size: 1.18rem;
       margin-bottom: 10px;
     }
+
+    .card h3 a {
+      color: var(--text);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    .card h3 a:hover { color: #38bdf8; }
 
     .card p { color: #cbd5e1; font-size: 0.96rem; }
 
@@ -279,7 +332,31 @@
       color: #e2e8f0;
     }
 
-    /* Alt 2'li Özel Kartlar */
+    .card-footer {
+      margin-top: 14px;
+      display: flex;
+      justify-content: flex-end;
+    }
+
+    .read-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: #fff;
+      text-decoration: none;
+      padding: 8px 14px;
+      border-radius: 10px;
+      background: rgba(99, 102, 241, 0.25);
+      border: 1px solid rgba(99, 102, 241, 0.45);
+      transition: all 0.2s ease;
+    }
+    .read-btn:hover {
+      background: var(--accent1);
+      transform: translateX(2px);
+    }
+
     .spotlight-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -299,7 +376,7 @@
 
     .empty-state {
       text-align: center;
-      padding: 60px 20px;
+      padding: 48px 20px;
       color: var(--muted);
     }
 
@@ -344,33 +421,55 @@
     let allReports = [];
     let currentLang = 'tr';
     let currentIndex = 0;
+    let selectedAI = 'ALL';
+
+    const AI_FILTERS = ['ALL', 'OpenAI', 'Google', 'Anthropic', 'Meta', 'xAI', 'Genel'];
 
     const uiText = {
       tr: {
-        readTime: '⏱️ ~2 dk okuma',
+        all: 'Tümü',
+        other: 'Genel',
+        readTime: '⏱️ ~3 dk okuma',
         topNews: '⚡ Günün Öne Çıkan Gelişmeleri',
         why: 'Neden önemli?',
+        readMore: 'Habere Git ↗',
         toolTitle: '🛠️ Günün Yapay Zeka Aracı',
         bestFor: 'En iyi olduğu alan:',
         founderTitle: '🚀 Kurucu & Sektör Hikayesi',
         shareWa: "WhatsApp'ta Paylaş",
         copy: 'Özeti Kopyala',
         copied: 'Kopyalandı ✓',
-        noData: 'Henüz ilk rapor oluşturulmadı. GitHub Actions sekmesinden "Run workflow" butonuna basarak ilk raporu hemen üretebilirsin!'
+        noFiltered: 'Bugün seçtiğin yapay zeka ile ilgili öne çıkan haber yok. Diğerlerine göz atabilirsin!',
+        noData: 'Henüz rapor bulunamadı. GitHub Actions sekmesinden "Run workflow" butonuna basarak raporu üretebilirsin!'
       },
       en: {
-        readTime: '⏱️ ~2 min read',
+        all: 'All',
+        other: 'General',
+        readTime: '⏱️ ~3 min read',
         topNews: '⚡ Top AI Developments Today',
         why: 'Why it matters:',
+        readMore: 'Read Article ↗',
         toolTitle: '🛠️ AI Tool of the Day',
         bestFor: 'Best for:',
         founderTitle: '🚀 Founder & Industry Story',
         shareWa: 'Share on WhatsApp',
         copy: 'Copy Summary',
         copied: 'Copied ✓',
-        noData: 'No report generated yet. Run the workflow in GitHub Actions to generate your first daily brief!'
+        noFiltered: 'No featured news for this AI today. Try selecting another filter!',
+        noData: 'No report found yet. Run the workflow in GitHub Actions to generate your daily brief!'
       }
     };
+
+    function detectTag(item) {
+      if (item.ai_tag && AI_FILTERS.includes(item.ai_tag)) return item.ai_tag;
+      const text = `${item.title || ''} ${item.summary || ''} ${item.source || ''}`.toLowerCase();
+      if (text.includes('openai') || text.includes('chatgpt') || text.includes('gpt-')) return 'OpenAI';
+      if (text.includes('google') || text.includes('gemini') || text.includes('deepmind')) return 'Google';
+      if (text.includes('anthropic') || text.includes('claude')) return 'Anthropic';
+      if (text.includes('meta') || text.includes('llama') || text.includes('muse')) return 'Meta';
+      if (text.includes('xai') || text.includes('grok')) return 'xAI';
+      return 'Genel';
+    }
 
     async function init() {
       try {
@@ -384,6 +483,7 @@
         select.innerHTML = allReports.map((r, i) => `<option value="${i}">${r.date}</option>`).join('');
         select.addEventListener('change', (e) => {
           currentIndex = Number(e.target.value);
+          selectedAI = 'ALL';
           render();
         });
 
@@ -404,7 +504,7 @@
         `⚡ AI PULSE — ${report.date}`,
         `*${r.headline}*`,
         '',
-        ...r.news.map((n, i) => `${i + 1}. ${n.title}: ${n.why_it_matters}`),
+        ...r.news.slice(0, 5).map((n, i) => `${i + 1}. ${n.title} (${n.source}): ${n.why_it_matters}`),
         '',
         `🛠️ ${r.tool_spotlight.name}: ${r.tool_spotlight.best_for}`,
         `🔗 ${window.location.href}`
@@ -418,17 +518,58 @@
       const r = report[currentLang];
       const t = uiText[currentLang];
 
-      const newsHtml = r.news.map((item, idx) => `
-        <article class="card" style="animation-delay: ${0.12 + idx * 0.08}s">
-          <div class="card-top">
-            <span class="badge">${item.category}</span>
-            <span class="source">${item.source}</span>
-          </div>
-          <h3>${item.title}</h3>
-          <p>${item.summary}</p>
-          <div class="why-box"><strong>${t.why}</strong> ${item.why_it_matters}</div>
-        </article>
-      `).join('');
+      const enrichedNews = r.news.map(item => ({ ...item, _tag: detectTag(item) }));
+
+      const counts = { ALL: enrichedNews.length };
+      AI_FILTERS.slice(1).forEach(tag => {
+        counts[tag] = enrichedNews.filter(n => n._tag === tag).length;
+      });
+
+      const filteredNews = selectedAI === 'ALL'
+        ? enrichedNews
+        : enrichedNews.filter(n => n._tag === selectedAI);
+
+      const filterHtml = AI_FILTERS.map(tag => {
+        const label = tag === 'ALL' ? t.all : (tag === 'Genel' ? t.other : tag);
+        const activeClass = selectedAI === tag ? 'active' : '';
+        return `
+          <button class="filter-btn ${activeClass}" data-filter="${tag}">
+            <span>${label}</span>
+            <span class="filter-count">${counts[tag] || 0}</span>
+          </button>
+        `;
+      }).join('');
+
+      const newsHtml = filteredNews.length
+        ? filteredNews.map((item, idx) => {
+            const hasUrl = item.url && item.url.startsWith('http');
+            const titleHtml = hasUrl
+              ? `<a href="${item.url}" target="_blank" rel="noopener noreferrer">${item.title}</a>`
+              : item.title;
+            const sourceHtml = hasUrl
+              ? `<a class="source-link" href="${item.url}" target="_blank" rel="noopener noreferrer">📰 ${item.source} ↗</a>`
+              : `<span class="source-link">📰 ${item.source}</span>`;
+            const readBtnHtml = hasUrl
+              ? `<div class="card-footer"><a class="read-btn" href="${item.url}" target="_blank" rel="noopener noreferrer">${t.readMore}</a></div>`
+              : '';
+
+            return `
+              <article class="card" style="animation-delay: ${0.06 + idx * 0.06}s">
+                <div class="card-top">
+                  <div class="badges-left">
+                    <span class="ai-badge">${item._tag === 'Genel' ? t.other : item._tag}</span>
+                    <span class="badge">${item.category}</span>
+                  </div>
+                  ${sourceHtml}
+                </div>
+                <h3>${titleHtml}</h3>
+                <p>${item.summary}</p>
+                <div class="why-box"><strong>${t.why}</strong> ${item.why_it_matters}</div>
+                ${readBtnHtml}
+              </article>
+            `;
+          }).join('')
+        : `<div class="card empty-state">${t.noFiltered}</div>`;
 
       document.getElementById('app').innerHTML = `
         <section class="hero">
@@ -446,22 +587,30 @@
         </section>
 
         <h2 class="section-title">${t.topNews}</h2>
+        <div class="filter-bar">${filterHtml}</div>
         <div class="news-grid">${newsHtml}</div>
 
         <div class="spotlight-grid">
-          <div class="card tool-card" style="animation-delay: 0.4s">
+          <div class="card tool-card" style="animation-delay: 0.3s">
             <span class="badge">${t.toolTitle}</span>
             <h3 style="margin-top:12px">${r.tool_spotlight.name}</h3>
             <p style="margin-bottom:10px"><strong>${t.bestFor}</strong> ${r.tool_spotlight.best_for}</p>
             <p>${r.tool_spotlight.tip}</p>
           </div>
-          <div class="card founder-card" style="animation-delay: 0.5s">
+          <div class="card founder-card" style="animation-delay: 0.4s">
             <span class="badge">${t.founderTitle}</span>
             <h3 style="margin-top:12px">${r.founder_story.title}</h3>
             <p>${r.founder_story.story}</p>
           </div>
         </div>
       `;
+
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          selectedAI = btn.dataset.filter;
+          render();
+        });
+      });
 
       const shareText = buildShareText(report, r);
       document.getElementById('waBtn').onclick = () => {
