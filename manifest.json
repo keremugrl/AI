@@ -1,0 +1,9 @@
+{
+  "name": "AI PULSE — Günlük Yapay Zeka Özeti",
+  "short_name": "AI PULSE",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#050816",
+  "theme_color": "#050816",
+  "description": "Global yapay zeka haberleri, ajanlar ve strateji özetleri."
+}
