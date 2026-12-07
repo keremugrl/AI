@@ -4,177 +4,273 @@
     {
       "date": "2026-12-07",
       "tr": {
-        "headline": "OpenAI ve Anthropic, internet kriptografisindeki güvenlik açıklarına karşı uyarıda bulundu.",
-        "tldr": "Bugün yapay zeka dünyasında hem güvenlik endişeleri hem de yeni nesil model duyuruları ön planda. Büyük teknoloji şirketleri, internetin temelini oluşturan şifreleme sistemlerindeki riskleri tartışmaya açtı.",
+        "headline": "Yapay zeka dünyasında ajanların yükselişi ve iş süreçlerinde köklü değişimler.",
+        "tldr": "Bugün, yapay zeka ajanlarının iş süreçlerini nasıl dönüştürdüğü ve şirketlerin bu yeni döneme nasıl uyum sağladığı öne çıkıyor. Ayrıca yeni nesil açık kaynak modellerin yetenekleri hızla artıyor.",
         "news": [
           {
+            "ai_tag": "Genel",
+            "category": "AI Ajanları",
+            "topics": [
+              "AI Ajanları",
+              "İş Süreçleri"
+            ],
+            "importance": 10,
+            "title": "Kurumsal yapay zeka boşluğu: Çok oyunculu dünyada tek oyunculu ajanlar",
+            "summary": "Ethan Mollick, şirketlerin yapay zekayı sadece bireysel verimlilik aracı olarak değil, kurumsal bir ekosistem olarak kurgulaması gerektiğini vurguluyor. Ajanların artık iş süreçlerini bütünüyle yönetebilecek olgunluğa eriştiği belirtiliyor.",
+            "simple_summary": "Şirketler yapay zekayı sadece kişisel işleri için değil, tüm departmanları yöneten bir sistem olarak kullanmalı. Bu değişim, çalışma şeklimizi kökten değiştirecek.",
+            "why_it_matters": "Kurumsal verimlilik için yapay zekanın sadece bir araç değil, bir iş ortağına dönüşmesi gerektiğini gösteriyor.",
+            "source": "One Useful Thing",
+            "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap"
+          },
+          {
             "ai_tag": "OpenAI",
-            "category": "Araştırma",
-            "title": "OpenAI ve Anthropic'ten kriptografi uyarısı",
-            "summary": "OpenAI ve Anthropic, mevcut internet şifreleme yöntemlerinde bazı zayıflıklar tespit ettiklerini açıkladı. Şirketler, NIST'in kuantum sonrası güvenlik standartlarına hızlı geçiş yapılmasını destekliyor.",
-            "why_it_matters": "İnternet güvenliğinin temelini oluşturan sistemlerin güncellenmesi gerektiği konusunda kritik bir uyarı.",
-            "source": "OpenAI News",
-            "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
-          },
-          {
-            "ai_tag": "Google",
-            "category": "Yeni Model",
-            "title": "Gemini 4 Neon tanıtıldı",
-            "summary": "Google, en yeni yapay zeka modeli Gemini 4 Neon'u duyurdu. Modelin yetenekleri ve kullanım alanları hakkında detaylar paylaşılmaya başlandı.",
-            "why_it_matters": "Google'ın yapay zeka ekosistemindeki en güncel ve güçlü modelini temsil ediyor.",
-            "source": "Google DeepMind",
-            "url": "https://deepmind.google/blog/introducing-gemini-4-neon/"
-          },
-          {
-            "ai_tag": "Genel",
-            "category": "Sektör",
-            "title": "YouTube yapay zeka müziklerini gelir paylaşımından çıkarıyor",
-            "summary": "YouTube, platformdaki yapay zeka tarafından üretilmiş müzikleri para kazanma havuzundan çıkaracağını duyurdu. Ayrıca, taklitleri belirlemek için yeni bir tespit aracı geliştiriliyor.",
-            "why_it_matters": "Yapay zeka ile üretilen içeriklerin telif hakları ve gelir modelleri üzerindeki etkisini gösteriyor.",
-            "source": "The Verge AI",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
-          },
-          {
-            "ai_tag": "Google",
             "category": "Araç",
-            "title": "MedGemma 2: Tıbbi yapay zeka modeli",
-            "summary": "Google, tıp dünyası için özel olarak eğitilen MedGemma 2 modelini yayınladı. Model, araç çağırma (tool calling) özelliği sayesinde tıbbi görevlerde daha etkili çalışabiliyor.",
-            "why_it_matters": "Yapay zekanın sağlık sektöründe daha spesifik ve güvenilir bir asistan haline gelmesini sağlıyor.",
-            "source": "MarkTechPost",
-            "url": "https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/"
+            "topics": [
+              "Kodlama",
+              "Verimlilik"
+            ],
+            "importance": 9,
+            "title": "Sierra, Codex ile 3 aylık işi 2 günde tamamladı",
+            "summary": "Sierra şirketi, OpenAI Codex'i kullanarak dahili AI platformunu hızla ölçeklendirdi. Çalışanların kod yazma, toplantılara hazırlanma ve bilgiye erişim süreçleri dramatik şekilde kısaldı.",
+            "simple_summary": "Bir şirket yapay zeka kullanarak 3 ay sürecek işlerini sadece 2 günde bitirdi. Bu, yapay zekanın iş yapış hızını ne kadar artırdığını gösteriyor.",
+            "why_it_matters": "Yapay zekanın şirket içindeki operasyonel verimliliği nasıl katlayabileceğine dair somut bir başarı hikayesi sunuyor.",
+            "source": "OpenAI News",
+            "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
           },
           {
             "ai_tag": "Genel",
-            "category": "Sektör",
-            "title": "Apple yapay zeka aracı mağazası kurabilir",
-            "summary": "Apple'ın Siri'yi tamamen otonom bir yapay zeka asistanına dönüştürme planları kapsamında, üçüncü taraf eklentiler için özel bir uygulama mağazası açabileceği konuşuluyor.",
-            "why_it_matters": "Yapay zeka asistanlarının mobil cihazlarda çok daha yetenekli ve geniş kapsamlı kullanılmasına kapı açıyor.",
+            "category": "Ürün & Strateji",
+            "topics": [
+              "Fiyatlandırma",
+              "Strateji"
+            ],
+            "importance": 9,
+            "title": "Yapay zeka için şeffaf fiyatlandırma modelleri",
+            "summary": "Kyle Poyar, yapay zeka ürünlerinde 'pass-through' fiyatlandırma modelinin yükselişini inceliyor. Müşterilerin, kullandıkları token kadar ödeme yapma modeline geçişleri analiz ediliyor.",
+            "simple_summary": "Yapay zeka şirketleri artık kullandığınız kadar ödeme yapmanızı sağlayan yeni fiyatlandırma yöntemleri deniyor. Bu model hem şirketler hem de kullanıcılar için daha adil bir yol sunuyor.",
+            "why_it_matters": "Yapay zeka ürünlerinin ticari olarak nasıl ölçekleneceği konusunda kritik bir finansal model sunuyor.",
+            "source": "Growth Unhinged",
+            "url": "https://www.growthunhinged.com/p/pass-through-pricing-for-ai"
+          },
+          {
+            "ai_tag": "Google",
+            "category": "Araştırma",
+            "topics": [
+              "Bilim",
+              "Veri Analizi"
+            ],
+            "importance": 8,
+            "title": "Google Antigravity ile bilimsel veri analizi",
+            "summary": "Google DeepMind, bilimsel literatürü veri setlerine dönüştüren ve alıntıları doğrulayan yeni 'Antigravity' sistemini tanıttı. Bu araç, araştırmacıların büyük verileri daha hızlı işlemesini sağlıyor.",
+            "simple_summary": "Google, bilim insanlarının binlerce makaleyi saniyeler içinde analiz etmesini sağlayan yeni bir sistem geliştirdi. Artık karmaşık bilimsel veriler yapay zeka ile kolayca anlamlandırılabiliyor.",
+            "why_it_matters": "Bilimsel araştırmaların hızını artırarak keşif süreçlerini kolaylaştırıyor.",
+            "source": "Google DeepMind",
+            "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+          },
+          {
+            "ai_tag": "Genel",
+            "category": "Araç",
+            "topics": [
+              "Datasette",
+              "Veri Analizi"
+            ],
+            "importance": 8,
+            "title": "Datasette Agent: SQLite verileri için yapay zeka asistanı",
+            "summary": "Simon Willison, SQLite veritabanları üzerinde çalışan ve doğal dil ile veri analizi yapmanızı sağlayan Datasette Agent aracını tanıttı. Karmaşık SQL sorguları yazmadan veri analizi mümkün oluyor.",
+            "simple_summary": "Artık karmaşık kodlar yazmadan sadece konuşarak veritabanınızdaki bilgileri sorgulayabilirsiniz. Bu araç, verilerle çalışmayı herkes için kolaylaştırıyor.",
+            "why_it_matters": "Veri analitiğini teknik olmayan kullanıcılar için erişilebilir kılıyor.",
+            "source": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/"
+          },
+          {
+            "ai_tag": "Genel",
+            "category": "Araştırma",
+            "topics": [
+              "Model Eğitimi",
+              "Reasoning"
+            ],
+            "importance": 8,
+            "title": "Akıl yürütme modellerini temelden inşa etmek",
+            "summary": "Sebastian Raschka, akıl yürütme modellerinin nasıl eğitileceğine dair 11 saatlik kapsamlı bir video kursu yayınladı. Ölçeklendirme ve pekiştirmeli öğrenme üzerine teknik detaylar içeriyor.",
+            "simple_summary": "Yapay zekanın nasıl daha akıllı düşünebileceğini anlatan büyük bir eğitim kursu yayınlandı. Bu kurs, yapay zeka modellerinin nasıl geliştirildiğini adım adım öğretiyor.",
+            "why_it_matters": "Yapay zeka mühendisliği alanında teknik bilginin yaygınlaşması için kritik bir kaynak.",
+            "source": "Ahead of AI",
+            "url": "https://magazine.sebastianraschka.com/p/building-reasoning-models"
+          },
+          {
+            "ai_tag": "Genel",
+            "category": "Ürün & Strateji",
+            "topics": [
+              "AI Ajanları",
+              "Apple"
+            ],
+            "importance": 7,
+            "title": "Apple, yapay zeka ajanları için uygulama mağazası kurabilir",
+            "summary": "Apple'ın Siri'yi tam teşekküllü bir ajan haline getirme çalışmaları kapsamında, üçüncü taraf ajanlar için özel bir uygulama mağazası bölümü açabileceği belirtiliyor.",
+            "simple_summary": "Apple, telefonunuzda sizin adınıza iş yapabilecek yapay zeka uygulamaları için yeni bir mağaza açmaya hazırlanıyor. Bu, Siri'nin çok daha yetenekli hale geleceği anlamına geliyor.",
+            "why_it_matters": "AI ajanlarının mobil cihazlarda standart hale geleceğinin bir işareti.",
             "source": "The Verge AI",
             "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
           },
           {
             "ai_tag": "Genel",
-            "category": "Yeni Model",
-            "title": "Alibaba'dan Qwen4-35B-A3B modeli",
-            "summary": "Alibaba, 1 milyon tokenlık devasa bağlam penceresine (context window) sahip olan Qwen4-35B-A3B modelini açık ağırlıklı olarak yayınladı.",
-            "why_it_matters": "Uzun metinleri ve verileri analiz etme konusunda açık kaynaklı modellerin kapasitesini ciddi oranda artırıyor.",
+            "category": "Araç",
+            "topics": [
+              "Zaman Serisi",
+              "Amazon"
+            ],
+            "importance": 7,
+            "title": "Amazon Chronos-3: Metinle yönlendirilebilen zaman serisi modeli",
+            "summary": "Amazon, metin komutları ile yönlendirilebilen 1.5B parametreli Chronos-3 modelini yayınladı. Tatiller veya özel kampanyalar gibi metin notları ile tahminleme yeteneği artırılabiliyor.",
+            "simple_summary": "Amazon, şirketlerin satış veya stok tahminlerini yaparken sadece metin yazarak yönlendirebileceği yeni bir yapay zeka modeli çıkardı. Bu model, gelecekteki iş tahminlerini çok daha hassas hale getiriyor.",
+            "why_it_matters": "Tahminleme modellerini daha esnek ve kullanıcı dostu hale getiriyor.",
             "source": "MarkTechPost",
-            "url": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/"
-          },
-          {
-            "ai_tag": "Genel",
-            "category": "Sektör",
-            "title": "Anything girişimi kapandı",
-            "summary": "100 milyon dolar değerlemeye ulaşan 'vibe-coding' girişimi Anything, yapay zeka destekli uygulama oluşturma platformunu kapattığını duyurdu.",
-            "why_it_matters": "Hızlı yükselen yapay zeka girişimlerinin bile sürdürülebilirlik konusunda zorluk yaşayabildiğini gösteriyor.",
-            "source": "TechCrunch AI",
-            "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
-          },
-          {
-            "ai_tag": "Genel",
-            "category": "Araştırma",
-            "title": "HumanLean ile yapay zeka matematiği denetimi",
-            "summary": "Araştırmacılar, yapay zeka tarafından çözülen matematik problemlerinin doğruluğunu kontrol eden 'HumanLean' adlı bir sistem geliştirdi.",
-            "why_it_matters": "Yapay zekanın mantıksal hatalar yapma riskini azaltarak bilimsel çalışmalarda daha güvenilir olmasını sağlıyor.",
-            "source": "WIRED AI",
-            "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/"
+            "url": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/"
           }
         ],
         "tool_spotlight": {
-          "name": "MedGemma 2",
-          "best_for": "Tıbbi verilerin analizi ve sağlık alanındaki uzman soruların yanıtlanması.",
-          "tip": "Tıbbi literatürü taramak veya karmaşık klinik verileri özetlemek için kullanarak zaman kazanabilirsiniz."
+          "name": "Datasette Agent",
+          "best_for": "SQLite veritabanı üzerinde doğal dille veri analizi ve sorgulama yapmak.",
+          "tip": "Veritabanınızı Datasette'e bağlayın ve ardından 'Geçen ayki satışları listele' gibi basit sorular sorarak sonuçları alın."
         },
         "founder_story": {
-          "title": "Sierra: Codex ile verimlilik başarısı",
-          "story": "Sierra, OpenAI'ın Codex modelini kullanarak şirket içi operasyonlarını dönüştürdü. Sadece iki gün içinde üç aylık iş yükünü tamamlamayı başardılar. Bu başarı, yapay zekanın kurumsal süreçleri nasıl hızlandırabileceğine dair harika bir örnek oluşturuyor."
+          "title": "Sierra: Kurumsal AI ile Hız Devrimi",
+          "story": "Sierra, geleneksel yazılım geliştirme süreçlerini yapay zeka ile tamamen dönüştürdü. Kod yazma ve bilgi yönetimini otomatize ederek, 3 aylık bir iş yükünü sadece 48 saate indirmeyi başardılar. Bu durum, yapay zekanın sadece bir 'sohbet robotu' değil, gerçek bir üretim gücü olduğunu kanıtlıyor."
         }
       },
       "en": {
-        "headline": "OpenAI and Anthropic issue a joint warning regarding internet cryptography weaknesses.",
-        "tldr": "Today's AI world focuses on both security challenges and new model releases. Big tech companies are raising awareness about risks in the fundamental encryption systems that power the internet.",
+        "headline": "The rise of AI agents and fundamental shifts in business processes.",
+        "tldr": "Today, we highlight how AI agents are transforming business operations and how companies are adapting to this new era. Additionally, the capabilities of next-generation open-source models are growing rapidly.",
         "news": [
           {
+            "ai_tag": "Genel",
+            "category": "AI Agents",
+            "topics": [
+              "AI Agents",
+              "Business Operations"
+            ],
+            "importance": 10,
+            "title": "The Organizational AI Gap: Single-player AIs in a multiplayer world",
+            "summary": "Ethan Mollick emphasizes that companies must view AI not just as a personal productivity tool, but as an organizational ecosystem. Agents have reached a maturity level where they can manage entire workflows.",
+            "simple_summary": "Companies should use AI not just for personal tasks, but as a system that manages entire departments. This change will fundamentally alter how we work.",
+            "why_it_matters": "It demonstrates that for corporate efficiency, AI must transition from a tool to a business partner.",
+            "source": "One Useful Thing",
+            "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap"
+          },
+          {
             "ai_tag": "OpenAI",
-            "category": "Research",
-            "title": "OpenAI and Anthropic warn on cryptography",
-            "summary": "OpenAI and Anthropic announced they have identified weaknesses in current internet encryption. They strongly support a faster transition to NIST's post-quantum security standards.",
-            "why_it_matters": "It acts as a critical call to update the fundamental security layers of the internet.",
-            "source": "OpenAI News",
-            "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
-          },
-          {
-            "ai_tag": "Google",
-            "category": "New Model",
-            "title": "Introducing Gemini 4 Neon",
-            "summary": "Google has officially unveiled its latest AI model, Gemini 4 Neon. New capabilities and features are being shared by the team today.",
-            "why_it_matters": "It represents Google's most advanced and powerful AI model currently available.",
-            "source": "Google DeepMind",
-            "url": "https://deepmind.google/blog/introducing-gemini-4-neon/"
-          },
-          {
-            "ai_tag": "Genel",
-            "category": "Industry",
-            "title": "YouTube demonetizes AI music",
-            "summary": "YouTube is removing AI-generated music from its monetization pool. The platform is also launching new tools to detect AI imitators.",
-            "why_it_matters": "It highlights the growing tension between AI-generated content and traditional copyright/revenue models.",
-            "source": "The Verge AI",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
-          },
-          {
-            "ai_tag": "Google",
             "category": "Tool",
-            "title": "MedGemma 2: Medical AI model",
-            "summary": "Google released MedGemma 2, a medical model optimized for specialized healthcare tasks. It features improved tool-calling capabilities for clinical accuracy.",
-            "why_it_matters": "It makes AI a more reliable and specialized assistant for the medical industry.",
-            "source": "MarkTechPost",
-            "url": "https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/"
+            "topics": [
+              "Coding",
+              "Productivity"
+            ],
+            "importance": 9,
+            "title": "Sierra completes 3 months of work in 2 days with Codex",
+            "summary": "Sierra utilized OpenAI Codex to scale its internal AI platform, drastically shortening the time required for coding, meeting preparation, and knowledge retrieval.",
+            "simple_summary": "A company used AI to finish 3 months of work in just 2 days. This shows how much AI increases the speed of getting things done.",
+            "why_it_matters": "It provides a concrete success story of how AI can multiply operational efficiency within a company.",
+            "source": "OpenAI News",
+            "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
           },
           {
             "ai_tag": "Genel",
-            "category": "Industry",
-            "title": "Apple may build an AI agent App Store",
-            "summary": "Apple is reportedly planning a dedicated App Store section for AI agent extensions as it evolves Siri into a more autonomous assistant.",
-            "why_it_matters": "It paves the way for AI agents to become more functional and integrated into mobile daily tasks.",
+            "category": "Product & Strategy",
+            "topics": [
+              "Pricing",
+              "Strategy"
+            ],
+            "importance": 9,
+            "title": "A transparent pricing model for AI",
+            "summary": "Kyle Poyar explores the rise of 'pass-through' pricing in AI products, analyzing the shift toward pay-per-token models that offer more transparency to customers.",
+            "simple_summary": "AI companies are trying new pricing methods where you only pay for what you use. This model offers a fairer way for both companies and users.",
+            "why_it_matters": "It presents a critical financial model for how AI products can scale commercially.",
+            "source": "Growth Unhinged",
+            "url": "https://www.growthunhinged.com/p/pass-through-pricing-for-ai"
+          },
+          {
+            "ai_tag": "Google",
+            "category": "Research",
+            "topics": [
+              "Science",
+              "Data Analysis"
+            ],
+            "importance": 8,
+            "title": "Scientific data curation with Google Antigravity",
+            "summary": "Google DeepMind introduced 'Antigravity', a system that turns scientific literature into datasets and verifies citations, enabling researchers to process big data faster.",
+            "simple_summary": "Google developed a new system that lets scientists analyze thousands of papers in seconds. Now, complex scientific data can be easily understood with AI.",
+            "why_it_matters": "It accelerates scientific research and simplifies discovery processes.",
+            "source": "Google DeepMind",
+            "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+          },
+          {
+            "ai_tag": "Genel",
+            "category": "Tool",
+            "topics": [
+              "Datasette",
+              "Data Analysis"
+            ],
+            "importance": 8,
+            "title": "Datasette Agent: AI assistant for analyzing data in SQLite",
+            "summary": "Simon Willison introduced Datasette Agent, an AI assistant that allows for natural language data analysis on SQLite databases, eliminating the need to write complex SQL queries.",
+            "simple_summary": "You can now query information in your database just by talking, without needing to write complex code. This tool makes working with data easy for everyone.",
+            "why_it_matters": "It makes data analytics accessible to non-technical users.",
+            "source": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/"
+          },
+          {
+            "ai_tag": "Genel",
+            "category": "Research",
+            "topics": [
+              "Model Training",
+              "Reasoning"
+            ],
+            "importance": 8,
+            "title": "Building reasoning models from the ground up",
+            "summary": "Sebastian Raschka released an 11-hour comprehensive video course on training reasoning models, covering technical details like inference-time scaling and reinforcement learning.",
+            "simple_summary": "A large training course has been released on how AI can think more intelligently. This course teaches step-by-step how AI models are built.",
+            "why_it_matters": "It is a critical resource for spreading technical knowledge in AI engineering.",
+            "source": "Ahead of AI",
+            "url": "https://magazine.sebastianraschka.com/p/building-reasoning-models"
+          },
+          {
+            "ai_tag": "Genel",
+            "category": "Product & Strategy",
+            "topics": [
+              "AI Agents",
+              "Apple"
+            ],
+            "importance": 7,
+            "title": "Apple could build an App Store for AI agents",
+            "summary": "Apple is reportedly working to turn Siri into a fully agentic AI, with potential plans to open a dedicated section of the App Store for third-party agents.",
+            "simple_summary": "Apple is preparing to open a new store for AI apps that can do work for you on your phone. This means Siri will become much more capable.",
+            "why_it_matters": "It is a sign that AI agents will become standard on mobile devices.",
             "source": "The Verge AI",
             "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
           },
           {
             "ai_tag": "Genel",
-            "category": "New Model",
-            "title": "Alibaba releases Qwen4-35B-A3B",
-            "summary": "Alibaba has released the Qwen4-35B-A3B model, featuring a massive 1 million token context window and open-weight availability.",
-            "why_it_matters": "It significantly boosts the ability of open-source models to analyze long-form data.",
+            "category": "Tool",
+            "topics": [
+              "Time Series",
+              "Amazon"
+            ],
+            "importance": 7,
+            "title": "Amazon Chronos-3: Time series model steered by text",
+            "summary": "Amazon released Chronos-3, a 1.5B parameter time series model that can be steered using natural language notes, such as holidays or specific product launches.",
+            "simple_summary": "Amazon has released a new AI model that companies can guide simply by writing text notes when making sales or inventory predictions. This model makes future business forecasts much more accurate.",
+            "why_it_matters": "It makes forecasting models more flexible and user-friendly.",
             "source": "MarkTechPost",
-            "url": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/"
-          },
-          {
-            "ai_tag": "Genel",
-            "category": "Industry",
-            "title": "Anything startup shuts down",
-            "summary": "The 'vibe-coding' startup Anything has shut down its AI app builder platform just a year after hitting a $100M valuation.",
-            "why_it_matters": "It serves as a reminder that even high-valuation AI startups face significant sustainability hurdles.",
-            "source": "TechCrunch AI",
-            "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
-          },
-          {
-            "ai_tag": "Genel",
-            "category": "Research",
-            "title": "HumanLean for AI math verification",
-            "summary": "Researchers introduced HumanLean, a new system designed to fact-check and verify the accuracy of AI-generated mathematical solutions.",
-            "why_it_matters": "It improves the reliability of AI in scientific contexts by reducing logical errors.",
-            "source": "WIRED AI",
-            "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/"
+            "url": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/"
           }
         ],
         "tool_spotlight": {
-          "name": "MedGemma 2",
-          "best_for": "Analyzing medical data and answering specialized healthcare queries.",
-          "tip": "Use it to scan through medical literature or summarize complex clinical reports to save time."
+          "name": "Datasette Agent",
+          "best_for": "Natural language data analysis and querying on SQLite databases.",
+          "tip": "Connect your database to Datasette and simply ask questions like 'List sales from last month' to get your results."
         },
         "founder_story": {
-          "title": "Sierra: Efficiency through Codex",
-          "story": "Sierra successfully transformed its internal operations by leveraging OpenAI's Codex model. They completed three months of work in just two days. This achievement is a perfect example of how AI can accelerate complex enterprise workflows."
+          "title": "Sierra: The Speed Revolution with Enterprise AI",
+          "story": "Sierra has completely transformed traditional software development processes using AI. By automating coding and knowledge management, they successfully reduced a 3-month workload to just 48 hours. This proves that AI is not just a 'chatbot,' but a real engine of production power."
         }
       }
     },
