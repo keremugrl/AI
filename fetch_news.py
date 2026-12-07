@@ -1,7 +1,10 @@
+import asyncio
 import json
 import os
+import shutil
 import time
 from datetime import datetime, timezone, timedelta
+import edge_tts
 import feedparser
 import requests
 from google import genai
@@ -35,9 +38,14 @@ AGENT_KEYWORDS = [
     "copilot", "devin", "openclaw", "crewai", "autogen", "langgraph"
 ]
 
+TTS_VOICES = {
+    "tr": "tr-TR-EmelNeural",
+    "en": "en-US-AndrewNeural",
+}
+
 def fetch_articles():
     articles = []
-    headers = {"User-Agent": "Mozilla/5.0 (AI-Pulse-Bot/2.1)"}
+    headers = {"User-Agent": "Mozilla/5.0 (AI-Pulse-Bot/2.2)"}
     for source_name, url in RSS_FEEDS:
         try:
             resp = requests.get(url, headers=headers, timeout=8)
@@ -131,7 +139,6 @@ def normalize_item(item, lang="tr"):
     text = f"{item.get('title', '')} {item.get('summary', '')} {' '.join(item.get('topics', []))}".lower()
     is_agent = any(k in text for k in AGENT_KEYWORDS) or item.get("ai_tag") == "AI Ajanları"
 
-    # Etiket düzeltme
     tag = item.get("ai_tag", "")
     if tag not in VALID_TAGS or tag == "Genel":
         tag = infer_tag_fallback(item)
@@ -139,14 +146,12 @@ def normalize_item(item, lang="tr"):
         tag = "AI Ajanları"
     item["ai_tag"] = tag
 
-    # Topics içine AI Ajanları etiketini de ekle
     topics = item.get("topics") if isinstance(item.get("topics"), list) else []
     agent_label = "AI Ajanları" if lang == "tr" else "AI Agents"
     if is_agent and not any(t.lower() in ["ai ajanları", "ai agents"] for t in topics):
         topics.insert(0, agent_label)
     item["topics"] = topics[:4]
 
-    # Zorunlu alanları garanti altına al
     if not item.get("why_it_matters") or not str(item.get("why_it_matters")).strip():
         item["why_it_matters"] = (
             "Bu gelişme yapay zeka araçlarının günlük kullanımını ve sektörün yönünü doğrudan etkiliyor."
@@ -249,58 +254,57 @@ Kurallar:
             report[lang]["news"] = [normalize_item(n, lang) for n in report[lang]["news"]]
     return report
 
-def backfill_old_reports(client, candidate_models, reports):
-    """Eski günlerin haberlerindeki eksik 'for_whom'/'why_it_matters' alanlarını doldurur ve 'Genel' etiketlerini düzeltir."""
-    needs_ai = []
-    for r_idx, rep in enumerate(reports):
-        for lang in ("tr", "en"):
-            news_list = rep.get(lang, {}).get("news", [])
-            for n_idx, item in enumerate(news_list):
-                if not item.get("for_whom") or not item.get("why_it_matters") or item.get("ai_tag") in (None, "", "Genel"):
-                    needs_ai.append({
-                        "key": f"{r_idx}:{lang}:{n_idx}",
-                        "lang": lang,
-                        "title": item.get("title", ""),
-                        "summary": item.get("summary", "")[:220],
-                        "current_tag": item.get("ai_tag", "Genel")
-                    })
+async def save_tts(text, voice, filepath):
+    comm = edge_tts.Communicate(text, voice)
+    await comm.save(filepath)
 
-    if needs_ai:
-        print(f"Eski raporlarda güncellenecek {len(needs_ai)} kayıt bulundu, Gemini ile zenginleştiriliyor...")
-        # Tek seferde en fazla 40 kaydı hızlıca güncelle
-        batch = needs_ai[:40]
-        bf_prompt = f"""
-Aşağıdaki yapay zeka haberlerini incele ve her biri için şu 3 alanı doldur:
-1. "ai_tag": KESİNLİKLE şu 7 değerden biri olmalı: "AI Ajanları", "OpenAI", "Google", "Anthropic", "Meta", "xAI", "Genel". (Ajanlar/otonom araçlarla ilgiliyse mutlaka "AI Ajanları" yap; mümkünse "Genel" bırakma.)
-2. "for_whom": Haberin diline göre (tr ise Türkçe, en ise İngilizce) 2-4 hedef kitle yaz (ör: "Geliştiriciler, Girişimciler, Öğrenciler" veya "Developers, Founders, Companies").
-3. "why_it_matters": Haberin diline göre 1 kısa cümlelik önem açıklaması.
+async def generate_audio_for_report(report, today_str):
+    out_dir = os.path.join("audio", today_str)
+    os.makedirs(out_dir, exist_ok=True)
 
-Haberler:
-{json.dumps(batch, ensure_ascii=False)}
+    for lang in ("tr", "en"):
+        voice = TTS_VOICES[lang]
+        section = report.get(lang, {})
+        news_list = section.get("news", [])
 
-Sadece şu JSON formatında yanıt ver:
-{{
-  "updates": {{
-    "KEY_BURAYA": {{"ai_tag": "...", "for_whom": "...", "why_it_matters": "..."}}
-  }}
-}}
-"""
+        # 1. Günlük Podcast (Tüm günün kısa sesli özeti)
         try:
-            res = call_gemini_json(client, candidate_models, bf_prompt)
-            updates = res.get("updates", {})
-            for key, vals in updates.items():
-                r_idx, lang, n_idx = key.split(":")
-                target = reports[int(r_idx)][lang]["news"][int(n_idx)]
-                if vals.get("ai_tag") in VALID_TAGS:
-                    target["ai_tag"] = vals["ai_tag"]
-                if vals.get("for_whom"):
-                    target["for_whom"] = vals["for_whom"]
-                if not target.get("why_it_matters") and vals.get("why_it_matters"):
-                    target["why_it_matters"] = vals["why_it_matters"]
+            intro = (
+                f"AI Pulse günlük yapay zeka özetine hoş geldin. {section.get('headline', '')}. {section.get('tldr', '')} "
+                if lang == "tr"
+                else f"Welcome to the AI Pulse daily brief. {section.get('headline', '')}. {section.get('tldr', '')} "
+            )
+            body_parts = []
+            for i, n in enumerate(news_list[:5], 1):
+                prefix = f"{i}. haber: " if lang == "tr" else f"Story {i}: "
+                body_parts.append(f"{prefix}{n.get('title', '')}. {n.get('simple_summary') or n.get('summary', '')}")
+            full_path = os.path.join(out_dir, f"{lang}_full.mp3")
+            await save_tts(intro + " ".join(body_parts), voice, full_path)
+            section["full_audio"] = f"audio/{today_str}/{lang}_full.mp3"
         except Exception as e:
-            print(f"Eski rapor AI güncellemesi atlandı, yerel kural kullanılacak: {e}")
+            print(f"Podcast ses hatası ({lang}): {e}")
 
-    # Hiçbir eski haberde boş alan kalmaması için kesin normalizasyon
+        # 2. Her haber için ayrı doğal ses dosyası
+        for idx, item in enumerate(news_list):
+            try:
+                why_lbl = "Neden önemli? " if lang == "tr" else "Why it matters: "
+                text = f"{item.get('title', '')}. {item.get('summary', '')} {why_lbl}{item.get('why_it_matters', '')}"
+                item_path = os.path.join(out_dir, f"{lang}_{idx}.mp3")
+                await save_tts(text, voice, item_path)
+                item["audio"] = f"audio/{today_str}/{lang}_{idx}.mp3"
+            except Exception as e:
+                print(f"Haber ses hatası ({lang}-{idx}): {e}")
+
+    # Depo şişmesin diye sadece son 3 günün ses klasörünü tut
+    if os.path.exists("audio"):
+        dirs = sorted(
+            [d for d in os.listdir("audio") if os.path.isdir(os.path.join("audio", d))],
+            reverse=True
+        )
+        for old_dir in dirs[3:]:
+            shutil.rmtree(os.path.join("audio", old_dir), ignore_errors=True)
+
+def backfill_old_reports(reports):
     for rep in reports:
         for lang in ("tr", "en"):
             if lang in rep and "news" in rep[lang]:
@@ -321,6 +325,13 @@ def main():
 
     report = generate_report(client, candidate_models, articles, today_str)
 
+    try:
+        print("Doğal yapay zeka sesleri (edge-tts) üretiliyor...")
+        asyncio.run(generate_audio_for_report(report, today_str))
+        print("Ses dosyaları hazır!")
+    except Exception as e:
+        print(f"Ses üretiminde genel hata (haberler yine de kaydedilecek): {e}")
+
     data_file = "data.json"
     if os.path.exists(data_file):
         with open(data_file, "r", encoding="utf-8") as f:
@@ -329,7 +340,7 @@ def main():
         data = {"updated_at": today_str, "reports": []}
 
     old_reports = [r for r in data.get("reports", []) if r.get("date") != today_str]
-    old_reports = backfill_old_reports(client, candidate_models, old_reports)
+    old_reports = backfill_old_reports(old_reports)
 
     reports = [report] + old_reports
     data["updated_at"] = today_str
@@ -338,7 +349,7 @@ def main():
     with open(data_file, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
 
-    print(f"{today_str} raporu ve eski kayıt güncellemeleri başarıyla tamamlandı!")
+    print(f"{today_str} raporu ve ses dosyaları başarıyla kaydedildi!")
 
 if __name__ == "__main__":
     main()
