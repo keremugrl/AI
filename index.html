@@ -50,6 +50,16 @@
     select, .ctrl-btn { background: rgba(30, 41, 59, 0.9); color: var(--text); border: 1px solid var(--border); padding: 7px 12px; border-radius: 11px; font-size: 0.84rem; font-weight: 600; cursor: pointer; transition: 0.2s; }
     .ctrl-btn:hover, select:hover { border-color: var(--accent2); box-shadow: 0 0 12px rgba(6,182,212,0.25); }
 
+    /* Ses Ayarları Çubuğu */
+    .tts-bar {
+      margin-top: 10px; padding: 10px 14px; border-radius: 14px;
+      background: rgba(15, 23, 42, 0.78); border: 1px solid rgba(6, 182, 212, 0.25);
+      display: flex; align-items: center; flex-wrap: wrap; gap: 14px; font-size: 0.8rem; color: #cbd5e1;
+    }
+    .tts-group { display: flex; align-items: center; gap: 6px; }
+    .tts-bar input[type="range"] { accent-color: var(--accent2); cursor: pointer; width: 78px; }
+    .tts-val { font-weight: 700; color: #67e8f9; min-width: 34px; }
+
     .toolbar { display: flex; flex-direction: column; gap: 12px; margin-top: 14px; }
     .search-wrap { position: relative; }
     .search-input { width: 100%; padding: 12px 42px 12px 40px; border-radius: 14px; border: 1px solid var(--border); background: rgba(15, 23, 42, 0.78); color: var(--text); font-size: 0.92rem; outline: none; transition: 0.2s; }
@@ -75,6 +85,26 @@
     .top3-title { font-family: 'Space Grotesk', sans-serif; font-size: 0.9rem; font-weight: 700; color: #fff; line-height: 1.35; }
     .top3-why { font-size: 0.78rem; color: var(--muted); line-height: 1.4; }
 
+    /* Bu Hafta Kaçırdıklarım Özet Kutusu */
+    .missed-box {
+      margin: 14px 0 20px; padding: 20px; border-radius: 20px;
+      background: linear-gradient(135deg, rgba(99,102,241,0.16), rgba(168,85,247,0.14));
+      border: 1px solid rgba(168,85,247,0.4); animation: fadeUp 0.35s ease both;
+    }
+    .missed-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 14px; }
+    .missed-head h3 { font-family: 'Space Grotesk', sans-serif; font-size: 1.08rem; color: #e9d5ff; }
+    .missed-list { display: grid; gap: 10px; }
+    .missed-item {
+      background: rgba(15,23,42,0.82); border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 13px; padding: 13px 15px;
+    }
+    .missed-item-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 5px; font-size: 0.76rem; color: #c4b5fd; }
+    .missed-item h4 { font-family: 'Space Grotesk', sans-serif; font-size: 0.96rem; margin-bottom: 5px; }
+    .missed-item h4 a { color: #fff; text-decoration: none; }
+    .missed-item h4 a:hover { color: #38bdf8; }
+    .missed-item p { font-size: 0.85rem; color: #cbd5e1; margin-bottom: 6px; }
+    .missed-meta { font-size: 0.79rem; color: #94a3b8; }
+
     .hero { margin-top: 16px; padding: 24px; border-radius: 22px; background: linear-gradient(135deg, rgba(99,102,241,0.16), rgba(6,182,212,0.1)); border: 1px solid rgba(99,102,241,0.3); animation: fadeUp 0.5s ease both; }
     .meta-row { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
     .pill { font-size: 0.76rem; font-weight: 600; padding: 4px 11px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid var(--border); color: #cbd5e1; }
@@ -85,18 +115,22 @@
     .btn:hover { transform: translateY(-1px); }
     .btn-wa { background: var(--green); color: #052e16; }
     .btn-copy { background: rgba(255,255,255,0.1); color: #fff; border: 1px solid var(--border); }
+    .btn-accent { background: linear-gradient(135deg, var(--accent1), var(--accent3)); color: #fff; box-shadow: 0 4px 16px rgba(99,102,241,0.35); }
 
     .bar-label { font-size: 0.78rem; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 0.6px; margin: 20px 0 8px; }
     .chip-bar { display: flex; gap: 7px; flex-wrap: wrap; }
     .chip { display: inline-flex; align-items: center; gap: 5px; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--border); background: rgba(15,23,42,0.75); color: #cbd5e1; font-size: 0.8rem; font-weight: 600; cursor: pointer; transition: 0.2s; }
     .chip:hover { border-color: var(--accent2); color: #fff; }
     .chip.active { background: linear-gradient(135deg, var(--accent1), var(--accent2)); border-color: transparent; color: #fff; }
+    .chip.agent-chip { border-color: rgba(34,197,94,0.45); color: #86efac; }
+    .chip.agent-chip.active { background: linear-gradient(135deg, #10b981, #06b6d4); color: #fff; }
     .chip.trend { border-color: rgba(168,85,247,0.35); color: #d8b4fe; }
     .chip.trend.active { background: linear-gradient(135deg, var(--accent3), var(--accent1)); color: #fff; }
     .chip-count { font-size: 0.7rem; padding: 1px 6px; border-radius: 999px; background: rgba(255,255,255,0.14); }
 
     .section-head { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin: 24px 0 12px; }
     .section-title { font-family: 'Space Grotesk', sans-serif; font-size: 1.22rem; }
+    .head-actions { display: flex; gap: 8px; flex-wrap: wrap; }
 
     .news-grid { display: grid; gap: 14px; }
     .card { background: var(--card); backdrop-filter: blur(14px); border: 1px solid var(--border); border-radius: 18px; padding: 20px; transition: 0.25s; animation: fadeUp 0.4s ease both; }
@@ -108,6 +142,7 @@
     .badges-left { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
     .badge { font-size: 0.72rem; font-weight: 600; padding: 3px 9px; border-radius: 7px; background: rgba(99,102,241,0.2); color: #a5b4fc; border: 1px solid rgba(99,102,241,0.35); }
     .ai-badge { font-size: 0.72rem; font-weight: 700; padding: 3px 9px; border-radius: 7px; background: rgba(6,182,212,0.18); color: #67e8f9; border: 1px solid rgba(6,182,212,0.35); }
+    .ai-badge.is-agent { background: rgba(16,185,129,0.2); color: #6ee7b7; border-color: rgba(16,185,129,0.45); }
     .read-tag { font-size: 0.7rem; font-weight: 700; padding: 3px 8px; border-radius: 7px; background: rgba(34,197,94,0.16); color: #86efac; }
     .date-tag { font-size: 0.72rem; color: var(--muted); }
 
@@ -119,7 +154,15 @@
     .card h3 a:hover { color: #38bdf8; }
     .card p { color: #cbd5e1; font-size: 0.93rem; }
 
-    .why-box { margin-top: 12px; padding: 10px 13px; border-radius: 11px; background: rgba(6,182,212,0.08); border-left: 3px solid var(--accent2); font-size: 0.87rem; color: #e2e8f0; }
+    /* Neden Önemli + Kimler İçin Kutusu */
+    .insights-box {
+      margin-top: 12px; padding: 11px 14px; border-radius: 12px;
+      background: rgba(6,182,212,0.08); border-left: 3px solid var(--accent2);
+      display: flex; flex-direction: column; gap: 6px; font-size: 0.87rem; color: #e2e8f0;
+    }
+    .insight-line strong { color: #67e8f9; }
+    .insight-line.audience strong { color: #c4b5fd; }
+
     .simple-box { margin-top: 10px; padding: 11px 14px; border-radius: 11px; background: rgba(245,158,11,0.1); border-left: 3px solid var(--gold); font-size: 0.88rem; color: #fef3c7; display: none; }
     .simple-box.open { display: block; animation: fadeUp 0.25s ease both; }
 
@@ -128,13 +171,18 @@
     .mini-topic:hover { background: rgba(168,85,247,0.28); color: #fff; }
 
     .card-actions { margin-top: 14px; padding-top: 12px; border-top: 1px solid rgba(255,255,255,0.06); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
-    .act-group { display: flex; gap: 6px; flex-wrap: wrap; }
+    .act-group { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
     .act-btn { display: inline-flex; align-items: center; gap: 5px; padding: 6px 11px; border-radius: 9px; border: 1px solid var(--border); background: rgba(30,41,59,0.7); color: #cbd5e1; font-size: 0.78rem; font-weight: 600; cursor: pointer; text-decoration: none; transition: 0.2s; }
     .act-btn:hover { border-color: var(--accent2); color: #fff; }
     .act-btn.active { background: rgba(99,102,241,0.3); border-color: var(--accent1); color: #fff; }
     .act-btn.fav-on { background: rgba(245,158,11,0.2); border-color: var(--gold); color: #fde68a; }
     .act-btn.primary { background: rgba(99,102,241,0.28); border-color: rgba(99,102,241,0.5); color: #fff; }
     .act-btn.primary:hover { background: var(--accent1); }
+
+    .voice-select {
+      max-width: 145px; padding: 5px 8px; border-radius: 9px; font-size: 0.75rem;
+      background: rgba(15, 23, 42, 0.9); color: #cbd5e1; border: 1px solid var(--border);
+    }
 
     .gloss-term { border-bottom: 1.5px dashed #38bdf8; color: #bae6fd; cursor: help; padding: 0 1px; border-radius: 3px; }
     .gloss-term:hover { background: rgba(56,189,248,0.2); }
@@ -170,7 +218,8 @@
       .hero { padding: 18px; }
       .card { padding: 16px; }
       .card-actions { flex-direction: column; align-items: stretch; }
-      .act-group { justify-content: space-between; }
+      .act-group { justify-content: flex-start; }
+      .voice-select { max-width: 135px; }
       .act-btn.primary { justify-content: center; width: 100%; }
     }
   </style>
@@ -189,6 +238,21 @@
         <button id="helpBtn" class="ctrl-btn" title="Klavye kısayolları (?)">⌨️</button>
       </div>
     </header>
+
+    <!-- Ses Hızı & Ton Ayarı -->
+    <div class="tts-bar" id="ttsBar">
+      <span>🎙️ <strong id="ttsLabel">Ses Ayarı:</strong></span>
+      <label class="tts-group">
+        <span id="rateLabel">Hız</span>
+        <input type="range" id="rateRange" min="0.85" max="1.15" step="0.05" value="0.95" />
+        <span class="tts-val" id="rateVal">0.95x</span>
+      </label>
+      <label class="tts-group">
+        <span id="pitchLabel">Ton</span>
+        <input type="range" id="pitchRange" min="0.85" max="1.15" step="0.05" value="1.0" />
+        <span class="tts-val" id="pitchVal">1.0</span>
+      </label>
+    </div>
 
     <div class="toolbar">
       <div class="search-wrap">
@@ -236,11 +300,20 @@
     let selectedAI = 'ALL';
     let selectedTopic = null;
     let searchQuery = '';
+    let showMissedDigest = false;
+
+    // Sesli Okuma Durumu
+    let availableVoices = [];
     let speakingId = null;
+    let speechSession = 0;
+    let speechTimer = null;
+    let ttsRate = parseFloat(localStorage.getItem('ai_pulse_tts_rate') || '0.95');
+    let ttsPitch = parseFloat(localStorage.getItem('ai_pulse_tts_pitch') || '1.0');
 
     const readSet = new Set(JSON.parse(localStorage.getItem('ai_pulse_read') || '[]'));
     const favSet = new Set(JSON.parse(localStorage.getItem('ai_pulse_favs') || '[]'));
-    const AI_FILTERS = ['ALL', 'OpenAI', 'Google', 'Anthropic', 'Meta', 'xAI', 'Genel'];
+    const AI_FILTERS = ['ALL', 'AI Ajanları', 'OpenAI', 'Google', 'Anthropic', 'Meta', 'xAI', 'Genel'];
+    const AGENT_KWS = ['agent', 'ajan', 'otonom', 'autonomous', 'agentic', 'mcp', 'computer use', 'operator', 'workflow', 'copilot', 'multi-agent'];
 
     const GLOSSARY = {
       'agent': 'Kendi başına karar alıp adım adım görev yürütebilen otonom yapay zeka sistemi.',
@@ -250,7 +323,7 @@
       'fine-tuning': 'Hazır bir yapay zeka modelini özel bir veri setiyle belirli bir iş için yeniden eğitme.',
       'open-source': 'Açık kaynak — kodu veya ağırlıkları herkesin inceleyip kullanmasına açık yazılım/model.',
       'open source': 'Açık kaynak — kodu veya ağırlıkları herkesin inceleyip kullanmasına açık yazılım/model.',
-      'inference': 'Eğitilmiş bir yapay zeka modelinin soruya yanıt üretme (çalıştırma) aşaması.',
+      'inference': 'Eğitilmiş bir yapay zeka modelinin soruya yanıt üretme aşaması.',
       'api': 'Bir uygulamanın başka bir servisle (ör. Gemini ile) kod üzerinden konuşmasını sağlayan köprü.',
       'benchmark': 'Yapay zeka modellerinin hız, zeka ve kodlama başarısını ölçen standart kıyaslama testi.',
       'multimodal': 'Aynı anda metin, görsel, ses ve video anlayıp üretebilen çok modlu yapay zeka.',
@@ -268,13 +341,18 @@
     const T = {
       tr: {
         tabs: { daily: '📰 Günlük', unread: '📌 Okunmadı', favorites: '⭐ Favoriler', weekly: '📅 Haftalık Özet' },
+        ttsLabel: 'Ses Ayarı:', rateLabel: 'Hız', pitchLabel: 'Ton', defaultVoice: 'Varsayılan Ses',
         searchPh: 'Son 30 günün tüm haberlerinde ara... (Kısayol: /)',
         top3: '⚡ Bugünün 3 Önemli Haberi', readTime: '⏱️ ~3 dk okuma',
         shareWa: "WhatsApp'ta Paylaş", copy: 'Özeti Kopyala', copied: 'Kopyalandı ✓',
-        trends: '🔥 Bu Haftanın Trend Konuları', companies: '🤖 Yapay Zeka Şirketine Göre Filtrele',
-        all: 'Tümü', other: 'Genel', why: 'Neden önemli?', simple: '💡 Basit Anlat',
-        listen: '🔊 Dinle', stop: '⏹️ Durdur', readDone: '✓ Okundu', markRead: 'Okundu İşaretle',
-        markAllRead: 'Tümünü Okundu İşaretle', fav: 'Favori', readMore: 'Habere Git ↗',
+        trends: '🔥 Bu Haftanın Trend Konuları', companies: '🤖 Konu & Şirkete Göre Filtrele',
+        all: 'Tümü', agents: '🤖 AI Ajanları', other: 'Genel',
+        why: 'Neden önemli:', forWhom: 'Kimler için:',
+        simple: '💡 Basit Anlat', listen: '🔊 Dinle', stop: '⏹️ Durdur',
+        readDone: '✓ Okundu', markRead: 'Okundu İşaretle', markAllRead: 'Tümünü Okundu İşaretle',
+        missedBtn: '⚡ Bu hafta kaçırdıklarım', missedHide: 'Özeti Gizle',
+        missedTitle: '⚡ Bu Hafta Kaçırdığın En Önemli 5 Haber',
+        fav: 'Favori', readMore: 'Habere Git ↗',
         toolTitle: '🛠️ Günün Yapay Zeka Aracı', bestFor: 'En iyi olduğu alan:',
         founderTitle: '🚀 Kurucu & Sektör Hikayesi', weeklyTitle: '🏆 Haftanın En Önemli 5 Haberi',
         unreadTitle: '📌 Bu Hafta Kaçırdığın Haberler', favTitle: '⭐ Kaydettiğin Favori Haberler',
@@ -287,13 +365,18 @@
       },
       en: {
         tabs: { daily: '📰 Daily', unread: '📌 Unread', favorites: '⭐ Favorites', weekly: '📅 Weekly Top 5' },
+        ttsLabel: 'Voice:', rateLabel: 'Speed', pitchLabel: 'Pitch', defaultVoice: 'Default Voice',
         searchPh: 'Search across the last 30 days... (Shortcut: /)',
         top3: '⚡ Top 3 Stories Today', readTime: '⏱️ ~3 min read',
         shareWa: 'Share on WhatsApp', copy: 'Copy Summary', copied: 'Copied ✓',
-        trends: '🔥 Trending Topics This Week', companies: '🤖 Filter by AI Company',
-        all: 'All', other: 'General', why: 'Why it matters:', simple: '💡 Explain Simply',
-        listen: '🔊 Listen', stop: '⏹️ Stop', readDone: '✓ Read', markRead: 'Mark Read',
-        markAllRead: 'Mark All Read', fav: 'Favorite', readMore: 'Read Article ↗',
+        trends: '🔥 Trending Topics This Week', companies: '🤖 Filter by Topic & AI Company',
+        all: 'All', agents: '🤖 AI Agents', other: 'General',
+        why: 'Why it matters:', forWhom: 'Who it is for:',
+        simple: '💡 Explain Simply', listen: '🔊 Listen', stop: '⏹️ Stop',
+        readDone: '✓ Read', markRead: 'Mark Read', markAllRead: 'Mark All Read',
+        missedBtn: '⚡ What I missed this week', missedHide: 'Hide Digest',
+        missedTitle: '⚡ Top 5 Unread Stories You Missed This Week',
+        fav: 'Favorite', readMore: 'Read Article ↗',
         toolTitle: '🛠️ AI Tool of the Day', bestFor: 'Best for:',
         founderTitle: '🚀 Founder & Industry Story', weeklyTitle: '🏆 Top 5 Stories of the Week',
         unreadTitle: '📌 Unread Stories From This Week', favTitle: '⭐ Your Saved Favorites',
@@ -305,6 +388,56 @@
         retry: '🔄 Retry', enHint: '💡 Tip: Click any underlined AI term in English mode to see its Turkish meaning!'
       }
     };
+
+    // Sesleri Yükle & Sakla
+    function getLangVoices() {
+      const prefix = currentLang === 'tr' ? 'tr' : 'en';
+      const filtered = availableVoices.filter(v => v.lang.toLowerCase().startsWith(prefix));
+      const list = filtered.length ? filtered : availableVoices;
+      // Doğal/kaliteli sesleri üste sırala (Yelda, Cem, Google, Microsoft, Enhanced)
+      return [...list].sort((a, b) => {
+        const score = (v) => {
+          const n = v.name.toLowerCase();
+          if (n.includes('enhanced') || n.includes('premium') || n.includes('natural')) return 4;
+          if (n.includes('google') || n.includes('yelda') || n.includes('cem') || n.includes('emel')) return 3;
+          if (n.includes('microsoft') || n.includes('samantha')) return 2;
+          return 1;
+        };
+        return score(b) - score(a);
+      });
+    }
+
+    function getSelectedVoiceName() {
+      return localStorage.getItem(`ai_pulse_voice_${currentLang}`) || '';
+    }
+
+    function setSelectedVoiceName(name) {
+      localStorage.setItem(`ai_pulse_voice_${currentLang}`, name);
+      document.querySelectorAll('.voice-select').forEach(sel => { sel.value = name; });
+    }
+
+    function buildVoiceOptionsHtml() {
+      const voices = getLangVoices();
+      const saved = getSelectedVoiceName();
+      if (!voices.length) return `<option value="">${T[currentLang].defaultVoice}</option>`;
+      return voices.map((v, i) => {
+        const selected = saved ? (v.name === saved) : (i === 0);
+        const shortName = v.name.replace(/Microsoft |Google |Apple /gi, '').slice(0, 22);
+        return `<option value="${v.name.replace(/"/g, '&quot;')}" ${selected ? 'selected' : ''}>${shortName}</option>`;
+      }).join('');
+    }
+
+    function loadVoices() {
+      if (!('speechSynthesis' in window)) return;
+      availableVoices = window.speechSynthesis.getVoices() || [];
+      const opts = buildVoiceOptionsHtml();
+      document.querySelectorAll('.voice-select').forEach(sel => { sel.innerHTML = opts; });
+    }
+
+    if ('speechSynthesis' in window) {
+      loadVoices();
+      window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
 
     function updateStreak() {
       const today = new Date().toISOString().slice(0, 10);
@@ -325,24 +458,45 @@
 
     function makeId(date, item, idx) { return `${date}::${item.url || item.title || idx}`; }
 
+    function isAgentNews(item) {
+      if (item.ai_tag === 'AI Ajanları') return true;
+      const txt = `${item.title || ''} ${item.summary || ''} ${item.category || ''} ${(item.topics || []).join(' ')}`.toLowerCase();
+      return AGENT_KWS.some(k => txt.includes(k));
+    }
+
     function detectTag(item) {
-      if (item.ai_tag && AI_FILTERS.includes(item.ai_tag)) return item.ai_tag;
+      if (isAgentNews(item)) return 'AI Ajanları';
+      if (item.ai_tag && AI_FILTERS.includes(item.ai_tag) && item.ai_tag !== 'Genel') return item.ai_tag;
       const txt = `${item.title || ''} ${item.summary || ''} ${item.source || ''}`.toLowerCase();
       if (txt.includes('openai') || txt.includes('chatgpt') || txt.includes('gpt-')) return 'OpenAI';
       if (txt.includes('google') || txt.includes('gemini') || txt.includes('deepmind')) return 'Google';
       if (txt.includes('anthropic') || txt.includes('claude')) return 'Anthropic';
-      if (txt.includes('meta') || txt.includes('llama') || txt.includes('muse')) return 'Meta';
+      if (txt.includes('meta ') || txt.includes('llama') || txt.includes('muse')) return 'Meta';
       if (txt.includes('xai') || txt.includes('grok')) return 'xAI';
       return 'Genel';
     }
 
+    function getForWhom(item) {
+      if (item.for_whom && item.for_whom.trim()) return item.for_whom;
+      const txt = `${item.title || ''} ${item.summary || ''}`.toLowerCase();
+      if (currentLang === 'en') {
+        if (txt.includes('code') || txt.includes('developer') || txt.includes('api')) return 'Developers, AI Engineers';
+        if (txt.includes('startup') || txt.includes('pricing') || txt.includes('enterprise')) return 'Founders, Companies';
+        return 'Professionals, Students, Tech Enthusiasts';
+      }
+      if (txt.includes('kod') || txt.includes('geliştirici') || txt.includes('api')) return 'Geliştiriciler, Yapay Zeka Mühendisleri';
+      if (txt.includes('girişim') || txt.includes('şirket') || txt.includes('satış')) return 'Girişimciler, Şirketler';
+      return 'Öğrenciler, Girişimciler, Teknoloji Meraklıları';
+    }
+
     function getTopics(item) {
-      if (Array.isArray(item.topics) && item.topics.length) return item.topics;
-      const fb = [];
-      if (item.category) fb.push(item.category);
-      const tag = detectTag(item);
-      if (tag !== 'Genel') fb.push(tag);
-      return fb;
+      const base = (Array.isArray(item.topics) && item.topics.length) ? [...item.topics] : [];
+      if (!base.length && item.category) base.push(item.category);
+      const agentLabel = currentLang === 'tr' ? 'AI Ajanları' : 'AI Agents';
+      if (isAgentNews(item) && !base.some(x => x.toLowerCase().includes('ajan') || x.toLowerCase().includes('agent'))) {
+        base.unshift(agentLabel);
+      }
+      return base;
     }
 
     function getSimpleText(item) {
@@ -354,8 +508,14 @@
     function enrichReport(report) {
       const r = report[currentLang] || report.tr;
       return (r.news || []).map((item, idx) => ({
-        ...item, _id: makeId(report.date, item, idx), _date: report.date,
-        _tag: detectTag(item), _topics: getTopics(item), _importance: Number(item.importance) || (10 - idx)
+        ...item,
+        _id: makeId(report.date, item, idx),
+        _date: report.date,
+        _isAgent: isAgentNews(item),
+        _tag: detectTag(item),
+        _forWhom: getForWhom(item),
+        _topics: getTopics(item),
+        _importance: Number(item.importance) || (10 - idx)
       }));
     }
 
@@ -376,29 +536,82 @@
       document.getElementById('glossaryToast').classList.add('show');
     }
 
-    function stopSpeech() { if ('speechSynthesis' in window) window.speechSynthesis.cancel(); speakingId = null; }
+    // Cümle Cümle Doğal Sesli Okuma
+    function stopSpeech() {
+      speechSession++;
+      if (speechTimer) { clearTimeout(speechTimer); speechTimer = null; }
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+      speakingId = null;
+    }
+
+    function splitIntoChunks(text) {
+      return text
+        .replace(/\s+/g, ' ')
+        .split(/(?<=[.!?;:])\s+/)
+        .map(s => s.trim())
+        .filter(Boolean);
+    }
 
     function toggleSpeech(item) {
       if (!('speechSynthesis' in window)) { alert('Tarayıcın sesli okumayı desteklemiyor.'); return; }
       if (speakingId === item._id) { stopSpeech(); render(); return; }
-      stopSpeech(); readSet.add(item._id); saveSets();
-      const u = new SpeechSynthesisUtterance(`${item.title}. ${item.summary} ${item.why_it_matters || ''}`);
-      u.lang = currentLang === 'tr' ? 'tr-TR' : 'en-US';
-      u.onend = u.onerror = () => { speakingId = null; render(); };
+
+      stopSpeech();
+      readSet.add(item._id);
+      saveSets();
+
+      const mySession = ++speechSession;
       speakingId = item._id;
-      window.speechSynthesis.speak(u);
+      const fullText = `${item.title}. ${item.summary} ${T[currentLang].why} ${item.why_it_matters || ''}`;
+      const chunks = splitIntoChunks(fullText);
+
+      const voices = getLangVoices();
+      const savedName = getSelectedVoiceName();
+      const chosenVoice = voices.find(v => v.name === savedName) || voices[0] || null;
+
+      let idx = 0;
+      function speakNext() {
+        if (mySession !== speechSession) return;
+        if (idx >= chunks.length) {
+          speakingId = null;
+          render();
+          return;
+        }
+        const sentence = chunks[idx++];
+        const u = new SpeechSynthesisUtterance(sentence);
+        u.lang = currentLang === 'tr' ? 'tr-TR' : 'en-US';
+        if (chosenVoice) u.voice = chosenVoice;
+        u.rate = ttsRate;
+        u.pitch = ttsPitch;
+
+        u.onend = () => {
+          if (mySession !== speechSession) return;
+          const pauseMs = /[:;]$/.test(sentence) ? 140 : 240;
+          speechTimer = setTimeout(speakNext, pauseMs);
+        };
+        u.onerror = () => {
+          if (mySession !== speechSession) return;
+          speakingId = null;
+          render();
+        };
+        window.speechSynthesis.speak(u);
+      }
+
       render();
+      speakNext();
     }
 
     function renderCard(item, idx, showDate = false) {
       const t = T[currentLang];
       const isRead = readSet.has(item._id), isFav = favSet.has(item._id), isSp = speakingId === item._id;
       const hasUrl = item.url && item.url.startsWith('http');
+      const tagLabel = item._tag === 'AI Ajanları' ? t.agents : (item._tag === 'Genel' ? t.other : item._tag);
+
       return `
         <article class="card ${isRead ? 'is-read' : ''}" id="card-${idx}" data-item-id="${encodeURIComponent(item._id)}">
           <div class="card-top">
             <div class="badges-left">
-              <span class="ai-badge">${item._tag === 'Genel' ? t.other : item._tag}</span>
+              <span class="ai-badge ${item._isAgent ? 'is-agent' : ''}">${tagLabel}</span>
               <span class="badge">${item.category}</span>
               ${isRead ? `<span class="read-tag">${t.readDone}</span>` : ''}
               ${showDate ? `<span class="date-tag">📅 ${item._date}</span>` : ''}
@@ -407,12 +620,19 @@
           </div>
           <h3>${hasUrl ? `<a data-action="open" href="${item.url}" target="_blank" rel="noopener noreferrer">${highlightGlossary(item.title)}</a>` : highlightGlossary(item.title)}</h3>
           <p>${highlightGlossary(item.summary)}</p>
-          <div class="why-box"><strong>${t.why}</strong> ${highlightGlossary(item.why_it_matters)}</div>
+
+          <div class="insights-box">
+            <div class="insight-line"><strong>${t.why}</strong> ${highlightGlossary(item.why_it_matters)}</div>
+            <div class="insight-line audience"><strong>👤 ${t.forWhom}</strong> ${highlightGlossary(item._forWhom)}</div>
+          </div>
+
           <div class="simple-box" data-simple-box>${highlightGlossary(getSimpleText(item))}</div>
           <div class="topic-row">${item._topics.map(tp => `<span class="mini-topic" data-action="topic" data-topic="${tp}">#${tp}</span>`).join('')}</div>
+
           <div class="card-actions">
             <div class="act-group">
               <button class="act-btn ${isSp ? 'active' : ''}" data-action="speak">${isSp ? t.stop : t.listen}</button>
+              <select class="voice-select" data-action="voice" aria-label="Ses seç">${buildVoiceOptionsHtml()}</select>
               <button class="act-btn" data-action="simple">${t.simple}</button>
               <button class="act-btn ${isFav ? 'fav-on' : ''}" data-action="fav">${isFav ? '★' : '☆'} ${t.fav}</button>
               ${!isRead ? `<button class="act-btn" data-action="read">✓ ${t.markRead}</button>` : ''}
@@ -445,6 +665,9 @@
       const t = T[currentLang];
       document.getElementById('langBtn').textContent = currentLang === 'tr' ? '🌐 EN' : '🌐 TR';
       document.getElementById('searchInput').placeholder = t.searchPh;
+      document.getElementById('ttsLabel').textContent = t.ttsLabel;
+      document.getElementById('rateLabel').textContent = t.rateLabel;
+      document.getElementById('pitchLabel').textContent = t.pitchLabel;
       if (!allReports.length) return;
 
       const weekItems = getWeekItems();
@@ -455,16 +678,56 @@
 
       if (searchQuery.trim()) {
         const q = searchQuery.toLowerCase();
-        const matches = getAllItems().filter(i => `${i.title} ${i.summary} ${i.source} ${i._tag} ${i._topics.join(' ')}`.toLowerCase().includes(q));
+        const matches = getAllItems().filter(i => `${i.title} ${i.summary} ${i._forWhom} ${i.source} ${i._tag} ${i._topics.join(' ')}`.toLowerCase().includes(q));
         app.innerHTML = `<div class="section-head"><h2 class="section-title">${t.searchTitle} (${matches.length})</h2></div><div class="news-grid">${matches.length ? matches.map((m, idx) => renderCard(m, idx, true)).join('') : `<div class="card state-box">${t.emptyFilter}</div>`}</div>`;
         bindAppEvents(allMap); return;
       }
 
+      // OKUNMADI SEKMESİ + "Bu hafta kaçırdıklarım"
       if (activeTab === 'unread') {
         const unread = weekItems.filter(i => !readSet.has(i._id));
-        app.innerHTML = `<div class="section-head"><h2 class="section-title">${t.unreadTitle} (${unread.length})</h2>${unread.length ? `<button class="ctrl-btn" id="markAllBtn">✓ ${t.markAllRead}</button>` : ''}</div><div class="news-grid">${unread.length ? unread.map((i, idx) => renderCard(i, idx, true)).join('') : `<div class="card state-box">${t.emptyUnread}</div>`}</div>`;
+        const top5Missed = [...unread].sort((a, b) => b._importance - a._importance).slice(0, 5);
+
+        const missedHtml = (showMissedDigest && top5Missed.length) ? `
+          <section class="missed-box">
+            <div class="missed-head">
+              <h3>${t.missedTitle}</h3>
+              <button class="ctrl-btn" id="closeMissedBtn">${t.missedHide}</button>
+            </div>
+            <div class="missed-list">
+              ${top5Missed.map((m, i) => `
+                <div class="missed-item">
+                  <div class="missed-item-top">
+                    <span>#${i + 1} • ${m._tag === 'AI Ajanları' ? t.agents : m._tag}</span>
+                    <span>📅 ${m._date}</span>
+                  </div>
+                  <h4>${m.url ? `<a href="${m.url}" target="_blank" rel="noopener noreferrer">${m.title} ↗</a>` : m.title}</h4>
+                  <p>${getSimpleText(m)}</p>
+                  <div class="missed-meta"><strong>${t.why}</strong> ${m.why_it_matters} • <strong>${t.forWhom}</strong> ${m._forWhom}</div>
+                </div>
+              `).join('')}
+            </div>
+          </section>
+        ` : '';
+
+        app.innerHTML = `
+          <div class="section-head">
+            <h2 class="section-title">${t.unreadTitle} (${unread.length})</h2>
+            <div class="head-actions">
+              ${unread.length ? `<button class="btn btn-accent" id="missedBtn">${showMissedDigest ? t.missedHide : t.missedBtn}</button>` : ''}
+              ${unread.length ? `<button class="ctrl-btn" id="markAllBtn">✓ ${t.markAllRead}</button>` : ''}
+            </div>
+          </div>
+          ${missedHtml}
+          <div class="news-grid">${unread.length ? unread.map((i, idx) => renderCard(i, idx, true)).join('') : `<div class="card state-box">${t.emptyUnread}</div>`}</div>
+        `;
+
+        const mBtn = document.getElementById('missedBtn');
+        if (mBtn) mBtn.onclick = () => { showMissedDigest = !showMissedDigest; render(); };
+        const cBtn = document.getElementById('closeMissedBtn');
+        if (cBtn) cBtn.onclick = () => { showMissedDigest = false; render(); };
         const b = document.getElementById('markAllBtn');
-        if (b) b.onclick = () => { unread.forEach(i => readSet.add(i._id)); saveSets(); render(); };
+        if (b) b.onclick = () => { unread.forEach(i => readSet.add(i._id)); showMissedDigest = false; saveSets(); render(); };
         bindAppEvents(allMap); return;
       }
 
@@ -488,6 +751,7 @@
         bindAppEvents(allMap); return;
       }
 
+      // GÜNLÜK ANA SAYFA
       const report = allReports[currentIndex];
       const r = report[currentLang] || report.tr;
       const dayItems = enrichReport(report);
@@ -498,17 +762,22 @@
       const topTrends = Object.entries(topicCounts).sort((a, b) => b[1] - a[1]).slice(0, 8);
 
       const aiCounts = { ALL: dayItems.length };
-      AI_FILTERS.slice(1).forEach(tag => { aiCounts[tag] = dayItems.filter(n => n._tag === tag).length; });
+      AI_FILTERS.slice(1).forEach(tag => {
+        aiCounts[tag] = tag === 'AI Ajanları'
+          ? dayItems.filter(n => n._isAgent).length
+          : dayItems.filter(n => n._tag === tag).length;
+      });
 
       let visibleItems = dayItems;
-      if (selectedAI !== 'ALL') visibleItems = visibleItems.filter(n => n._tag === selectedAI);
+      if (selectedAI === 'AI Ajanları') visibleItems = dayItems.filter(n => n._isAgent);
+      else if (selectedAI !== 'ALL') visibleItems = dayItems.filter(n => n._tag === selectedAI);
       if (selectedTopic) visibleItems = weekItems.filter(n => n._topics.some(tp => tp.toLowerCase() === selectedTopic.toLowerCase()));
 
       app.innerHTML = `
         <section class="top3-box">
           <div class="top3-head">${t.top3}</div>
           <div class="top3-grid">
-            ${top3.map((item, i) => `<div class="top3-item" data-jump="${dayItems.indexOf(item)}"><span class="top3-num">#${i + 1} • ${item._tag}</span><div class="top3-title">${item.title}</div><div class="top3-why">${item.why_it_matters}</div></div>`).join('')}
+            ${top3.map((item, i) => `<div class="top3-item" data-jump="${dayItems.indexOf(item)}"><span class="top3-num">#${i + 1} • ${item._tag === 'AI Ajanları' ? t.agents : item._tag}</span><div class="top3-title">${item.title}</div><div class="top3-why">${item.why_it_matters}</div></div>`).join('')}
           </div>
         </section>
 
@@ -524,9 +793,13 @@
         <div class="chip-bar">${topTrends.map(([tp, cnt]) => `<button class="chip trend ${selectedTopic === tp ? 'active' : ''}" data-trend="${tp}">#${tp} <span class="chip-count">${cnt}</span></button>`).join('')}</div>
 
         <div class="bar-label">${t.companies}</div>
-        <div class="chip-bar">${AI_FILTERS.map(tag => `<button class="chip ${!selectedTopic && selectedAI === tag ? 'active' : ''}" data-ai="${tag}">${tag === 'ALL' ? t.all : (tag === 'Genel' ? t.other : tag)} <span class="chip-count">${aiCounts[tag] || 0}</span></button>`).join('')}</div>
+        <div class="chip-bar">${AI_FILTERS.map(tag => {
+          const lbl = tag === 'ALL' ? t.all : (tag === 'AI Ajanları' ? t.agents : (tag === 'Genel' ? t.other : tag));
+          const extraClass = tag === 'AI Ajanları' ? 'agent-chip' : '';
+          return `<button class="chip ${extraClass} ${!selectedTopic && selectedAI === tag ? 'active' : ''}" data-ai="${tag}">${lbl} <span class="chip-count">${aiCounts[tag] || 0}</span></button>`;
+        }).join('')}</div>
 
-        <div class="section-head"><h2 class="section-title">${selectedTopic ? `🔥 #${selectedTopic}` : t.tabs.daily}</h2></div>
+        <div class="section-head"><h2 class="section-title">${selectedTopic ? `🔥 #${selectedTopic}` : (selectedAI === 'AI Ajanları' ? t.agents : t.tabs.daily)}</h2></div>
         <div class="news-grid">${visibleItems.length ? visibleItems.map((i, idx) => renderCard(i, idx, !!selectedTopic)).join('') : `<div class="card state-box">${t.emptyFilter}</div>`}</div>
 
         <div class="spotlight-grid">
@@ -552,7 +825,14 @@
     }
 
     function bindAppEvents(allMap) {
-      document.getElementById('app').onclick = (e) => {
+      const app = document.getElementById('app');
+      app.onchange = (e) => {
+        if (e.target.matches('.voice-select')) {
+          setSelectedVoiceName(e.target.value);
+        }
+      };
+      app.onclick = (e) => {
+        if (e.target.matches('.voice-select')) return;
         const gloss = e.target.closest('.gloss-term');
         if (gloss) { showGlossary(gloss.dataset.term); return; }
         const actionEl = e.target.closest('[data-action]');
@@ -590,8 +870,16 @@
       }
     }
 
-    document.getElementById('navTabs').onclick = (e) => { const btn = e.target.closest('[data-tab]'); if (!btn) return; stopSpeech(); activeTab = btn.dataset.tab; selectedTopic = null; render(); };
-    document.getElementById('brandBtn').onclick = () => { activeTab = 'daily'; selectedAI = 'ALL'; selectedTopic = null; searchQuery = ''; document.getElementById('searchInput').value = ''; document.getElementById('searchClear').classList.remove('visible'); render(); };
+    // Hız & Ton Kontrolleri
+    const rateRange = document.getElementById('rateRange'), pitchRange = document.getElementById('pitchRange');
+    rateRange.value = ttsRate; document.getElementById('rateVal').textContent = `${ttsRate.toFixed(2)}x`;
+    pitchRange.value = ttsPitch; document.getElementById('pitchVal').textContent = ttsPitch.toFixed(2);
+
+    rateRange.oninput = (e) => { ttsRate = parseFloat(e.target.value); localStorage.setItem('ai_pulse_tts_rate', ttsRate); document.getElementById('rateVal').textContent = `${ttsRate.toFixed(2)}x`; };
+    pitchRange.oninput = (e) => { ttsPitch = parseFloat(e.target.value); localStorage.setItem('ai_pulse_tts_pitch', ttsPitch); document.getElementById('pitchVal').textContent = ttsPitch.toFixed(2); };
+
+    document.getElementById('navTabs').onclick = (e) => { const btn = e.target.closest('[data-tab]'); if (!btn) return; stopSpeech(); activeTab = btn.dataset.tab; selectedTopic = null; showMissedDigest = false; render(); };
+    document.getElementById('brandBtn').onclick = () => { activeTab = 'daily'; selectedAI = 'ALL'; selectedTopic = null; searchQuery = ''; showMissedDigest = false; document.getElementById('searchInput').value = ''; document.getElementById('searchClear').classList.remove('visible'); render(); };
     document.getElementById('langBtn').onclick = () => { stopSpeech(); currentLang = currentLang === 'tr' ? 'en' : 'tr'; localStorage.setItem('ai_pulse_lang', currentLang); render(); };
 
     const searchInput = document.getElementById('searchInput'), searchClear = document.getElementById('searchClear');
