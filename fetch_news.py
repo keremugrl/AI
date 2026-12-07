@@ -1,5 +1,6 @@
 import json
 import os
+import time
 from datetime import datetime, timezone, timedelta
 import feedparser
 import requests
@@ -111,15 +112,23 @@ Kurallar:
 - Sade, akıcı bir dil kullan; teknik terimleri kısaca açıkla.
 """
 
-    response = client.models.generate_content(
-        model="gemini-3.8-flash",
-        contents=prompt,
-        config=types.GenerateContentConfig(
-            response_mime_type="application/json",
-            temperature=0.7,
-        ),
-    )
-    return json.loads(response.text)
+    for attempt in range(4):
+        try:
+            response = client.models.generate_content(
+                model="gemini-3.8-flash",
+                contents=prompt,
+                config=types.GenerateContentConfig(
+                    response_mime_type="application/json",
+                    temperature=0.7,
+                ),
+            )
+            return json.loads(response.text)
+        except Exception as e:
+            if attempt < 3:
+                print(f"Sunucu yoğun ({e}), 20 saniye bekleyip tekrar deneniyor... (Deneme {attempt + 2}/4)")
+                time.sleep(20)
+            else:
+                raise
 
 def main():
     tr_tz = timezone(timedelta(hours=3))
@@ -150,3 +159,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+    
