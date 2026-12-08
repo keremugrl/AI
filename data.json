@@ -1,6 +1,319 @@
 {
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "reports": [
+    {
+      "date": "2026-12-08",
+      "tr": {
+        "headline": "Yapay zekâ devleri otonom ajanları birleştirmek için tarihi bir iş birliğine imza atıyor",
+        "tldr": "Nvidia, Microsoft ve OpenAI, yapay zekâ ajanlarının farklı platformlar arasında birlikte çalışabilmesini sağlayacak yeni standartlar için bir araya geldi. Bu sırada açık kaynaklı model dünyasında ve günlük hayata dokunan yapay zekâ ajanlarında önemli yenilikler duyuruldu.",
+        "news": [
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Ajanları",
+            "topics": [
+              "AI Ajanları",
+              "Birlikte Çalışabilirlik",
+              "Ajan Standartları"
+            ],
+            "importance": 10,
+            "title": "Nvidia, Microsoft ve OpenAI yapay zekâ ajanlarını bağlamak için ortaklık kurdu",
+            "summary": "OpenAI, Nvidia, Microsoft ve Notion, yapay zekâ ajanlarının platformlar arasında yetenek ve veri paylaşmasını sağlayan 'Interoperable Context' standartlarını benimsemek için bir araya geldi.",
+            "simple_summary": "Büyük teknoloji şirketleri, farklı yapay zekâ yazılımlarının birbiriyle konuşabilmesi için ortak bir dil geliştiriyor. Böylece tek bir yapay zekâ ajanı, birden fazla uygulamada sizin adınıza kolayca işlem yapabilecek.",
+            "why_it_matters": "Farklı platformlardaki ajanların bir arada çalışabilmesi, otonom yazılımların iş dünyasında yaygınlaşmasını hızlandıracaktır.",
+            "for_whom": "Geliştiriciler, Şirketler, Yazılım Mimarları",
+            "source": "The Verge AI",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+            "audio": "audio/2026-12-08/tr_0.mp3"
+          },
+          {
+            "ai_tag": "Genel",
+            "category": "Yeni Model",
+            "topics": [
+              "Açık Kaynak",
+              "MoE"
+            ],
+            "importance": 9,
+            "title": "Alibaba, 1 Milyon Bağlam Pencereli Qwen4-35B-A3B Modelini Yayınladı",
+            "summary": "Alibaba'nın Qwen ekibi, sadece 3 milyar aktif parametreye sahip olan ancak 1 milyon jetonluk devasa bağlam penceresi sunan açık ağırlıklı Qwen4 modelini tanıttı.",
+            "simple_summary": "Alibaba son derece verimli çalışan ve devasa belgeleri tek seferde okuyabilen yeni yapay zekâ modelini ücretsiz olarak paylaştı. Bu model, az kaynak tüketerek yüksek performans sağlıyor.",
+            "why_it_matters": "Açık kaynak dünyasında daha az sistem kaynağıyla uzun metinleri işleyebilen güçlü modellerin erişilebilirliği artıyor.",
+            "for_whom": "Geliştiriciler, Araştırmacılar, Yapay Zekâ Girişimleri",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
+            "audio": "audio/2026-12-08/tr_1.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Ajanları",
+            "topics": [
+              "AI Ajanları",
+              "Kişisel Ajanlar",
+              "Ev Yönetimi"
+            ],
+            "importance": 8,
+            "title": "Nori, Ailelerin Günlük Yaşamını Yöneten Yapay Zekâ Ajanı SuperNori'yi Başlattı",
+            "summary": "Nori şirketi; yemek planlama, market siparişi verme, telefon aramaları yapma ve aile belgelerini organize etme yeteneklerine sahip SuperNori ajanını duyurdu.",
+            "simple_summary": "Ev işlerini ve aile organizasyonunu kolaylaştıran yeni bir yapay zekâ asistanı kullanıma sunuldu. Bu asistan sizin yerinize arama yapabiliyor ve sipariş verebiliyor.",
+            "why_it_matters": "Yapay zekâ ajanları artık sadece şirketler için değil, bireysel ve ailevi günlük işlerin otomasyonunda da aktif rol alıyor.",
+            "for_whom": "Tüketiciler, Aileler, Günlük Kullanıcılar",
+            "source": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+            "audio": "audio/2026-12-08/tr_2.mp3"
+          },
+          {
+            "ai_tag": "OpenAI",
+            "category": "Araç",
+            "topics": [
+              "Kodlama",
+              "Verimlilik"
+            ],
+            "importance": 8,
+            "title": "Sierra, OpenAI Codex ile 3 Aylık İşi 2 Günde Tamamladı",
+            "summary": "Müşteri hizmetleri platformu Sierra, şirket içi yapay zekâ platformunu ölçeklendirmek ve geliştirmek için OpenAI Codex kullanarak 3 aylık geliştirme sürecini 2 güne indirdi.",
+            "simple_summary": "Bir teknoloji firması, kod yazan yapay zekâ aracını kullanarak aylar sürecek bir projeyi birkaç gün içinde bitirmeyi başardı. Bu durum yazılım geliştirme süreçlerinin ne kadar hızlandığını gösteriyor.",
+            "why_it_matters": "Yapay zekâ destekli kodlama araçlarının kurumsal yazılım geliştirme sürelerini dramatik şekilde düşürdüğünü kanıtlıyor.",
+            "for_whom": "Yazılımcılar, Ürün Yöneticileri, Mühendislik Liderleri",
+            "source": "OpenAI News",
+            "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+            "audio": "audio/2026-12-08/tr_3.mp3"
+          },
+          {
+            "ai_tag": "Genel",
+            "category": "Ürün & Strateji",
+            "topics": [
+              "Donanım",
+              "Verimlilik"
+            ],
+            "importance": 8,
+            "title": "Nothing, 199 Dolar Fiyatlı Ses Kaydı Alabilen Kulaklığı Ear Note'u Tanıttı",
+            "summary": "Nothing markası, toplantıları kaydetme ve özetleme odaklı ilk yapay zekâ ürünü olan 199 dolarlık kulak içi kulaklığı Ear Note'u piyasaya sürdü.",
+            "simple_summary": "Teknoloji markası Nothing, hem müzik dinlemeyi sağlayan hem de toplantılarda konuşulanları kaydedip özet çıkaran bir kulaklık tanıttı. Cihaz günlük işte not alma derdini ortadan kaldırıyor.",
+            "why_it_matters": "Yapay zekâ donanımları ayrı cihazlar olmak yerine, insanların halihazırda kullandığı kulaklık gibi aksesuarlara entegre oluyor.",
+            "for_whom": "Çalışanlar, Öğrenciler, Donanım Meraklıları",
+            "source": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+            "audio": "audio/2026-12-08/tr_4.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Ajanları",
+            "topics": [
+              "AI Ajanları",
+              "Ajan Ekonomisi",
+              "API"
+            ],
+            "importance": 7,
+            "title": "Apify CEO'su Jan Čurn Ajan Ticaretinin Geleceğini Açıklıyor",
+            "summary": "Apify CEO'su Jan Čurn, otonom ajanların kendi aralarında API çağrıları satın aldığı ve web verilerini bağımsız olarak topladığı yeni 'Ajan Ticareti' dönemini değerlendirdi.",
+            "simple_summary": "Gelecekte yapay zekâ ajanları insan müdahalesi olmadan kendi bütçelerini yöneterek internetten veri veya hizmet satın alabilecek. Bu durum tamamen yeni bir dijital ekonomi yaratıyor.",
+            "why_it_matters": "Ajanların kendi mikro ödemelerini yapabilmesi, tamamen otonom dijital hizmetlerin önünü açıyor.",
+            "for_whom": "Girişimciler, Geliştiriciler, Ekonomistler",
+            "source": "Latent Space",
+            "url": "https://latent.space/p/apify/",
+            "audio": "audio/2026-12-08/tr_5.mp3"
+          },
+          {
+            "ai_tag": "Genel",
+            "category": "Yeni Model",
+            "topics": [
+              "Zaman Serileri",
+              "Tahminleme"
+            ],
+            "importance": 7,
+            "title": "Amazon, Metin İstemleriyle Yönlendirilebilen Chronos-3 Modelini Yayınladı",
+            "summary": "Amazon, 1.5 milyar parametreye kadar ölçeklenen ve tatil veya ürün lansmanı gibi metin bazlı bilgileri dikkate alarak tahmin yürüten açık kaynaklı Chronos-3 modelini duyurdu.",
+            "simple_summary": "Amazon, geleceğe dönük veri tahminleri yapabilen yeni bir yapay zekâ yayınladı. Bu modele özel günler veya kampanya tarihleri yazılı olarak belirtilerek daha doğru tahminler alınabiliyor.",
+            "why_it_matters": "Zaman serisi verileri artık doğal dil komutlarıyla birleştirilerek finans ve lojistikte daha kesin tahminler üretebiliyor.",
+            "for_whom": "Veri Bilimciler, Analistler, Perakende ve Finans Şirketleri",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/",
+            "audio": "audio/2026-12-08/tr_6.mp3"
+          },
+          {
+            "ai_tag": "Anthropic",
+            "category": "Araç",
+            "topics": [
+              "Kodlama",
+              "Spor Analitiği"
+            ],
+            "importance": 7,
+            "title": "Basketbol Antrenörleri Claude Code İle Yapay Zekâ Asistanı Gelistirdi",
+            "summary": "Hoopsalytics kurucuları Bill Dettering ve Mike Murphy, Claude Code kullanarak maç istatistiklerini oyuncu performans analizlerine dönüştüren bir yapay zekâ asistan koç inşa etti.",
+            "simple_summary": "İki basketbol koçu, karmaşık kod yazma süreçleriyle uğraşmadan Claude Code sayesinde takımları için analiz yapan bir yapay zekâ sistemi kurdu. Yapay zekâ artık spor stratejilerini belirlemede de yardımcı oluyor.",
+            "why_it_matters": "Teknik kökenli olmayan alan uzmanlarının modern yapay zekâ kodlama araçlarıyla kendi sektörlerine özel çözümler üretebildiğini gösteriyor.",
+            "for_whom": "Spor Analistleri, Kodlama Öğrenenler, Kurucular",
+            "source": "Lenny's Newsletter",
+            "url": "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built",
+            "audio": "audio/2026-12-08/tr_7.mp3"
+          }
+        ],
+        "tool_spotlight": {
+          "name": "Chronos-3 (Amazon)",
+          "best_for": "Zaman serisi tahminleme ve veri analitiği",
+          "tip": "Chronos-3 modeline tahmin yaptırırken metin kutusuna 'Gelecek hafta kampanya var' gibi notlar ekleyerek tahminlerin doğruluk oranını artırabilirsiniz."
+        },
+        "founder_story": {
+          "title": "Hoopsalytics: Sahadan Yapay Zekâ Kodlamasına",
+          "story": "Bill Dettering ve Mike Murphy, basketbol takımlarının verilerini daha iyi analiz etmek istiyordu. Büyük bir yazılım ekibi tutmak yerine Anthropic'in Claude Code aracını kullanarak kendi yapay zekâ asistan koçlarını geliştirdiler. Sistem artık maç istatistiklerini saniyeler içinde oyuncu değişiklik önerilerine ve özet raporlara dönüştürüyor."
+        },
+        "full_audio": "audio/2026-12-08/tr_full.mp3"
+      },
+      "en": {
+        "headline": "AI giants partner to create open standards for connecting autonomous agents",
+        "tldr": "Nvidia, Microsoft, and OpenAI are collaborating to build unified standards for cross-platform AI agents. Meanwhile, open-source model breakthroughs and consumer productivity tools continue to rapidly evolve.",
+        "news": [
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Agents",
+            "topics": [
+              "AI Agents",
+              "Interoperability",
+              "Agent Standards"
+            ],
+            "importance": 10,
+            "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+            "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative to adopt 'Interoperable Context' standards, allowing AI agents to seamlessly share tools and data across platforms.",
+            "simple_summary": "Big tech companies are creating a shared language for AI software. This will allow one AI assistant to easily work across many different apps on your behalf.",
+            "why_it_matters": "Cross-platform interoperability is essential for autonomous AI agents to become practical in enterprise workflows.",
+            "for_whom": "Developers, Companies, Software Architects",
+            "source": "The Verge AI",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+            "audio": "audio/2026-12-08/en_0.mp3"
+          },
+          {
+            "ai_tag": "Genel",
+            "category": "New Model",
+            "topics": [
+              "Open Weights",
+              "MoE"
+            ],
+            "importance": 9,
+            "title": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context",
+            "summary": "Alibaba's Qwen team released Qwen4-35B-A3B, an open-weight MoE model with 3B active parameters, a 1M-token context window, and multimodal input capabilities.",
+            "simple_summary": "Alibaba shared a free AI model that runs efficiently and can read huge documents in one go. It delivers high performance while using fewer computing resources.",
+            "why_it_matters": "Open-source models are making long-context processing accessible with minimal hardware demands.",
+            "for_whom": "Developers, Researchers, AI Startups",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
+            "audio": "audio/2026-12-08/en_1.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Agents",
+            "topics": [
+              "AI Agents",
+              "Personal Agents",
+              "Family Management"
+            ],
+            "importance": 8,
+            "title": "Nori launches an AI agent to help families manage their everyday lives",
+            "summary": "Nori introduced SuperNori, an AI agent designed to plan meals, order groceries, make phone calls, and organize family documents automatically.",
+            "simple_summary": "A new AI helper is here to manage everyday family chores and schedules. It can even place phone calls and order groceries for you.",
+            "why_it_matters": "AI agents are expanding beyond business tasks into personal and family task automation.",
+            "for_whom": "Consumers, Families, Everyday Users",
+            "source": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+            "audio": "audio/2026-12-08/en_2.mp3"
+          },
+          {
+            "ai_tag": "OpenAI",
+            "category": "Tool",
+            "topics": [
+              "Coding",
+              "Productivity"
+            ],
+            "importance": 8,
+            "title": "Sierra completes 3 months of work in 2 days with Codex",
+            "summary": "Customer service platform Sierra leveraged OpenAI Codex to scale its internal AI platform, reducing a 3-month engineering roadmap down to just 2 days.",
+            "simple_summary": "A technology company used an AI coding assistant to finish months of work in just two days. This highlights how fast software development is becoming.",
+            "why_it_matters": "Demonstrates how AI coding tools are dramatically speeding up software engineering lifecycles.",
+            "for_whom": "Developers, Product Managers, Engineering Leaders",
+            "source": "OpenAI News",
+            "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+            "audio": "audio/2026-12-08/en_3.mp3"
+          },
+          {
+            "ai_tag": "Genel",
+            "category": "Product & Strategy",
+            "topics": [
+              "Hardware",
+              "Productivity"
+            ],
+            "importance": 8,
+            "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
+            "summary": "Nothing launched Ear Note for $199, a pair of earbuds designed to record, transcribe, and summarize real-world meetings and conversations.",
+            "simple_summary": "Tech brand Nothing built earbuds that can record and summarize your meetings automatically. It makes taking notes during meetings effortless.",
+            "why_it_matters": "AI hardware is increasingly being built directly into everyday accessories like earbuds rather than standalone devices.",
+            "for_whom": "Professionals, Students, Tech Enthusiasts",
+            "source": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+            "audio": "audio/2026-12-08/en_4.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Agents",
+            "topics": [
+              "AI Agents",
+              "Agent Economy",
+              "API"
+            ],
+            "importance": 7,
+            "title": "Apify CEO Jan Čurn on the State of Agentic Commerce",
+            "summary": "Apify CEO Jan Čurn highlights how AI agents are beginning to autonomously purchase API calls and web scraping services to complete tasks.",
+            "simple_summary": "In the near future, AI agents will have their own budgets to buy data and services online. This opens up a brand new digital economy run by AI.",
+            "why_it_matters": "Enabling agents to handle micro-transactions directly unlocks fully autonomous software workflows.",
+            "for_whom": "Founders, Developers, Economists",
+            "source": "Latent Space",
+            "url": "https://latent.space/p/apify/",
+            "audio": "audio/2026-12-08/en_5.mp3"
+          },
+          {
+            "ai_tag": "Genel",
+            "category": "New Model",
+            "topics": [
+              "Time Series",
+              "Forecasting"
+            ],
+            "importance": 7,
+            "title": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
+            "summary": "Amazon introduced Chronos-3, an open time-series foundation model family that allows users to guide forecasts using plain-text notes about events or launches.",
+            "simple_summary": "Amazon released a new AI that predicts future numbers like sales or web traffic. You can give it text notes about upcoming events to get better predictions.",
+            "why_it_matters": "Combining text context with time-series data improves accuracy in business forecasting.",
+            "for_whom": "Data Scientists, Analysts, Retail & Finance Companies",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/",
+            "audio": "audio/2026-12-08/en_6.mp3"
+          },
+          {
+            "ai_tag": "Anthropic",
+            "category": "Tool",
+            "topics": [
+              "Coding",
+              "Sports Analytics"
+            ],
+            "importance": 7,
+            "title": "How two basketball coaches built an AI assistant coach with Claude Code",
+            "summary": "Hoopsalytics co-founders Bill Dettering and Mike Murphy built an AI assistant coach using Claude Code to turn game data into instant tactical insights.",
+            "simple_summary": "Two basketball coaches used an AI coding tool to build a custom system that analyzes game stats. The AI now gives them instant advice on strategy and lineups.",
+            "why_it_matters": "Shows how non-developers can build customized domain-specific software using advanced AI coding agents.",
+            "for_whom": "Sports Analysts, AI Learners, Founders",
+            "source": "Lenny's Newsletter",
+            "url": "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built",
+            "audio": "audio/2026-12-08/en_7.mp3"
+          }
+        ],
+        "tool_spotlight": {
+          "name": "Chronos-3 (Amazon)",
+          "best_for": "Time-series forecasting and data analytics",
+          "tip": "When making predictions with Chronos-3, add plain text notes like 'Big sale next Monday' directly into the prompt to improve accuracy."
+        },
+        "founder_story": {
+          "title": "Hoopsalytics: From Basketball Courts to AI Code",
+          "story": "Bill Dettering and Mike Murphy wanted better data analytics for basketball teams. Instead of hiring an expensive software team, they used Anthropic's Claude Code to build an AI assistant coach. Their system now converts raw box scores into tactical game recommendations in seconds."
+        },
+        "full_audio": "audio/2026-12-08/en_full.mp3"
+      }
+    },
     {
       "date": "2026-12-07",
       "tr": {
