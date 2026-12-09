@@ -1,6 +1,323 @@
 {
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-09",
   "reports": [
+    {
+      "date": "2026-12-09",
+      "tr": {
+        "headline": "Google ve Meta kurumsal yapay zeka ajanlarını sahaya sürerken, ses ve görüntü modellerinde yeni bir dönem başlıyor.",
+        "tldr": "Bugün Google, iş yerleri için özel yapay zeka ajanı 'Minis'i ve ultra düşük gecikmeli Gemini 4 Live ses modelini duyurdu; Meta ise Messenger'a Muse asistanını getirip uygun maliyetli Muse Ember modelini çıkardı. Kurumsal dünyada Claude Code tabanlı ajan entegrasyonları hızla yayılırken, görsel üretimde hassas düzenleme standart haline geliyor.",
+        "news": [
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Ajanları",
+            "topics": [
+              "AI Ajanları",
+              "Google Workspace",
+              "Otonom Ajanlar"
+            ],
+            "importance": 10,
+            "title": "Google, İş Dünyası İçin Gemini Ajanını ve Özelleştirilebilir 'Minis'i Kullanıma Sunuyor",
+            "summary": "Google, Google Workspace ve Slack gibi platformlarda otonom görevler tamamlayabilen kurumsal Gemini ajanını küresel olarak yayınladı. Ayrıca çalışanlar ve ekipler, kendi özel iş akışlarına uygun 'Minis' isimli mikro ajanlar inşa edebilecek.",
+            "simple_summary": "Google, ofis çalışanlarının yerine e-postaları okuyup Slack mesajlarını yanıtlayabilen yeni akıllı yardımcılar çıkardı. Şirketler artık kendi ekiplerine özel minik robot yardımcılar da tasarlayabilecek.",
+            "why_it_matters": "Ajanların gündelik iş araçlarına derinlemesine entegre olması, rutin ofis işlerinin tamamen otonom hale gelmesini hızlandırıyor.",
+            "for_whom": "Kurumsal Ekipler, Şirket Yöneticileri, Bilgi İşlem Uzmanları",
+            "source": "The Verge AI",
+            "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+            "audio": "audio/2026-12-09/tr_0.mp3"
+          },
+          {
+            "ai_tag": "Google",
+            "category": "Yeni Model",
+            "topics": [
+              "Ses Modelleri",
+              "Gerçek Zamanlı Çeviri"
+            ],
+            "importance": 9,
+            "title": "Google DeepMind, 0.39 Saniye Gecikmeli Gemini 4 Live ve Canlı Çeviriyi Tanıttı",
+            "summary": "Google DeepMind, yalnızca 0.39 saniye ilk ses tepki süresine sahip Gemini 4 Live modelini ve 70'ten fazla dili destekleyen Live Translate'i piyasaya sürdü. İki model de mevcut Gemini Live API fiyatlandırması korunarak geliştiricilere açıldı.",
+            "simple_summary": "Google, insan kadar hızlı konuşup anında yanıt veren yeni bir yapay zeka ses sistemi geliştirdi. Üstelik 70'ten fazla dilde konuşmaları neredeyse hiç beklemeden anında çevirebiliyor.",
+            "why_it_matters": "0.39 saniyelik gecikme süresi, yapay zeka ile insan konuşması arasındaki duraksamayı ortadan kaldırarak doğal sohbet standardı oluşturuyor.",
+            "for_whom": "Mobil Geliştiriciler, Müşteri Hizmetleri, Dil Öğrenenler",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/09/google-gemini-4-live-and-live-translate-release/",
+            "audio": "audio/2026-12-09/tr_1.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Ajanları",
+            "topics": [
+              "AI Ajanları",
+              "Sohbet Robotları",
+              "Küçük Modeller"
+            ],
+            "importance": 9,
+            "title": "Meta, Muse Asistanını Messenger'a Getirdi ve Uygun Maliyetli Ember 1.1'i Duyurdu",
+            "summary": "Meta, Muse yapay zeka asistanını Messenger uygulamasına ve masaüstü sürümüne entegre ettiğini açıkladı. Eşzamanlı olarak, ajan alt görevleri için optimize edilmiş, girdi başına milyon token'ı sadece $0.07 olan Muse Ember 1.1 modelini tanıttı.",
+            "simple_summary": "Meta, milyarlarca kullanıcısı olan Messenger'a yeni akıllı asistanını ekledi. Ayrıca bu asistanların arka plandaki küçük işlerini ucuza çözebilmek için süper hızlı ve ekonomik bir model çıkardı.",
+            "why_it_matters": "Meta'nın tüketici mesajlaşma ağına ajan entegrasyonu ve ucuz model atağı, ajan ekosisteminin işletme maliyetlerini ciddi oranda düşürüyor.",
+            "for_whom": "Uygulama Geliştiricileri, Sosyal Medya Kullanıcıları, Startuplar",
+            "source": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+            "audio": "audio/2026-12-09/tr_2.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Ürün & Strateji",
+            "topics": [
+              "AI Ajanları",
+              "Claude Code",
+              "Şirket İçi Benimseme"
+            ],
+            "importance": 8,
+            "title": "Metaview, Claude Code ve MCP Ajanlarıyla Yapay Zeka Benimsemesini %90'a Çıkardı",
+            "summary": "Metaview CTO'su Nick Mayhew, Claude Code, Model Context Protocol (MCP) bağlayıcıları ve Slack ajanları sayesinde şirket genelinde yapay zeka kullanımını bir yılda %20'den %90'a taşıdıklarını paylaştı. Geliştirici olmayan ekipler bile günlük iş akışlarını ajanlarla otomatikleştirdi.",
+            "simple_summary": "Bir teknoloji şirketi, tüm çalışanlarına kod yazabilen akıllı yardımcılar bağlayarak ekibin neredeyse tamamının yapay zeka kullanmasını sağladı. Yazılımcı olmayanlar bile işlerini bu sistemle çözmeye başladı.",
+            "why_it_matters": "Ajan protokollerinin (MCP) şirket içi iletişim araçlarına bağlanması, geleneksel iş akışlarını hızla yazılım otomasyonuna dönüştürüyor.",
+            "for_whom": "Mühendislik Liderleri, CTO'lar, Ürün Yöneticileri",
+            "source": "Lenny's Newsletter",
+            "url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
+            "audio": "audio/2026-12-09/tr_3.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Ürün & Strateji",
+            "topics": [
+              "AI Ajanları",
+              "Otomotiv Tasarımı",
+              "Fiziksel Simülasyon"
+            ],
+            "importance": 8,
+            "title": "Mazda ve OpenAI, Astra ile Otomotiv Tasarımını Yeniden Şekillendiriyor",
+            "summary": "Mazda ve OpenAI, otomotiv tasarımında yapay zeka ajanlarını kullanarak çarpışma bileşenlerini simüle etmeye ve aerodinamik testleri hızlandırmaya başladı. Ortaklık, fiziksel mühendislik süreçlerinde otonom simülasyon ajanlarının gücünü ortaya koyuyor.",
+            "simple_summary": "Ünlü araba markası Mazda ve OpenAI, araçların kaza testlerini ve rüzgar direncini yapay zeka ile bilgisayarda test etmeye başladı. Bu sayede yeni ve daha güvenli arabalar çok daha hızlı tasarlanabilecek.",
+            "why_it_matters": "Ajan tabanlı akıl yürütme sistemleri, yazılım dünyasından fiziksel donanım ve endüstriyel üretime güçlü bir geçiş yapıyor.",
+            "for_whom": "Otomotiv Mühendisleri, Endüstriyel Tasarımcılar, Ar-Ge Ekipleri",
+            "source": "OpenAI News",
+            "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+            "audio": "audio/2026-12-09/tr_4.mp3"
+          },
+          {
+            "ai_tag": "Google",
+            "category": "Yeni Model",
+            "topics": [
+              "Görsel Üretimi",
+              "Tasarım Araçları"
+            ],
+            "importance": 8,
+            "title": "Google DeepMind, Hassas Düzenleme Sunan Nano Banana 3 Görsel Modelini Duyurdu",
+            "summary": "Google DeepMind, yıllık görsel üretim modeli güncellemesi olan Nano Banana 3'ü duyurdu. Eski Apple kamera tasarımcısı liderliğinde geliştirilen yeni arayüz, metin komutlarının ötesine geçerek piksel düzeyinde hassas yaratıcı kontrol imkanı veriyor.",
+            "simple_summary": "Google, sadece yazı yazarak resim çizdirmek yerine resmin her köşesini detaylıca değiştirebileceğiniz yepyeni bir görsel yapay zeka çıkardı. Profesyonel tasarım programlarına benzer pratik kontroller sunuyor.",
+            "why_it_matters": "Yapay zeka ile görsel üretimi artık tesadüfi sonuçlardan profesyonel düzeyde piksel hassasiyetine ve düzenlenebilirliğe geçiyor.",
+            "for_whom": "Grafik Tasarımcılar, Pazarlamacılar, Dijital İçerik Üreticileri",
+            "source": "Google DeepMind",
+            "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+            "audio": "audio/2026-12-09/tr_5.mp3"
+          },
+          {
+            "ai_tag": "Genel",
+            "category": "Ürün & Strateji",
+            "topics": [
+              "Vibe Coding",
+              "Yatırım"
+            ],
+            "importance": 7,
+            "title": "Fig'in Kurucusundan 'Vibe Coding' Girişimi Hercules'e 41 Milyon Dolar Yatırım",
+            "summary": "Fig'i Amazon'a satan kurucunun yeni girişimi Hercules, General Catalyst ve a16z liderliğinde 41 milyon dolar yatırım aldı. Şirket, işletmelerin standart yazılımlar satın almak yerine yapay zekayla özel uygulamalar üretmesini hedefliyor.",
+            "simple_summary": "Amazon'a şirketini satan başarılı bir girişimci, şirketlerin hazır programlar satın almak yerine konuşarak kendi uygulamalarını yapmasını sağlayan yeni girişimi için dev yatırım aldı. Yazılım sektörü hazır paketlerden kişiselleştirilmiş kodlamaya kayıyor.",
+            "why_it_matters": "Geleneksel kurumsal SaaS pazarının yerini, doğal dille oluşturulan şirkete özel iç yazılımlar almaya başlıyor.",
+            "for_whom": "Girişimciler, Yazılım Mimarları, Yatırımcılar",
+            "source": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+            "audio": "audio/2026-12-09/tr_6.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Araştırma",
+            "topics": [
+              "AI Ajanları",
+              "Ajan Hafızası",
+              "Açık Kaynak"
+            ],
+            "importance": 7,
+            "title": "Hugging Face, Ajan Hafızasını Ölçen 'recall-eval' Çerçevesini Tanıttı",
+            "summary": "Hugging Face, otonom yapay zeka ajanlarının uzun süreli bağlam ve hafıza yeteneklerini test eden yeni açık kaynak değerlendirme aracı recall-eval'ı duyurdu. Sistem, ajanların geçmiş etkileşimlerden doğru bilgileri geri çağırma hassasiyetini ölçüyor.",
+            "simple_summary": "Yapay zeka robotlarının geçmişte konuştukları detayları ne kadar iyi hatırladığını test eden yeni bir ölçüm aracı çıktı. Bu sayede unutkan veya yanlış bilgi getiren ajanlar kolayca tespit edilebilecek.",
+            "why_it_matters": "Güvenilir ajan sistemleri geliştirmek için uzun vadeli bellek ve doğru bilgi geri çağırma yeteneğinin standart testlerle doğrulanması gerekiyor.",
+            "for_whom": "Yapay Zeka Araştırmacıları, Açık Kaynak Geliştiricileri",
+            "source": "Hugging Face",
+            "url": "https://huggingface.co/blog/recall-eval",
+            "audio": "audio/2026-12-09/tr_7.mp3"
+          }
+        ],
+        "tool_spotlight": {
+          "name": "Claude Code + MCP Connector",
+          "best_for": "Şirket içi operasyonları ve veri tabanlarını Slack üzerinden otonom ajanlarla çalıştırmak.",
+          "tip": "Şirket içi Slack kanallarınıza bir Model Context Protocol (MCP) uç noktası bağlayarak, kod yazma ve veri çekme işlemlerini sohbet ekranından tetikleyin."
+        },
+        "founder_story": {
+          "title": "Metaview ve Nick Mayhew: İç Operasyonları Ajanlarla Dönüştürmek",
+          "story": "Metaview CTO'su Nick Mayhew, şirket içi yapay zeka benimsenmesinin %20'nin altında tıkandığını fark ettiğinde çalışanları eğitmek yerine araçları değiştirdi. Claude Code ve MCP konnektörlerini doğrudan ekiplerin kullandığı Slack kanallarına entegre ederek teknik olmayan ekiplerin bile kod yazıp rapor hazırlamasını sağladı. Sadece bir yıl içinde benimseme oranını %90'a çıkaran Metaview, ajan merkezli kurumsal kültürün öncüsü oldu."
+        },
+        "full_audio": "audio/2026-12-09/tr_full.mp3"
+      },
+      "en": {
+        "headline": "Google and Meta roll out enterprise AI agents, while new voice and vision models reshape multimodal tech.",
+        "tldr": "Today Google launched enterprise Gemini agents alongside custom 'Minis' and released the ultra-low latency Gemini 4 Live model. Meanwhile, Meta introduced its Muse assistant to Messenger and launched the affordable Muse Ember model for agentic workloads.",
+        "news": [
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Agents",
+            "topics": [
+              "AI Agents",
+              "Google Workspace",
+              "Autonomous Agents"
+            ],
+            "importance": 10,
+            "title": "Google Rolls Out Gemini Work Agent and Customizable 'Minis'",
+            "summary": "Google has started rolling out its workplace-focused Gemini agent globally, completing tasks across Google Workspace and connected tools like Slack. The company also announced 'Minis', allowing individuals and teams to build specialized micro-agents for custom workflows.",
+            "simple_summary": "Google launched smart assistants that can do everyday office tasks inside Gmail and Slack. Teams can now also create their own tiny custom AI helpers.",
+            "why_it_matters": "Deep integration of agents into daily productivity suites accelerates the shift toward hands-off enterprise automation.",
+            "for_whom": "Enterprise Teams, Business Leaders, IT Administrators",
+            "source": "The Verge AI",
+            "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+            "audio": "audio/2026-12-09/en_0.mp3"
+          },
+          {
+            "ai_tag": "Google",
+            "category": "New Model",
+            "topics": [
+              "Voice Models",
+              "Live Translation"
+            ],
+            "importance": 9,
+            "title": "Google DeepMind Launches Gemini 4 Live with 0.39s Latency",
+            "summary": "Google DeepMind released Gemini 4 Live, a real-time voice model featuring an ultra-fast 0.39-second latency, alongside Live Translate covering 70+ languages. Both models are immediately available on the Gemini Live API without price hikes.",
+            "simple_summary": "Google built a new voice AI that talks back as fast as a real human. It can also translate spoken conversations into more than 70 languages with almost no delay.",
+            "why_it_matters": "Sub-400ms latency removes awkward conversation pauses, setting a new bar for real-time human-AI voice interaction.",
+            "for_whom": "Mobile Developers, Customer Support Teams, Language Learners",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/09/google-gemini-4-live-and-live-translate-release/",
+            "audio": "audio/2026-12-09/en_1.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Agents",
+            "topics": [
+              "AI Agents",
+              "Chatbots",
+              "Cost Efficiency"
+            ],
+            "importance": 9,
+            "title": "Meta Expands Muse to Messenger and Launches Budget Muse Ember 1.1",
+            "summary": "Meta introduced its Muse AI assistant to Messenger across mobile and desktop. Alongside the consumer rollout, Meta unveiled Muse Ember 1.1, a lightweight model priced at just $0.07 per million input tokens tailored for multi-agent subtasks.",
+            "simple_summary": "Meta brought its smart assistant directly into the Messenger app. It also launched a very cheap, mini AI model built to handle small agent tasks behind the scenes.",
+            "why_it_matters": "Mass consumer distribution combined with fraction-of-a-cent inference drastically lowers the barrier to deploying multi-agent systems.",
+            "for_whom": "App Developers, Social Media Users, Startup Founders",
+            "source": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+            "audio": "audio/2026-12-09/en_2.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Product & Strategy",
+            "topics": [
+              "AI Agents",
+              "Claude Code",
+              "Internal Adoption"
+            ],
+            "importance": 8,
+            "title": "Metaview Scales Company-Wide AI Adoption to 90% via Claude Code",
+            "summary": "Metaview CTO Nick Mayhew detailed how pairing Claude Code with Model Context Protocol (MCP) connectors and Slack agents boosted company-wide AI adoption from under 20% to nearly 90% in under a year. Non-technical staff now regularly build custom workflows.",
+            "simple_summary": "A tech company connected smart coding helpers directly to their Slack chat. This simple setup helped almost the entire company use AI daily to get work done faster.",
+            "why_it_matters": "Standardizing agentic tool protocols inside everyday chat platforms turns everyday employees into autonomous builders.",
+            "for_whom": "Engineering Leads, CTOs, Product Managers",
+            "source": "Lenny's Newsletter",
+            "url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
+            "audio": "audio/2026-12-09/en_3.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Product & Strategy",
+            "topics": [
+              "AI Agents",
+              "Automotive Engineering",
+              "Physics Simulation"
+            ],
+            "importance": 8,
+            "title": "Mazda and OpenAI Transform Automotive Engineering with Astra",
+            "summary": "Mazda and OpenAI have teamed up to deploy AI agents for automotive design, running complex crash simulations and optimizing aerodynamics. The initiative demonstrates how frontier models handle physical simulation and real-world engineering constraints.",
+            "simple_summary": "Car maker Mazda and OpenAI are using AI to test car crashes and wind resistance inside computers. This helps engineers design safer cars much faster.",
+            "why_it_matters": "Reasoning agents are moving beyond virtual code environments into heavy manufacturing and physics-based engineering.",
+            "for_whom": "Automotive Engineers, Hardware Designers, R&D Teams",
+            "source": "OpenAI News",
+            "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+            "audio": "audio/2026-12-09/en_4.mp3"
+          },
+          {
+            "ai_tag": "Google",
+            "category": "New Model",
+            "topics": [
+              "Image Generation",
+              "Design Tools"
+            ],
+            "importance": 8,
+            "title": "Google DeepMind Debuts Nano Banana 3 with Pixel-Level Control",
+            "summary": "Google DeepMind released Nano Banana 3, its flagship image generation update focused on granular editability. Led by a former Apple camera designer, the interface moves beyond simple prompt generation toward precision editing controls.",
+            "simple_summary": "Google launched a new image-making tool that gives you exact control over pictures. Instead of just typing words, you can tweak specific parts like a professional editor.",
+            "why_it_matters": "Image generation models are transitioning from slot-machine outputs to predictable, controllable creative software.",
+            "for_whom": "Graphic Designers, Marketers, Digital Artists",
+            "source": "Google DeepMind",
+            "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+            "audio": "audio/2026-12-09/en_5.mp3"
+          },
+          {
+            "ai_tag": "Genel",
+            "category": "Product & Strategy",
+            "topics": [
+              "Vibe Coding",
+              "Venture Capital"
+            ],
+            "importance": 7,
+            "title": "Ex-Fig Founder Raises $41M for 'Vibe Coding' Enterprise Startup Hercules",
+            "summary": "Hercules, founded by the entrepreneur who sold Fig to Amazon, secured $41 million from General Catalyst and a16z. The company enables enterprises to replace standard commercial SaaS with custom AI-generated applications.",
+            "simple_summary": "A proven founder raised millions to help companies build custom software using plain English prompts. This could replace expensive off-the-shelf business software.",
+            "why_it_matters": "Natural language app generation threatens traditional enterprise SaaS subscription models with bespoke, on-demand software.",
+            "for_whom": "Software Founders, Enterprise Architects, Tech Investors",
+            "source": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+            "audio": "audio/2026-12-09/en_6.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Research",
+            "topics": [
+              "AI Agents",
+              "Agent Memory",
+              "Open Source"
+            ],
+            "importance": 7,
+            "title": "Hugging Face Introduces recall-eval to Measure Agent Long-Term Memory",
+            "summary": "Hugging Face launched recall-eval, an open-source evaluation benchmark designed to assess whether AI agents can accurately recall facts from extended interaction histories. The toolkit helps teams identify context degradation in autonomous agents.",
+            "simple_summary": "Hugging Face created a test to see if AI agents can actually remember past conversations accurately. It helps engineers build smarter helpers that don't forget instructions.",
+            "why_it_matters": "Accurate long-term memory retrieval is the core prerequisite for reliable autonomous agents in production.",
+            "for_whom": "AI Researchers, Open Source Developers, System Architects",
+            "source": "Hugging Face",
+            "url": "https://huggingface.co/blog/recall-eval",
+            "audio": "audio/2026-12-09/en_7.mp3"
+          }
+        ],
+        "tool_spotlight": {
+          "name": "Claude Code + MCP Connector",
+          "best_for": "Triggering company workflows, code changes, and data queries directly inside team chats.",
+          "tip": "Attach an MCP endpoint to your internal Slack channels so non-technical employees can run database lookups using plain English prompts."
+        },
+        "founder_story": {
+          "title": "Metaview & Nick Mayhew: Unlocking Real Agent Adoption",
+          "story": "When Metaview CTO Nick Mayhew saw internal AI usage stall below 20%, he stopped organizing generic training workshops. Instead, he embedded Claude Code and MCP connectors directly into team Slack channels, allowing anyone to trigger automated coding and analytics tasks on demand. Within a single year, company-wide AI adoption rocketed to nearly 90%, proving that bringing agents directly to where teams already talk beats standalone tools every time."
+        },
+        "full_audio": "audio/2026-12-09/en_full.mp3"
+      }
+    },
     {
       "date": "2026-12-08",
       "tr": {
