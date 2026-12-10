@@ -1,6 +1,322 @@
 {
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-10",
   "reports": [
+    {
+      "date": "2026-12-10",
+      "tr": {
+        "headline": "Yapay zeka ajanları iş dünyasını ve günlük verimliliği hızla dönüştürüyor.",
+        "tldr": "Bugün yapay zeka dünyasında ajan tabanlı sistemlerin yaygınlaşması ve otonom araçların iş süreçlerine entegrasyonu ön planda. Şirketler artık karmaşık görevleri yöneten yapay zeka yardımcılarını iş akışlarının merkezine yerleştiriyor.",
+        "news": [
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Agents",
+            "topics": [
+              "AI Ajanları",
+              "İş Verimliliği",
+              "Claude Code"
+            ],
+            "importance": 10,
+            "title": "Metaview şirket genelinde %90 yapay zeka benimseme oranına ulaştı",
+            "summary": "Metaview, Claude Code, MCP konektörleri ve Slack ajanlarını kullanarak bir yıl içinde yapay zeka kullanımını %20'den %90'a çıkardı. Bu başarı, doğru araçların iş akışına entegre edilmesinin gücünü gösteriyor.",
+            "simple_summary": "Bir şirket, çalışanlarına yapay zeka araçlarını doğru şekilde öğreterek işlerinin büyük kısmını otomatize etmeyi başardı. Bu sayede çalışanlar artık çok daha hızlı ve verimli çalışabiliyor.",
+            "why_it_matters": "Şirketlerin yapay zekayı sadece bir araç olarak değil, iş kültürünün bir parçası olarak nasıl benimseyebileceğine dair somut bir başarı örneği sunuyor.",
+            "for_whom": "Girişimciler, Şirket Yöneticileri",
+            "source": "Lenny's Newsletter",
+            "url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
+            "audio": "audio/2026-12-10/tr_0.mp3"
+          },
+          {
+            "ai_tag": "Google",
+            "category": "Ürün & Strateji",
+            "topics": [
+              "Gemini",
+              "Chrome"
+            ],
+            "importance": 9,
+            "title": "Gemini artık Chrome içinde kaydedilmiş yetenekleri otomatik uyguluyor",
+            "summary": "Google, Gemini'ın Chrome tarayıcısında kullanıcıların kaydettiği yapay zeka yeteneklerini otomatik olarak çalıştırmasına olanak tanıdı. Kullanıcılar artık özel referans dosyaları ile daha kişiselleştirilmiş bir deneyim yaşayabiliyor.",
+            "simple_summary": "Google'ın yapay zekası artık internet tarayıcınızda sizin için önceden tanımladığınız işleri otomatik olarak yapabiliyor. Bu özellik, internetteki rutin işlerinizi hızlandıracak.",
+            "why_it_matters": "Yapay zekanın tarayıcı seviyesinde entegre edilmesi, kullanıcıların günlük web tabanlı görevlerini otomatize etmesini kolaylaştırıyor.",
+            "for_whom": "Öğrenciler, Çalışanlar",
+            "source": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+            "audio": "audio/2026-12-10/tr_1.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Agents",
+            "topics": [
+              "AI Ajanları",
+              "Otomasyon",
+              "E-ticaret"
+            ],
+            "importance": 9,
+            "title": "Apify CEO'su Jan Čurn ile ajan destekli ticaretin geleceği",
+            "summary": "Latent Space, ajanların e-ticaret süreçlerinde nasıl aktif rol oynayabileceğini ve API tabanlı işlemlerin otomasyonunu tartışıyor. İlk ajanların kendi kendilerine API çağrıları yaparak veri toplama süreçlerini yönetmesi hedefleniyor.",
+            "simple_summary": "Yapay zeka ajanları artık internetten alışveriş yapmak veya veri toplamak gibi işleri sizin yerinize, kendi başlarına yapabiliyor. Bu yeni ticaret dönemi, şirketlerin maliyetlerini düşürmeyi amaçlıyor.",
+            "why_it_matters": "Ajanların otonom olarak ekonomik faaliyetlerde bulunması, dijital ticaretin çalışma şeklini kökten değiştirebilir.",
+            "for_whom": "Girişimciler, Geliştiriciler",
+            "source": "Latent Space",
+            "url": "https://latent.space/p/apify/",
+            "audio": "audio/2026-12-10/tr_2.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Ürün & Strateji",
+            "topics": [
+              "AI Ajanları",
+              "Otomotiv",
+              "Tasarım"
+            ],
+            "importance": 8,
+            "title": "Mazda ve OpenAI Astra ile otomotiv tasarımını yeniden düşünüyor",
+            "summary": "Mazda, OpenAI'ın Astra ajanı ile araç tasarım simülasyonlarını test ediyor. Bu iş birliği, çarpışma testlerinden aerodinamik iyileştirmelere kadar tasarım süreçlerini hızlandırmayı hedefliyor.",
+            "simple_summary": "Mazda, araba tasarlamak için yapay zeka ajanlarını kullanmaya başladı. Bu teknoloji sayesinde arabalar daha güvenli ve aerodinamik hale getiriliyor.",
+            "why_it_matters": "Yapay zeka ajanlarının fiziksel mühendislik süreçlerinde kullanılması, üretim hızını ve ürün kalitesini artırıyor.",
+            "for_whom": "Şirketler, Mühendisler",
+            "source": "OpenAI News",
+            "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+            "audio": "audio/2026-12-10/tr_3.mp3"
+          },
+          {
+            "ai_tag": "Google",
+            "category": "Yeni Model",
+            "topics": [
+              "Ses",
+              "Transkripsiyon"
+            ],
+            "importance": 8,
+            "title": "Google, Gemini için yeni ses transkripsiyon modellerini duyurdu",
+            "summary": "Google, Gemini uygulamasına entegre edilen 'Gemini Transcribe Live 1' ve 'Transcribe 1' modellerini tanıttı. Bu modeller yüksek doğruluk sunarken 1.000'e kadar özel terimi destekliyor.",
+            "simple_summary": "Google, sesleri yazıya döken yeni ve çok daha akıllı yapay zeka modelleri geliştirdi. Bu modeller artık çok özel terimleri bile hatasız anlayabiliyor.",
+            "why_it_matters": "Sesli verilerin işlenmesinde yüksek doğruluk, profesyonel toplantılar ve içerik üretimi için kritik bir verimlilik artışı sağlıyor.",
+            "for_whom": "Öğrenciler, Profesyoneller",
+            "source": "The Verge AI",
+            "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+            "audio": "audio/2026-12-10/tr_4.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Agents",
+            "topics": [
+              "AI Ajanları",
+              "Spor",
+              "Analiz"
+            ],
+            "importance": 8,
+            "title": "Basketbol koçları Claude Code ile yapay zeka asistanı geliştirdi",
+            "summary": "Hoopsalytics kurucuları, Claude Code kullanarak maç istatistiklerini oyun özetlerine ve stratejik önerilere dönüştüren bir yapay zeka asistanı inşa etti. Bu sistem, koçların karar verme sürecini doğrudan destekliyor.",
+            "simple_summary": "Basketbol antrenörleri, maç verilerini analiz edip onlara taktik veren bir yapay zeka yardımcısı yaptı. Bu sayede koçlar, hangi oyuncunun ne zaman oynaması gerektiğine daha kolay karar veriyor.",
+            "why_it_matters": "Yapay zekanın niş spor alanlarında bile karmaşık verileri pratik stratejilere dönüştürebileceğini kanıtlıyor.",
+            "for_whom": "Geliştiriciler, Sporseverler",
+            "source": "Lenny's Newsletter",
+            "url": "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built",
+            "audio": "audio/2026-12-10/tr_5.mp3"
+          },
+          {
+            "ai_tag": "Genel",
+            "category": "Araştırma",
+            "topics": [
+              "AI Güvenliği",
+              "Rapor"
+            ],
+            "importance": 7,
+            "title": "AI 2027 raporu: Yapay zeka kıyamet tahminleri ne kadar doğru?",
+            "summary": "MIT Tech Review, 2025'te yayınlanan 'AI 2027' raporunun tahminlerini inceledi. Yapay zekanın gelişimi, raporun öngördüğü karmaşık yörünge ile karşılaştırılarak analiz ediliyor.",
+            "simple_summary": "Araştırmacılar, iki yıl önce yapay zekanın geleceği hakkında yapılan korkutucu tahminlerin ne kadarının gerçekleştiğini kontrol etti. Sonuçlar, yapay zekanın beklenenden farklı bir hızda ilerlediğini gösteriyor.",
+            "why_it_matters": "Yapay zekanın geleceğine dair uzun vadeli tahminlerin doğruluğunu sorgulamak, güvenlik politikaları için hayati önem taşıyor.",
+            "for_whom": "Araştırmacılar, Şirketler",
+            "source": "MIT Tech Review",
+            "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+            "audio": "audio/2026-12-10/tr_6.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Araç",
+            "topics": [
+              "AI Ajanları",
+              "Yaratıcı Araçlar",
+              "Ivy"
+            ],
+            "importance": 7,
+            "title": "Flora'nın yeni ajanı Ivy, yaratıcı uygulamalar için bir köprü kuruyor",
+            "summary": "Flora, Ivy adındaki yeni yapay zeka ajanını tanıttı. Ivy, sohbet kutusundan çıkarak Photoshop ve Figma gibi araçlara doğrudan bağlanan dijital bir beyaz tahta arayüzü sunuyor.",
+            "simple_summary": "Tasarımcılar için yapılan yeni bir yapay zeka aracı, Photoshop gibi programlarla doğrudan konuşabiliyor. Bu sayede tasarım yapmak artık çok daha hızlı hale geliyor.",
+            "why_it_matters": "Yaratıcı araçlar ile yapay zeka ajanlarının doğrudan entegrasyonu, tasarım iş akışlarını daha akıcı ve işbirlikçi kılıyor.",
+            "for_whom": "Tasarımcılar, Sanatçılar",
+            "source": "WIRED AI",
+            "url": "https://www.wired.com/story/flora-ai-ivy-agent/",
+            "audio": "audio/2026-12-10/tr_7.mp3"
+          }
+        ],
+        "tool_spotlight": {
+          "name": "Claude Code",
+          "best_for": "Kod yazma ve karmaşık yazılım projelerini yönetme.",
+          "tip": "Mevcut kod tabanınızdaki hataları bulmak ve yeni özellikler eklemek için doğrudan terminalinizde kullanın."
+        },
+        "founder_story": {
+          "title": "Hoopsalytics: Sporun Geleceği",
+          "story": "Bill Dettering ve Mike Murphy, basketbol maçlarındaki karmaşık istatistikleri anlamlandırmakta zorlanan koçlar için bir çözüm aradılar. Claude Code'u kullanarak maç verilerini oyun özetlerine dönüştüren bir yapay zeka asistanı geliştirdiler. Şimdi bu araç, koçların oyuncu rotasyonlarını ve antrenman planlarını belirlemesine yardımcı oluyor."
+        },
+        "full_audio": "audio/2026-12-10/tr_full.mp3"
+      },
+      "en": {
+        "headline": "AI agents are rapidly transforming business and daily productivity.",
+        "tldr": "Today, the AI world is focused on the expansion of agent-based systems and the integration of autonomous tools into business workflows. Companies are now placing AI assistants that manage complex tasks at the center of their operations.",
+        "news": [
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Agents",
+            "topics": [
+              "AI Agents",
+              "Business Productivity",
+              "Claude Code"
+            ],
+            "importance": 10,
+            "title": "Metaview hits 90% company-wide AI adoption",
+            "summary": "Metaview achieved 90% AI adoption in under a year by utilizing Claude Code, MCP connectors, and Slack agents. This success highlights the power of integrating the right tools directly into workflows.",
+            "simple_summary": "A company successfully taught its employees to use AI tools, automating most of their daily work. This change allows employees to work much faster and more efficiently.",
+            "why_it_matters": "It provides a concrete example of how companies can move beyond using AI as a tool to making it a core part of their culture.",
+            "for_whom": "Founders, Corporate Executives",
+            "source": "Lenny's Newsletter",
+            "url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
+            "audio": "audio/2026-12-10/en_0.mp3"
+          },
+          {
+            "ai_tag": "Google",
+            "category": "Product & Strategy",
+            "topics": [
+              "Gemini",
+              "Chrome"
+            ],
+            "importance": 9,
+            "title": "Gemini in Chrome can now automatically apply saved AI skills",
+            "summary": "Google has enabled Gemini to automatically run saved AI skills within the Chrome browser. Users can now enjoy a more personalized experience by adding reference files to their instructions.",
+            "simple_summary": "Google's AI can now automatically perform tasks you have defined in your web browser. This feature will speed up your daily internet routines.",
+            "why_it_matters": "Integrating AI at the browser level makes it easier for users to automate daily web-based tasks.",
+            "for_whom": "Students, Professionals",
+            "source": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+            "audio": "audio/2026-12-10/en_1.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Agents",
+            "topics": [
+              "AI Agents",
+              "Automation",
+              "E-commerce"
+            ],
+            "importance": 9,
+            "title": "The state of agentic commerce with Apify CEO Jan Čurn",
+            "summary": "Latent Space discusses how agents can play an active role in e-commerce processes and the automation of API-based transactions. Future agents are expected to manage data collection by making API calls autonomously.",
+            "simple_summary": "AI agents can now perform tasks like shopping online or collecting data on their own. This new era of commerce aims to lower operational costs for businesses.",
+            "why_it_matters": "Autonomous economic activity by agents could fundamentally change how digital commerce operates.",
+            "for_whom": "Founders, Developers",
+            "source": "Latent Space",
+            "url": "https://latent.space/p/apify/",
+            "audio": "audio/2026-12-10/en_2.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Product & Strategy",
+            "topics": [
+              "AI Agents",
+              "Automotive",
+              "Design"
+            ],
+            "importance": 8,
+            "title": "Mazda and OpenAI rethink automotive design with Astra",
+            "summary": "Mazda is testing vehicle design simulations using OpenAI's Astra agent. This collaboration aims to accelerate design processes, from crash component testing to aerodynamic improvements.",
+            "simple_summary": "Mazda has started using AI agents to design cars. This technology helps make vehicles safer and more aerodynamic.",
+            "why_it_matters": "Using AI agents in physical engineering processes increases production speed and product quality.",
+            "for_whom": "Companies, Engineers",
+            "source": "OpenAI News",
+            "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
+          },
+          {
+            "ai_tag": "Google",
+            "category": "New Model",
+            "topics": [
+              "Audio",
+              "Transcription"
+            ],
+            "importance": 8,
+            "title": "Google launches new Gemini transcription models",
+            "summary": "Google introduced 'Gemini Transcribe Live 1' and 'Transcribe 1', now integrated into the Gemini app. These models offer high accuracy and support up to 1,000 custom terms.",
+            "simple_summary": "Google has developed new, much smarter AI models that turn audio into text. These models can understand very specific terms without making mistakes.",
+            "why_it_matters": "High accuracy in processing audio data provides a critical productivity boost for professional meetings and content creation.",
+            "for_whom": "Students, Professionals",
+            "source": "The Verge AI",
+            "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+            "audio": "audio/2026-12-10/en_4.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Agents",
+            "topics": [
+              "AI Agents",
+              "Sports",
+              "Analysis"
+            ],
+            "importance": 8,
+            "title": "Basketball coaches built an AI assistant with Claude Code",
+            "summary": "The founders of Hoopsalytics used Claude Code to build an AI assistant that turns game stats into summaries and strategic recommendations. This system directly supports coaches in their decision-making.",
+            "simple_summary": "Basketball coaches made an AI assistant that analyzes game data and gives them tactics. This helps coaches decide who should play and when.",
+            "why_it_matters": "It proves that AI can turn complex data into practical strategies even in niche sports fields.",
+            "for_whom": "Developers, Sports Enthusiasts",
+            "source": "Lenny's Newsletter",
+            "url": "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built",
+            "audio": "audio/2026-12-10/en_5.mp3"
+          },
+          {
+            "ai_tag": "Genel",
+            "category": "Research",
+            "topics": [
+              "AI Safety",
+              "Report"
+            ],
+            "importance": 7,
+            "title": "The AI 2027 report: Are the doom predictions on track?",
+            "summary": "MIT Tech Review examines the predictions of the 'AI 2027' report published in 2025. AI development is being analyzed against the complex trajectory predicted by the report.",
+            "simple_summary": "Researchers checked how many of the scary predictions made two years ago about the future of AI have come true. The results show that AI is advancing at a different speed than expected.",
+            "why_it_matters": "Questioning the accuracy of long-term predictions about the future of AI is vital for safety policies.",
+            "for_whom": "Researchers, Companies",
+            "source": "MIT Tech Review",
+            "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+            "audio": "audio/2026-12-10/en_6.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Tool",
+            "topics": [
+              "AI Agents",
+              "Creative Tools",
+              "Ivy"
+            ],
+            "importance": 7,
+            "title": "Flora's new agent, Ivy, builds a bridge for creative apps",
+            "summary": "Flora introduced Ivy, an AI agent that moves beyond the chat box to offer a digital whiteboard interface that connects directly to tools like Photoshop and Figma.",
+            "simple_summary": "A new AI tool made for designers can talk directly to programs like Photoshop. This makes designing much faster than before.",
+            "why_it_matters": "Direct integration of AI agents with creative tools makes design workflows more fluid and collaborative.",
+            "for_whom": "Designers, Artists",
+            "source": "WIRED AI",
+            "url": "https://www.wired.com/story/flora-ai-ivy-agent/",
+            "audio": "audio/2026-12-10/en_7.mp3"
+          }
+        ],
+        "tool_spotlight": {
+          "name": "Claude Code",
+          "best_for": "Writing code and managing complex software projects.",
+          "tip": "Use it directly in your terminal to find bugs in your codebase and add new features efficiently."
+        },
+        "founder_story": {
+          "title": "Hoopsalytics: The Future of Sports",
+          "story": "Bill Dettering and Mike Murphy were looking for a solution for coaches who struggled to interpret complex basketball game statistics. Using Claude Code, they built an AI assistant that turns game data into tactical summaries. Today, this tool helps coaches determine player rotations and training plans."
+        },
+        "full_audio": "audio/2026-12-10/en_full.mp3"
+      }
+    },
     {
       "date": "2026-12-09",
       "tr": {
