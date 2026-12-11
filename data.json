@@ -1,6 +1,321 @@
 {
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-12",
   "reports": [
+    {
+      "date": "2026-12-12",
+      "tr": {
+        "headline": "OpenAI Yeni Amiral Gemisi GPT-6.3 Astra'yı Tanıttı: Ses ve Videoyu Doğrudan Anlayan Ajanlar Geliyor",
+        "tldr": "OpenAI, çok modlu verileri araç kullanmadan doğrudan işleyen ve otonom ajan yeteneklerini artıran GPT-6.3 Astra'yı duyurdu. Aynı zamanda otonom kodlama filoları, kurumsal ajan adaptasyonu ve kişisel süper zeka yarışı hız kesmeden devam ediyor.",
+        "news": [
+          {
+            "ai_tag": "OpenAI",
+            "category": "Yeni Model",
+            "topics": [
+              "GPT-6.3 Astra",
+              "Multimodal Model"
+            ],
+            "importance": 10,
+            "title": "OpenAI, Yeni Nesil Amiral Gemisi Modeli GPT-6.3 Astra'yı Duyurdu",
+            "summary": "OpenAI, en zorlu görevler için tasarladığı yeni amiral gemisi modeli GPT-6.3 Astra'yı resmen tanıttı. Model, ses ve hareketli görüntüleri araçlar üzerinden parçalamadan doğrudan algılayarak daha verimli ve güçlü bir performans sunuyor.",
+            "simple_summary": "OpenAI, bugüne kadarki en gelişmiş yapay zeka modeli GPT-6.3 Astra'yı çıkardı. Bu yeni model, ses ve videoları tıpkı bir insan gibi doğrudan dinleyip izleyerek anlıyor.",
+            "why_it_matters": "Ayrı araçlara ihtiyaç duymadan doğrudan multimodal muhakeme yapabilen modeller, geleceğin bağımsız ajan sistemlerinin temelini atıyor.",
+            "for_whom": "Yapay zeka araştırmacıları, geliştiriciler, girişimciler ve şirket yöneticileri",
+            "source": "OpenAI News",
+            "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+            "audio": "audio/2026-12-12/tr_0.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Ajanları",
+            "topics": [
+              "AI Ajanları",
+              "Codex Persistent",
+              "Otonom Kodlama"
+            ],
+            "importance": 9,
+            "title": "GPT-6.3 Astra ile 70 Alt Ajan Bir Gecede 250 Bin Satır Kodu Yeniledi",
+            "summary": "Lenny's Newsletter incelemesine göre GPT-6.3 Astra'nın 'Codex Persistent Mode' özelliği sayesinde 70 otonom alt ajan koordineli şekilde çalıştı. Ajan filosu, tek bir gecede çeyrek milyon satır gereksiz kodu temizleyerek ve kod tabanlı animasyonlar üreterek otonom yazılım geliştirmede yeni bir eşik aştı.",
+            "simple_summary": "70 yapay zeka asistanı bütün gece birlikte çalışarak devasa bir yazılım projesindeki eski kodları temizledi. İnsan müdahalesi olmadan saatler içinde binlerce satır işi başarıyla bitirdiler.",
+            "why_it_matters": "Büyük yazılım projelerini refactor eden otonom ajan sürüleri, geleneksel yazılım bakım maliyetlerini ve sürelerini radikal biçimde azaltıyor.",
+            "for_whom": "Yazılım mühendisleri, CTO'lar ve teknoloji liderleri",
+            "source": "Lenny's Newsletter",
+            "url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
+            "audio": "audio/2026-12-12/tr_1.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Ürün & Strateji",
+            "topics": [
+              "AI Ajanları",
+              "Kurumsal Adaptasyon",
+              "Claude Code"
+            ],
+            "importance": 9,
+            "title": "Metaview, Claude Code ve Slack Ajanları ile Şirket Çapında %90 YZ Kullanımına Ulaştı",
+            "summary": "Metaview, geliştirdiği MCP konnektörleri ve Slack tabanlı yapay zeka ajanları sayesinde kurum içi kullanım oranını bir yıldan kısa sürede %20'nin altından %90'a çıkardı. Bu dönüşüm, çalışanların iş akışlarına doğrudan entegre edilen ajanların benimsemeyi nasıl uçurduğunu kanıtlıyor.",
+            "simple_summary": "Bir şirket, mesajlaşma uygulamasına bağladığı yapay zeka yardımcıları sayesinde çalışanlarının neredeyse tamamının her gün yapay zeka kullanmasını sağladı. Artık ekipteki herkes rutin işlerini bu akıllı asistanlara yaptırıyor.",
+            "why_it_matters": "Ajanların bağımsız portallar yerine mevcut iletişim araçlarına getirilmesi, kurumsal yapay zeka dönüşümünün anahtarı haline geldi.",
+            "for_whom": "Şirket kurucuları, insan kaynakları liderleri ve operasyon yöneticileri",
+            "source": "Lenny's Newsletter",
+            "url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
+            "audio": "audio/2026-12-12/tr_2.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Araç",
+            "topics": [
+              "AI Ajanları",
+              "Vibe Coding",
+              "Ajan Orkestrasyonu"
+            ],
+            "importance": 8,
+            "title": "Lovable: 13 Milyar Dolarlık 'Vibe Coding' Makinesinin Mühendislik Sırları",
+            "summary": "13 milyar dolar değerlemeye koşan Lovable, 100 kodlama ajanının eşzamanlı çalıştığı ve aralarından en doğru derlenen çözümlerin elendiği çoklu ajan mimarisini açıkladı. Ajanların paralel yarışması, hatasız ve hızlı yazılım üretiminde standartlaşıyor.",
+            "simple_summary": "Lovable adlı araç, yazdığınız tek bir isteği aynı anda 100 farklı yapay zekaya yaptırıyor ve en iyi sonucu seçip size veriyor. Bu sayede hiç kodlama bilmeyenler bile dakikalar içinde uygulama geliştirebiliyor.",
+            "why_it_matters": "Birden fazla ajanın paralel deneme yapıp en iyisini filtrelemesi, otonom kod kalitesini kurumsal seviyeye taşıyor.",
+            "for_whom": "No-code kurucuları, ürün yöneticileri ve yazılım geliştiriciler",
+            "source": "Latent Space",
+            "url": "https://latent.space/p/lovable/",
+            "audio": "audio/2026-12-12/tr_3.mp3"
+          },
+          {
+            "ai_tag": "OpenAI",
+            "category": "Araştırma",
+            "topics": [
+              "Siber Güvenlik",
+              "GPT-6 Cyber"
+            ],
+            "importance": 8,
+            "title": "Mozilla, GPT-6 Cyber ile Firefox'ta 3 Haftada 146 Güvenlik Açığı Keşfetti",
+            "summary": "Mozilla, üç haftalık güvenlik denetiminde GPT-6 Cyber kullanarak Firefox tarayıcısında 146 kritik açığı tespit ettiğini açıkladı. Mühendisler, yapay zekanın bulgularını doğrulayıp son kullanıcılara ulaşmadan önce yamaları devreye alıyor.",
+            "simple_summary": "Firefox internet tarayıcısının arkasındaki ekip, yeni bir güvenlik yapay zekasıyla 3 haftada 146 gizli hatayı buldu. Bu hatalar kötü niyetli hackerların eline geçmeden hızlıca düzeltildi.",
+            "why_it_matters": "Otonom siber güvenlik modelleri, devasa açık kaynak projelerinde kod denetim süresini aylardan günlere indiriyor.",
+            "for_whom": "Siber güvenlik uzmanları, DevOps mühendisleri ve sistem yöneticileri",
+            "source": "OpenAI News",
+            "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+            "audio": "audio/2026-12-12/tr_4.mp3"
+          },
+          {
+            "ai_tag": "Google",
+            "category": "Yeni Model",
+            "topics": [
+              "Görsel Üretim",
+              "Hassas Düzenleme"
+            ],
+            "importance": 8,
+            "title": "Google DeepMind, Piksel Hassasiyetinde Kontrol Sunan Nano Banana 3'ü Çıkardı",
+            "summary": "Google DeepMind, son teknoloji görsel üretim modeli Nano Banana 3'ü tanıttı. Yeni model, kullanıcıların üretilen görseller üzerinde piksel düzeyinde ince ayar ve katman bazlı düzenleme yapabilmesine olanak tanıyor.",
+            "simple_summary": "Google, görseller üzerinde tam kontrol sağlayan yeni bir yapay zeka aracı yayımladı. Artık üretilen resimlerdeki en küçük ayrıntıları bile tıpkı profesyonel bir tasarım programı gibi kolayca değiştirebilirsiniz.",
+            "why_it_matters": "Görsel modeller artık sadece sıfırdan üretmekle kalmıyor, profesyonel tasarım yazılımlarının yerini alacak hassas düzenleme yeteneklerine kavuşuyor.",
+            "for_whom": "Grafik tasarımcılar, dijital pazarlamacılar ve yaratıcı içerik üreticileri",
+            "source": "Google DeepMind",
+            "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+            "audio": "audio/2026-12-12/tr_5.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Araştırma",
+            "topics": [
+              "AI Ajanları",
+              "Fizik Simülasyonu",
+              "Kodlayan Ajanlar"
+            ],
+            "importance": 7,
+            "title": "Sakana AI AutoSim: Fizik Verilerinden Çalışabilir Simülatör Kodu Üreten Ajanlar",
+            "summary": "Sakana AI, fiziksel ölçüm verilerinden bağımsız olarak okunabilir fizik simülatörleri yazabilen açık kaynaklı AutoSim çerçevesini duyurdu. Test edilen 20 veri kümesinin 9'unda mevcut alternatifleri geride bırakan ajanlar, bilimsel araştırmaları hızlandırıyor.",
+            "simple_summary": "Sakana AI, doğadaki fiziksel hareketleri inceleyip kendi kendine simülasyon kodları yazabilen bir yapay zeka geliştirdi. Bu sistem, bilim insanlarının deney sonuçlarını çok daha hızlı bilgisayar ortamına aktarmasını sağlıyor.",
+            "why_it_matters": "Ajanların bilimsel kodları ve simülasyonları otonom şekilde inşa edebilmesi, bilimsel keşif süreçlerini katbekat hızlandıracak.",
+            "for_whom": "Veri bilimcileri, fizikçiler ve Ar-Ge mühendisleri",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/10/sakana-ai-autosim-agents-write-simulators-from-data/",
+            "audio": "audio/2026-12-12/tr_6.mp3"
+          },
+          {
+            "ai_tag": "Genel",
+            "category": "Ürün & Strateji",
+            "topics": [
+              "İçerik Stratejisi",
+              "PLG Büyüme"
+            ],
+            "importance": 7,
+            "title": "Gamma'nın 100M Dolar ARR Yolculuğu: Yeni Kayıtların Üçte Biri İçerik Üreticilerinden Geldi",
+            "summary": "Kyle Poyar'ın Growth Unhinged bülteninde incelenen Gamma, sıfırdan 100 milyon dolar yıllık yinelenen gelire ulaşırken her 3 yeni kayıttan 1'ini içerik üretici iş birlikleriyle sağladığını paylaştı. Şirket, şeffaf ortaklık modeliyle yapay zeka ürünlerinde organik viral büyümenin yol haritasını çiziyor.",
+            "simple_summary": "Yapay zeka ile sunum hazırlayan Gamma, 100 milyon dolar gelire ulaşırken sosyal medya üreticileriyle yaptığı ortaklıklardan güç aldı. Ürünlerini öven her içerik, şirkete binlerce yeni kullanıcı kazandırdı.",
+            "why_it_matters": "B2B ve B2C hibrit yapay zeka ürünlerinde kitle oluşturucularla kurulan sistemli ortaklıklar, geleneksel reklamlardan çok daha yüksek yatırım getirisi sunuyor.",
+            "for_whom": "Pazarlama liderleri, büyüme yöneticileri ve girişimciler",
+            "source": "Growth Unhinged (Kyle Poyar)",
+            "url": "https://www.growthunhinged.com/p/gamma-creator-playbook",
+            "audio": "audio/2026-12-12/tr_7.mp3"
+          }
+        ],
+        "tool_spotlight": {
+          "name": "Lovable",
+          "best_for": "Doğal dille tam teşekküllü web ve mobil uygulamaları hatasız inşa etmek",
+          "tip": "Karmaşık bir özellik eklerken 'Bunu adım adım test eden 3 farklı yaklaşım kurgula' komutunu vererek arka plandaki çoklu ajan eleme motorunu tetikleyin."
+        },
+        "founder_story": {
+          "title": "Gamma: Tasarım Araçlarını Ajanlaştırarak 100M Dolara Ulaşmak",
+          "story": "Geleneksel sunum hazırlama yazılımlarının hantal şablonlarından bunalan kurucular, yapay zekanın sadece metin değil tüm belge düzenini inşa edebileceğini öngördü. Karmaşık kurumsal satış döngüleri yerine ürün odaklı büyümeyi ve sosyal medyadaki bağımsız üreticileri merkeze aldılar. Her 3 kullanıcısından birini organik tavsiyelerle kazanan Gamma, iki yılda sıfırdan 100 milyon dolar ARR seviyesini aşmayı başardı."
+        },
+        "full_audio": "audio/2026-12-12/tr_full.mp3"
+      },
+      "en": {
+        "headline": "OpenAI Unveils Flagship GPT-6.3 Astra: Agents Now Natively Perceive Video and Audio",
+        "tldr": "OpenAI launched GPT-6.3 Astra with direct multimodal reasoning, supercharging autonomous coding agents. At the same time, companies are accelerating enterprise agent adoption and rethinking growth playbooks.",
+        "news": [
+          {
+            "ai_tag": "OpenAI",
+            "category": "New Model",
+            "topics": [
+              "GPT-6.3 Astra",
+              "Multimodal Model"
+            ],
+            "importance": 10,
+            "title": "OpenAI Releases New Flagship Model GPT-6.3 Astra",
+            "summary": "OpenAI introduced GPT-6.3 Astra, its flagship AI model built for the hardest engineering and reasoning workloads. Astra natively perceives audio and video inputs without breaking files into text transcripts or still frames first.",
+            "simple_summary": "OpenAI launched its newest flagship model called GPT-6.3 Astra. It can listen to audio and watch video directly, just like a person does.",
+            "why_it_matters": "Direct multimodal perception without intermediate tools unlocks faster, more accurate autonomous agents.",
+            "for_whom": "AI researchers, developers, tech founders, and enterprise teams",
+            "source": "OpenAI News",
+            "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+            "audio": "audio/2026-12-12/en_0.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Agents",
+            "topics": [
+              "AI Agents",
+              "Codex Persistent",
+              "Autonomous Coding"
+            ],
+            "importance": 9,
+            "title": "70 Subagents on GPT-6.3 Astra Delete 250,000 Lines of Bloat Overnight",
+            "summary": "A hands-on review in Lenny's Newsletter revealed how GPT-6.3 Astra's Codex Persistent Mode ran 70 autonomous subagents in parallel. The fleet deleted almost 250,000 lines of dead code overnight and generated code-based Blender animations autonomously.",
+            "simple_summary": "Seventy AI helpers worked together all night to clean up a giant computer program. They safely removed 250,000 lines of old code without needing human supervision.",
+            "why_it_matters": "Autonomous multi-agent swarms refactoring huge repositories dramatically cut enterprise software maintenance cycles.",
+            "for_whom": "Software engineers, engineering leads, and CTOs",
+            "source": "Lenny's Newsletter",
+            "url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
+            "audio": "audio/2026-12-12/en_1.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Product & Strategy",
+            "topics": [
+              "AI Agents",
+              "Enterprise Adoption",
+              "Claude Code"
+            ],
+            "importance": 9,
+            "title": "How Metaview Hit 90% Company-Wide AI Adoption with Claude Code and Slack Agents",
+            "summary": "Metaview scaled its team AI adoption from under 20% to 90% in less than a year using custom Claude Code setups and Slack agents. Bringing AI agents directly into daily team conversations proved far more effective than siloed web interfaces.",
+            "simple_summary": "A startup helped 90% of its staff use AI daily by putting smart assistants right inside Slack. Employees now hand off tedious tasks right where they chat.",
+            "why_it_matters": "Embedding agents into existing team chat workflows is the most effective way to achieve true company-wide AI adoption.",
+            "for_whom": "Startup founders, HR leaders, and operations managers",
+            "source": "Lenny's Newsletter",
+            "url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
+            "audio": "audio/2026-12-12/en_2.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Tool",
+            "topics": [
+              "AI Agents",
+              "Vibe Coding",
+              "Agent Orchestration"
+            ],
+            "importance": 8,
+            "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine",
+            "summary": "Lovable explained its multi-agent architecture where up to 100 coding agents tackle the same prompt simultaneously. By automatically compiling and filtering out broken builds, the platform delivers near-instant working software.",
+            "simple_summary": "Lovable lets 100 AI agents attempt your coding request at the exact same moment. It automatically tests every solution and presents only the best working app.",
+            "why_it_matters": "Parallel agent generation paired with automated testing turns natural language into production-ready software.",
+            "for_whom": "No-code builders, product managers, and indie hackers",
+            "source": "Latent Space",
+            "url": "https://latent.space/p/lovable/",
+            "audio": "audio/2026-12-12/en_3.mp3"
+          },
+          {
+            "ai_tag": "OpenAI",
+            "category": "Research",
+            "topics": [
+              "Cybersecurity",
+              "GPT-6 Cyber"
+            ],
+            "importance": 8,
+            "title": "Mozilla Discovers 146 Firefox Bugs in 3 Weeks Using GPT-6 Cyber",
+            "summary": "Mozilla tested GPT-6 Cyber across its Firefox browser codebase and discovered 146 vulnerabilities in approximately three weeks. Browser engineers review every flagged issue and patch it before code ships to real users.",
+            "simple_summary": "Mozilla used a new cybersecurity AI to find 146 hidden flaws in the Firefox browser. Engineers fixed the issues quickly before any hackers could take advantage of them.",
+            "why_it_matters": "Specialized reasoning agents are transforming vulnerability discovery from month-long manual audits to automated continuous reviews.",
+            "for_whom": "Security researchers, DevOps engineers, and system admins",
+            "source": "OpenAI News",
+            "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+            "audio": "audio/2026-12-12/en_4.mp3"
+          },
+          {
+            "ai_tag": "Google",
+            "category": "New Model",
+            "topics": [
+              "Image Generation",
+              "Fine Editing"
+            ],
+            "importance": 8,
+            "title": "Google DeepMind Launches Nano Banana 3 with Pixel-Level Creative Control",
+            "summary": "Google DeepMind unveiled Nano Banana 3, its upgraded state-of-the-art image generation model. The release emphasizes granular editability and layer-level control, edging closer to modern digital design suites.",
+            "simple_summary": "Google launched an image AI that gives creators precise control over picture details. You can tweak tiny elements easily without having to regenerate the whole photo.",
+            "why_it_matters": "Image models are moving from prompt-based roulette to surgical, professional-grade editing tools.",
+            "for_whom": "Graphic designers, art directors, and social media creators",
+            "source": "Google DeepMind",
+            "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+            "audio": "audio/2026-12-12/en_5.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Research",
+            "topics": [
+              "AI Agents",
+              "Physics Simulation",
+              "Coding Agents"
+            ],
+            "importance": 7,
+            "title": "Sakana AI Debuts AutoSim: Agents that Turn Physical Data into Simulation Code",
+            "summary": "Sakana AI introduced AutoSim, an open-source framework where autonomous coding agents write readable physics simulators from raw data. AutoSim achieved the lowest final-step error on 9 out of 20 benchmark datasets.",
+            "simple_summary": "Sakana AI created intelligent agents that study real-world physical data and write computer simulators from scratch. This helps researchers build accurate virtual experiments in minutes.",
+            "why_it_matters": "Autonomous code synthesis directly from sensor data accelerates scientific discovery and physical world modeling.",
+            "for_whom": "Data scientists, physicists, and robotics engineers",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/10/sakana-ai-autosim-agents-write-simulators-from-data/",
+            "audio": "audio/2026-12-12/en_6.mp3"
+          },
+          {
+            "ai_tag": "Genel",
+            "category": "Product & Strategy",
+            "topics": [
+              "Creator Strategy",
+              "PLG Growth"
+            ],
+            "importance": 7,
+            "title": "Inside Gamma's Creator Playbook: Driving 1-in-3 Signups to $100M ARR",
+            "summary": "Kyle Poyar's Growth Unhinged highlighted how presentation tool Gamma scaled from zero to $100M ARR with creators driving 1-in-3 new signups. The company created a systematic affiliate and creator enablement machine to unlock virality.",
+            "simple_summary": "AI presentation platform Gamma reached $100 million in annual revenue by partnering with online creators. Video creators introduced one out of every three new paying users.",
+            "why_it_matters": "Structured creator distribution channels outperform traditional paid ads for high-velocity generative AI products.",
+            "for_whom": "Growth marketers, SaaS founders, and product marketers",
+            "source": "Growth Unhinged (Kyle Poyar)",
+            "url": "https://www.growthunhinged.com/p/gamma-creator-playbook",
+            "audio": "audio/2026-12-12/en_7.mp3"
+          }
+        ],
+        "tool_spotlight": {
+          "name": "Lovable",
+          "best_for": "Building full-stack web and mobile applications using natural language without bugs",
+          "tip": "Ask Lovable to 'Generate and benchmark 3 distinct architecture options' to let its multi-agent compiler pick the cleanest implementation."
+        },
+        "founder_story": {
+          "title": "Gamma: Reimagining Presentations into an Agentic $100M Business",
+          "story": "Frustrated with complex slides and static design templates, Gamma's founders bet that AI could generate entire cohesive documents in seconds. Rather than burning capital on enterprise sales teams, they empowered digital creators to share real workflow demos across social media. That creator-led flywheel brought in 33% of all new users, carrying the company from zero to $100M ARR in record time."
+        },
+        "full_audio": "audio/2026-12-12/en_full.mp3"
+      }
+    },
     {
       "date": "2026-12-10",
       "tr": {
