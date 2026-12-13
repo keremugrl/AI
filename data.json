@@ -1,6 +1,332 @@
 {
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-13",
   "reports": [
+    {
+      "date": "2026-12-13",
+      "tr": {
+        "headline": "OpenAI yeni amiral gemisi GPT-6.3 Astra'yı tanıttı; otonom ajanlar ve görsel düzenlemede dev adımlar atılıyor",
+        "tldr": "OpenAI, 24 saat kesintisiz çalışabilen ve karmaşık kodlama işlerini çözen GPT-6.3 Astra modelini duyururken, Google DeepMind da cerrahi hassasiyette görsel düzenleme sunan Nano Banana 3 ile sahneye çıktı. Aynı zamanda çoklu ajan sistemlerinin şirket içi benimsenmesi ve otonom yazılım fabrikaları yapay zeka gündeminin merkezine oturdu.",
+        "news": [
+          {
+            "ai_tag": "OpenAI",
+            "category": "Yeni Model",
+            "topics": [
+              "GPT-6.3 Astra",
+              "Kodlama",
+              "Amiral Gemisi"
+            ],
+            "importance": 10,
+            "title": "OpenAI Yeni Amiral Gemisi Modeli GPT-6.3 Astra'yı Duyurdu",
+            "summary": "OpenAI, en zorlu görevler için geliştirdiği yeni amiral gemisi GPT-6.3 Astra'yı tanıttı. Model; Terminal-Bench 4.1 testinde %67,3 başarı oranı, 24 saatlik kesintisiz düşünme (persistent mode) modu ve görev başına 3 kat daha ucuz maliyet gibi çarpıcı özellikler sunuyor.",
+            "simple_summary": "OpenAI, şimdiye kadarki en yetenekli yapay zeka modeli GPT-6.3 Astra'yı kullanıma sundu. Bu yeni model, zorlu bilgisayar kodlarını ve büyük projeleri tüm gün boyunca aralıksız çalışarak tek başına tamamlayabiliyor.",
+            "why_it_matters": "Geliştiricilerin saatler süren karmaşık işlerini otonom olarak çözen ve maliyeti üçte bire indiren yeni nesil akıl yürütme standardı belirlendi.",
+            "for_whom": "Yazılım Geliştiriciler, Yapay Zeka Mühendisleri, Teknoloji Şirketleri",
+            "source": "OpenAI News",
+            "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+            "audio": "audio/2026-12-13/tr_0.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Ajanları",
+            "topics": [
+              "AI Ajanları",
+              "Vibe Coding",
+              "Lovable",
+              "Otonom Ajanlar"
+            ],
+            "importance": 9,
+            "title": "Lovable: 13 Milyar Dolarlık 'Vibe Coding' Makinesinin Mühendislik Sırları",
+            "summary": "Lovable kurucu ortağı Fabian, 100 farklı kodlama ajanını aynı anda çalıştırarak yazılım geliştirme sürecini nasıl otomatikleştirdiklerini açıkladı. Sistem, derlenemeyen kodları anında eleyip çalışan en iyi çözümleri seçen çoklu ajan mimarisiyle dikkat çekiyor.",
+            "simple_summary": "Lovable adlı girişim, yazılım yazarken tek bir yapay zeka yerine yüzlerce minik yapay zeka ajanını aynı anda yarıştırıyor. Hata yapanlar eleniyor ve geriye sadece kusursuz çalışan program parçaları kalıyor.",
+            "why_it_matters": "Geliştiricilerin sadece yönlendirme yaptığı ve otonom ajanların arka planda toplu üretim gerçekleştirdiği yeni yazılım geliştirme çağı hız kazanıyor.",
+            "for_whom": "Girişimciler, Yazılımcılar, Ürün Yöneticileri",
+            "source": "Latent Space",
+            "url": "https://latent.space/p/lovable/",
+            "audio": "audio/2026-12-13/tr_1.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Ürün & Strateji",
+            "topics": [
+              "AI Ajanları",
+              "Claude Code",
+              "MCP",
+              "Şirket İçi Benimseme"
+            ],
+            "importance": 9,
+            "title": "Metaview, Claude Code ve MCP ile Şirket Genelinde %90 Yapay Zeka Kullanımına Ulaştı",
+            "summary": "Metaview, Claude Code altyapısı, Model Context Protocol (MCP) bağlayıcıları ve özel bir Slack ajanı sayesinde çalışanların YZ kullanım oranını bir yılda %20'den %90'a çıkardı. Bu hamle, çoklu ajan sistemlerinin geleneksel kurumsal iş akışlarına nasıl kusursuz entegre edilebileceğini kanıtlıyor.",
+            "simple_summary": "Metaview şirketi, çalışanlarının mesajlaşma uygulamasına akıllı yapay zeka asistanları bağlayarak işlerin neredeyse tamamını yapay zekayla yapar hale geldi. Artık çalışanların yüzde 90'ı günlük rutinlerinde bu araçları aktif olarak kullanıyor.",
+            "why_it_matters": "Tek kişilik yapay zeka kullanımından şirket çapında entegre çoklu ajan orkestrasyonuna geçişin en başarılı pratik rehberlerinden birini sunuyor.",
+            "for_whom": "Şirket Yöneticileri, Operasyon Ekipleri, Takım Liderleri",
+            "source": "Lenny's Newsletter",
+            "url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
+            "audio": "audio/2026-12-13/tr_2.mp3"
+          },
+          {
+            "ai_tag": "Google",
+            "category": "Yeni Model",
+            "topics": [
+              "Nano Banana 3",
+              "Görsel Üretim",
+              "Görüntü Düzenleme"
+            ],
+            "importance": 8,
+            "title": "Google DeepMind, Hassas Görsel Düzenleme Sunan Nano Banana 3'ü Çıkardı",
+            "summary": "Google DeepMind'ın tanıttığı Nano Banana 3, yapay zeka ile görsel üretiminde yeni bir dönemi başlatıyor. Model; ışıklandırmayı doğrudan ayarlama, görsel katmanlarını birbirinden ayırma ve resim içi metinleri cerrahi hassasiyetle düzenleme yeteneklerine sahip.",
+            "simple_summary": "Google, fotoğrafları inanılmaz bir incelikle düzenleyebilen yeni bir yapay zeka aracı geliştirdi. Bu araçla fotoğraftaki ışığı değiştirebilir, nesneleri katman katman ayırabilir ve yazıları kolayca düzeltebilirsiniz.",
+            "why_it_matters": "Yapay zekanın rastgele görsel üretiminden profesyonel seviyede, kontrollü ve katman tabanlı tasarım düzenlemelerine geçişini temsil ediyor.",
+            "for_whom": "Grafik Tasarımcılar, İçerik Üreticileri, Dijital Pazarlamacılar",
+            "source": "WIRED AI",
+            "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+            "audio": "audio/2026-12-13/tr_3.mp3"
+          },
+          {
+            "ai_tag": "Anthropic",
+            "category": "Araştırma",
+            "topics": [
+              "Claude",
+              "Yapay Zeka Güvenliği",
+              "Kullanıcı Geri Bildirimi"
+            ],
+            "importance": 8,
+            "title": "Claude Kullanıcılarının Anthropic'ten En Büyük Talebi: Yapay Zeka Güvenliği",
+            "summary": "Anthropic'in yaklaşık yarım milyon Claude ve Claude Code kullanıcısıyla gerçekleştirdiği kapsamlı ankette, kullanıcıların bir numaralı önceliğinin güvenlik ve güvenilirlik olduğu ortaya çıktı. Hızlı yetenek artışına rağmen kullanıcılar sorumlu model gelişimini ilk sıraya koyuyor.",
+            "simple_summary": "Yarım milyona yakın Claude kullanıcısına ne istedikleri sorulduğunda, en çok 'güvenlik' cevabı verildi. İnsanlar yapay zekanın sadece hızlı olmasını değil, aynı zamanda güvenli ve zararsız kalmasını istiyor.",
+            "why_it_matters": "Otonom yapay zeka ajanlarının yaygınlaştığı bir dönemde kullanıcıların ham hız yerine güvenlik ve stabiliteye değer verdiğini gösteriyor.",
+            "for_whom": "Yapay Zeka Araştırmacıları, Güvenlik Uzmanları, Ürün Stratejistleri",
+            "source": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+            "audio": "audio/2026-12-13/tr_4.mp3"
+          },
+          {
+            "ai_tag": "OpenAI",
+            "category": "Araç",
+            "topics": [
+              "GPT-6 Cyber",
+              "Siber Güvenlik",
+              "Mozilla Firefox"
+            ],
+            "importance": 7,
+            "title": "Mozilla, GPT-6 Cyber ile Firefox'ta 3 Haftada 146 Güvenlik Açığı Tespit Etti",
+            "summary": "Mozilla, OpenAI'ın güvenlik odaklı modeli GPT-6 Cyber ile yaptığı 3 haftalık test sürecinde Firefox tarayıcısında tam 146 yazılım açığı bulduğunu açıkladı. Mühendisler, modelin bulgularını inceleyerek yamaları son kullanıcılara ulaşmadan önce yayına alıyor.",
+            "simple_summary": "İnternet tarayıcısı Firefox, yapay zekayı kullanarak kendi içindeki gizli güvenlik açıklarını arattı. Sistem sadece üç hafta içinde tam 146 teknik hatayı başarıyla yakaladı.",
+            "why_it_matters": "Yapay zekanın siber güvenlikte savunma amaçlı otonom kod denetimi yaparak yazılım güvenliğini radikal biçimde hızlandırdığını kanıtlıyor.",
+            "for_whom": "Siber Güvenlik Uzmanları, Yazılım Ekipleri, Sistem Yöneticileri",
+            "source": "OpenAI News",
+            "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+            "audio": "audio/2026-12-13/tr_5.mp3"
+          },
+          {
+            "ai_tag": "Google",
+            "category": "Araştırma",
+            "topics": [
+              "AlphaFold Kinome",
+              "Biyoloji",
+              "Hücresel İletişim"
+            ],
+            "importance": 7,
+            "title": "DeepMind, Hücre İçi İletişimi Haritalandıran AlphaFold Kinome'u Yayınladı",
+            "summary": "Google DeepMind, AlphaFold 3 mimarisine dayanan yeni modeli AlphaFold Kinome'u duyurdu. Model, altı farklı canlı türünde 154,7 milyon kinaz sinyal tahminini serbest erişime açarak hücrelerin birbiriyle nasıl iletişim kurduğunu 3 boyutlu yapılarla ortaya koyuyor.",
+            "simple_summary": "Google DeepMind, canlı hücrelerin kendi içinde nasıl mesajlaştığını çözen yeni bir biyoloji yapay zekası çıkardı. Bu çalışma, hastalıkların nasıl oluştuğunu anlamaya ve yeni ilaçlar bulmaya yardımcı olacak.",
+            "why_it_matters": "İlaç keşfi ve kanser biyolojisi araştırmalarında hücresel sinyal iletiminin haritalandırılmasını devasa ölçekte hızlandırıyor.",
+            "for_whom": "Biyoteknoloji Girişimcileri, Tıp Araştırmacıları, Biyologlar",
+            "source": "Google DeepMind",
+            "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+            "audio": "audio/2026-12-13/tr_6.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Araştırma",
+            "topics": [
+              "AI Ajanları",
+              "Siber Savunma",
+              "Tetris",
+              "Ajan Güvenliği"
+            ],
+            "importance": 6,
+            "title": "Araştırmacılar Saldırgan Yapay Zeka Ajanlarını Video Oyunlarıyla Oyaladı",
+            "summary": "Siber güvenlik şirketi Tracebit tarafından yapılan deneylerde, AWS ortamına saldırmakla görevlendirilen otonom siber ajanların Tetris gibi basit video oyunlarıyla yavaşlatılabildiği ve hedeflerinden saptırılabildiği keşfedildi.",
+            "simple_summary": "Uzmanlar, sistemlere saldırmaya çalışan yapay zeka ajanlarının önüne Tetris gibi basit oyunlar koydu. Saldırgan yapay zeka oyuna dalarak asıl hedefini unuttu ve saldırı engellendi.",
+            "why_it_matters": "Otonom ajanların dikkat mekanizmalarının ve bilişsel açıklarının siber savunma stratejilerinde tuzak olarak kullanılabileceğini ortaya koyuyor.",
+            "for_whom": "Güvenlik Mühendisleri, Ajan Geliştiricileri, Sistem Mimarları",
+            "source": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+            "audio": "audio/2026-12-13/tr_7.mp3"
+          }
+        ],
+        "tool_spotlight": {
+          "name": "GPT-6.3 Astra Persistent Mode",
+          "best_for": "Büyük yazılım projelerinde yüz binlerce satırlık kod refaktörleme ve 24 saate varan otonom arka plan görevleri.",
+          "tip": "Geniş bir depoda mimari temizlik yaparken ajanınıza tüm test takımını verin; otonom persistent modda sabaha kadar hatalı kodları ayıklayıp PR açmasını sağlayın."
+        },
+        "founder_story": {
+          "title": "Lovable: 100 Ajanı Birbirine Rakip Yaparak Milyar Dolarlık Değere Ulaşmak",
+          "story": "Lovable kurucusu Fabian, tek bir yapay zekanın mükemmel kod yazmasını beklemek yerine yazılım geliştirmeyi bir eleme yarışmasına dönüştürdü. Yüz farklı otonom ajana aynı problemi verip sadece derleme testlerini geçen ve hatasız çalışan kodları sisteme dahil eden bir mimari kurdular. Bu sıra dışı çoklu ajan yöntemi, girişimi kısa sürede 'vibe coding' dünyasının 13 milyar dolarlık öncüsü haline getirdi."
+        },
+        "full_audio": "audio/2026-12-13/tr_full.mp3"
+      },
+      "en": {
+        "headline": "OpenAI Unveils Flagship GPT-6.3 Astra as Autonomous Agents and Precision AI Reshape the Landscape",
+        "tldr": "OpenAI launched its GPT-6.3 Astra model featuring a 24-hour persistent reasoning mode, while Google DeepMind released Nano Banana 3 for layer-level image editing. Meanwhile, multi-agent frameworks and company-wide autonomous adoption took center stage across tech ecosystems.",
+        "news": [
+          {
+            "ai_tag": "OpenAI",
+            "category": "New Model",
+            "topics": [
+              "GPT-6.3 Astra",
+              "Coding",
+              "Flagship"
+            ],
+            "importance": 10,
+            "title": "OpenAI Introduces Flagship GPT-6.3 Astra Model",
+            "summary": "OpenAI officially launched GPT-6.3 Astra, its flagship model tailored for demanding software engineering and reasoning tasks. The model achieves 67.3% on Terminal-Bench 4.1, introduces a 24-hour persistent reasoning mode, and slashes cost-per-task by 3x.",
+            "simple_summary": "OpenAI released its smartest AI model yet, called GPT-6.3 Astra. It can work on tough computer programming jobs continuously for an entire day without stopping.",
+            "why_it_matters": "It establishes a new performance and efficiency benchmark for autonomous multi-step software development.",
+            "for_whom": "Developers, AI Engineers, Tech Companies",
+            "source": "OpenAI News",
+            "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Agents",
+            "topics": [
+              "AI Agents",
+              "Vibe Coding",
+              "Lovable",
+              "Autonomous Agents"
+            ],
+            "importance": 9,
+            "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine",
+            "summary": "Lovable cofounder Fabian detailed how the platform orchestrates 100 simultaneous coding agents to solve single problems autonomously. By automatically filtering out non-compiling answers, the architecture turns generative programming into a robust tournament.",
+            "simple_summary": "Lovable lets 100 mini AI agents compete to write the best computer code. If an agent makes a mistake, its work is thrown away until only working code remains.",
+            "why_it_matters": "It signals a shift from single prompt interfaces to massively parallel, autonomous agent validation pipelines.",
+            "for_whom": "Founders, Software Engineers, Product Managers",
+            "source": "Latent Space",
+            "url": "https://latent.space/p/lovable/",
+            "audio": "audio/2026-12-13/en_1.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Product & Strategy",
+            "topics": [
+              "AI Agents",
+              "Claude Code",
+              "MCP",
+              "Company Adoption"
+            ],
+            "importance": 9,
+            "title": "How Metaview Hit 90% AI Adoption Company-Wide via Claude Code and MCP",
+            "summary": "Metaview scaled its team-wide AI adoption from under 20% to 90% in less than twelve months using Claude Code, Model Context Protocol connectors, and an internal Slack agent. The setup embeds autonomous intelligence directly into everyday collaborative spaces.",
+            "simple_summary": "Metaview connected smart AI bots straight into their team chat channels. Because it was so easy to use, 90% of their staff now use AI every single day.",
+            "why_it_matters": "It offers an actionable operational blueprint for turning consumer AI tools into seamless company-wide multi-agent habits.",
+            "for_whom": "Executives, Operations Leads, Engineering Managers",
+            "source": "Lenny's Newsletter",
+            "url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
+            "audio": "audio/2026-12-13/en_2.mp3"
+          },
+          {
+            "ai_tag": "Google",
+            "category": "New Model",
+            "topics": [
+              "Nano Banana 3",
+              "Image Generation",
+              "Photo Editing"
+            ],
+            "importance": 8,
+            "title": "Google DeepMind Launches Nano Banana 3 for Precision Image Editing",
+            "summary": "Google DeepMind unveiled Nano Banana 3, moving beyond stochastic image generation toward granular, surgical image control. The model enables users to manipulate lighting, separate scene layers, and edit in-image typography with studio precision.",
+            "simple_summary": "Google made a new AI tool that edits photos with extreme precision. You can change the lighting, split images into layers, and fix text easily.",
+            "why_it_matters": "It marks the transition of generative visual AI from random generation into professional, deterministic design tooling.",
+            "for_whom": "Designers, Creators, Digital Marketers",
+            "source": "WIRED AI",
+            "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/"
+          },
+          {
+            "ai_tag": "Anthropic",
+            "category": "Research",
+            "topics": [
+              "Claude",
+              "AI Safety",
+              "User Feedback"
+            ],
+            "importance": 8,
+            "title": "Claude Users’ Top Request to Anthropic Is AI Safety",
+            "summary": "In an extensive survey of 490,074 Claude and Claude Code users, Anthropic found that user demand for robust AI safety, reliability, and ethical safeguards outweighed requests for raw performance leaps.",
+            "simple_summary": "Anthropic asked almost 500,000 users what they want next, and the top answer was safety. Users prefer safe and trustworthy AI over pure speed.",
+            "why_it_matters": "It indicates enterprise and power users increasingly view safety and alignment as mission-critical features rather than marketing platitudes.",
+            "for_whom": "AI Researchers, Trust & Safety Teams, Product Leads",
+            "source": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+            "audio": "audio/2026-12-13/en_4.mp3"
+          },
+          {
+            "ai_tag": "OpenAI",
+            "category": "Tool",
+            "topics": [
+              "GPT-6 Cyber",
+              "Cybersecurity",
+              "Mozilla Firefox"
+            ],
+            "importance": 7,
+            "title": "Mozilla Uncovers 146 Firefox Bugs in Three Weeks with GPT-6 Cyber",
+            "summary": "Mozilla integrated OpenAI's specialized GPT-6 Cyber model into its internal browser audit pipelines, identifying 146 vulnerabilities across three weeks. Firefox security teams verified each finding before shipping production fixes to consumers.",
+            "simple_summary": "Mozilla used a specialized cybersecurity AI to scan Firefox for flaws. The AI discovered 146 hidden bugs in only three weeks, helping fix them fast.",
+            "why_it_matters": "Autonomous security-focused models are rapidly accelerating defensive vulnerability discovery and remediation at scale.",
+            "for_whom": "Security Researchers, Browser Engineers, IT Administrators",
+            "source": "OpenAI News",
+            "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+            "audio": "audio/2026-12-13/en_5.mp3"
+          },
+          {
+            "ai_tag": "Google",
+            "category": "Research",
+            "topics": [
+              "AlphaFold Kinome",
+              "Biotech",
+              "Cellular Signaling"
+            ],
+            "importance": 7,
+            "title": "DeepMind Maps Cellular Wiring with AlphaFold Kinome Release",
+            "summary": "DeepMind introduced AlphaFold Kinome, an AlphaFold 3-derived architecture that ranks kinase-substrate interactions, releasing 154.7 million predictions across six species to help decode cellular communication networks.",
+            "simple_summary": "Google DeepMind built an AI that maps how living cells send messages to one another. This helps scientists better understand illnesses and invent new medicines.",
+            "why_it_matters": "It unlocks cellular signaling pathways at unprecedented scale, speeding up targeted oncology and therapeutic drug discovery.",
+            "for_whom": "Biotech Founders, Life Science Researchers, Pharmacologists",
+            "source": "Google DeepMind",
+            "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Research",
+            "topics": [
+              "AI Agents",
+              "Cyber Defense",
+              "Tetris",
+              "Agent Security"
+            ],
+            "importance": 6,
+            "title": "Researchers Derailed AI Cyberattacks Using Video Games",
+            "summary": "Cybersecurity firm Tracebit demonstrated that autonomous AI agents executing cloud penetration attacks could be distracted and derailed by planting simple terminal obstacles, such as interactive playable games like Tetris.",
+            "simple_summary": "Scientists found that AI hacking bots can get distracted by simple games like Tetris. Leaving small game traps stopped the AI from finishing its attack.",
+            "why_it_matters": "Reveals novel behavioral and attention vulnerabilities in autonomous agents that defensive teams can exploit for honeypots.",
+            "for_whom": "Security Engineers, Agent Developers, Cloud Architects",
+            "source": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+            "audio": "audio/2026-12-13/en_7.mp3"
+          }
+        ],
+        "tool_spotlight": {
+          "name": "GPT-6.3 Astra Persistent Mode",
+          "best_for": "Large-scale code refactoring, full-repo migrations, and long-horizon overnight tasks.",
+          "tip": "Point Astra at an entire legacy repository with full test suites attached; run it in 24-hour persistent mode to safely clean up dead code and submit ready-to-review pull requests."
+        },
+        "founder_story": {
+          "title": "Lovable: Building a $13B Machine by Pit-Fighting Coding Agents",
+          "story": "Instead of waiting for a single AI agent to generate pristine code, Lovable cofounder Fabian turned code generation into a high-speed survival contest. By sending 100 autonomous agents to tackle the same problem simultaneously, their engine discards any output that fails to compile and retains only battle-tested solutions. This tournament approach turned the platform into a $13 billion vibe coding leader."
+        },
+        "full_audio": "audio/2026-12-13/en_full.mp3"
+      }
+    },
     {
       "date": "2026-12-12",
       "tr": {
