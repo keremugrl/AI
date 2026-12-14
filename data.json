@@ -1,6 +1,322 @@
 {
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-15",
   "reports": [
+    {
+      "date": "2026-12-15",
+      "tr": {
+        "headline": "OpenAI Skydive ile Mac'inizi Doğrudan Yönetiyor, Ajan Ekosistemi Hızla Genişliyor",
+        "tldr": "OpenAI, Mac bilgisayarları gerçek zamanlı ses ve görüntüyle kontrol edebilen Skydive ajanını duyurarak bilgisayar kullanımında yeni bir dönem başlattı. Aynı zamanda Google otonom Gemini Ajanı ile doğrudan yarışa dahil olurken, kurumsal AI benimsemesi ve 'vibe coding' araçları hızla ölçekleniyor.",
+        "news": [
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Ajanları",
+            "topics": [
+              "AI Ajanları",
+              "Bilgisayar Kullanımı",
+              "Otonom Ajan"
+            ],
+            "importance": 10,
+            "title": "OpenAI, Mac Bilgisayarları Sesle Yöneten 'Skydive' Ajanını Duyurdu",
+            "summary": "OpenAI'ın yeni tanıttığı Skydive özelliği, ChatGPT'nin macOS üzerinde ekranınızı gerçek zamanlı görmesini ve fare/klavye kontrollerini devralmasını sağlıyor. Kullanıcılar sesli veya yazılı komutlar vererek pencereler arasında işlem yaptırabiliyor ve insan hızının katbekat üzerinde görev tamamlatabiliyor.",
+            "simple_summary": "Artık bilgisayarınıza ne yapması gerektiğini sadece konuşarak söyleyebileceksiniz. Yapay zeka farenizi ve klavyenizi kullanarak sizin yerinize tüm işleri hızla tamamlayacak.",
+            "why_it_matters": "Ajanların doğrudan işletim sistemini kontrol edebilmesi, geleneksel yazılım kullanım alışkanlıklarını kökten değiştirecek.",
+            "for_whom": "Tüm bilgisayar kullanıcıları, Bilgi İşlem çalışanları, Geliştiriciler, Girişimciler",
+            "source": "OpenAI News",
+            "url": "https://openai.com/index/meet-skydive",
+            "audio": "audio/2026-12-15/tr_0.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Ajanları",
+            "topics": [
+              "AI Ajanları",
+              "Google Gemini",
+              "Otonom Asistan"
+            ],
+            "importance": 9,
+            "title": "Google, Meta ve Instinct'e Rakip Otonom 'Gemini Agent'ı Başlattı",
+            "summary": "Google, kesintisiz devam eden bir sohbet akışında yaşayan ve kullanıcı sormadan inisiyatif alıp önerilerde bulunan yeni Gemini Agent'ı ABD, Kanada, Avustralya ve Güney Kore'de kullanıma açtı. Ücretsiz sunulan bu ajan modeli, geleneksel soru-cevap chatbot döneminin kapandığına işaret ediyor.",
+            "simple_summary": "Google'ın yeni yapay zeka asistanı sadece siz soru sorduğunuzda değil, kendi kendine de size yardımcı olmak için harekete geçiyor. Sürekli arka planda çalışarak günlük planlarınızı organize edebiliyor.",
+            "why_it_matters": "Proaktif ajanlar, yapay zekayı reaktif bir arama motoru olmaktan çıkarıp günlük hayatı yöneten gerçek bir ortağa dönüştürüyor.",
+            "for_whom": "Ürün Yöneticileri, Bireysel Kullanıcılar, Şirketler",
+            "source": "WIRED AI",
+            "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+            "audio": "audio/2026-12-15/tr_1.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Yeni Model",
+            "topics": [
+              "AI Ajanları",
+              "GPT-6.3 Astra",
+              "Kodlama & 3D"
+            ],
+            "importance": 9,
+            "title": "GPT-6.3 Astra: 3D Çizim ve Otonom Kod Silme Yetenekleriyle Göz Dolduruyor",
+            "summary": "OpenAI'ın yeni GPT-6.3 Astra modeli; görev başına 3 kat daha ucuz maliyet, yerel ses/video desteği ve kalıcı çalışma kipi (persistent mode) ile yayına girdi. Geliştiriciler, modelin geceden sabaha 70 alt ajanla yüz binlerce satır gereksiz kodu temizleyebildiğini ve kod ile 3D Blender animasyonları üretebildiğini vurguluyor.",
+            "simple_summary": "OpenAI'ın en yeni modeli çok daha ucuz ve kodlama işlerinde inanılmaz derecede yetenekli. Hatta siz uyurken yüz binlerce satırlık eski kodu tek başına düzeltebiliyor.",
+            "why_it_matters": "Yazılım geliştirme süreçleri tamamen alt ajanların paralel çalışıp devasa projeleri tek gecede yeniden yapılandırdığı bir modele evriliyor.",
+            "for_whom": "Yazılım Geliştiricileri, CTO'lar, 3D Tasarımcılar, Girişimciler",
+            "source": "Latent Space",
+            "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+            "audio": "audio/2026-12-15/tr_2.mp3"
+          },
+          {
+            "ai_tag": "Genel",
+            "category": "Ürün & Strateji",
+            "topics": [
+              "Yatırım",
+              "Kurumsal Yapay Zeka"
+            ],
+            "importance": 8,
+            "title": "Perplexity, Nvidia Ortaklığıyla 35 Milyar Dolar Değerlemeye Ulaştı",
+            "summary": "Yapay zeka arama motoru Perplexity, Nvidia'nın da katıldığı yeni yatırım turunda 35 milyar dolar değerlemeye ulaştı. Şirketin tüketici aramasından kurumsal yapay zeka ve kurumsal araştırma çözümlerine yönelmesi bu devasa değer artışının temel itici gücü oldu.",
+            "simple_summary": "Hızlı cevaplar veren yapay zeka arama motoru Perplexity, değerini 35 milyar dolara çıkardı. Artık sadece bireylere değil, büyük şirketlerin kurumsal bilgi ihtiyaçlarına odaklanıyorlar.",
+            "why_it_matters": "Kurumsal yapay zeka arama pazarının büyüklüğü ve Nvidia'nın ekosistemdeki güçlü yatırım ortaklığı bu alandaki konsolidasyonu hızlandırıyor.",
+            "for_whom": "Yatırımcılar, Girişimciler, Kurumsal Liderler",
+            "source": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+            "audio": "audio/2026-12-15/tr_3.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Yeni Model",
+            "topics": [
+              "AI Ajanları",
+              "DeepSeek",
+              "Açık Kaynak"
+            ],
+            "importance": 8,
+            "title": "DeepSeek-V4.1-Flash Güncellendi: Bilgisayar Kullanımı ve Paralel Araç Çağrısı Eklendi",
+            "summary": "DeepSeek, MIT lisanslı V4.1-Flash-1214 sürümünü yayınladı. Model, masaüstü bilgisayar kontrolü ve paralel araç çalıştırma yetenekleriyle Terminal-Bench 4.1 test puanını 39.2'den 61.1'e çıkarırken API fiyatlarını sabit tuttu.",
+            "simple_summary": "Açık kaynaklı yapay zeka devi DeepSeek, bilgisayarları kontrol edebilen çok ucuz ve hızlı yeni bir model çıkardı. Bu model hiçbir fiyat artışı olmadan bilgisayar komutlarını çok daha iyi anlıyor.",
+            "why_it_matters": "Ajanik bilgisayar kullanım yeteneklerinin açık lisanslı ve ucuz modellerle yayılması, otomasyon maliyetlerini küresel çapta düşürüyor.",
+            "for_whom": "Açık Kaynak Geliştiricileri, AI Mühendisleri, Maliyet Odaklı Girişimler",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/",
+            "audio": "audio/2026-12-15/tr_4.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Ürün & Strateji",
+            "topics": [
+              "AI Ajanları",
+              "Vibe Coding",
+              "Lovable"
+            ],
+            "importance": 8,
+            "title": "13 Milyar Dolarlık 'Vibe Coding' Devrimi: Lovable'ın Mühendislik Mimarisi",
+            "summary": "100 kodlama ajanını aynı anda çalıştırıp derlenemeyenleri eleyen ve çalışan en iyi çözümleri derleyen Lovable, 13 milyar dolarlık değere ulaşan 'vibe coding' altyapısının sırlarını paylaştı. Platform, tek bir fikirden tam çalışan uçtan uca uygulamalar üretmeyi standartlaştırıyor.",
+            "simple_summary": "Sadece konuşarak ve tarif ederek çalışan bir uygulama inşa etme yöntemi hızla yayılıyor. Sistem, arka planda 100 farklı yapay zeka çalışanını yarıştırarak en iyi kodu seçiyor.",
+            "why_it_matters": "Yazılım üretimi artık kod yazmaktan ziyade ajan sürülerini orkestre eden ürün mimarlığına dönüşüyor.",
+            "for_whom": "Ürün Yöneticileri, Yazılım Ekipleri, Solopreneur'lar",
+            "source": "Latent Space",
+            "url": "https://latent.space/p/lovable/",
+            "audio": "audio/2026-12-15/tr_5.mp3"
+          },
+          {
+            "ai_tag": "Genel",
+            "category": "Araştırma",
+            "topics": [
+              "Sağlık",
+              "Yapay Zeka Klonları"
+            ],
+            "importance": 7,
+            "title": "Doktorlar, Kendi Yapay Zeka Klonlarını Eğitmek İçin Saatte 500 Dolar Kazanıyor",
+            "summary": "İlaç şirketleri ve sağlık girişimleri, doktorların reçete ve klinik karar alışkanlıklarını simüle etmek için doktorların dijital klonlarını oluşturuyor. Gerçek doktorlara klon oluşturma mülakatları için saatte 500 dolar ödenirken, klinik pazar araştırmaları hızla klonlar üzerinden yürütülmeye başlanıyor.",
+            "simple_summary": "İlaç firmaları gerçek doktorlarla anket yapmak yerine onların yapay zeka ikizlerini oluşturup onlarla görüşüyor. Doktorlara bu dijital ikizlerini eğitmek için saatlik 500 dolar gibi yüksek ücretler ödeniyor.",
+            "why_it_matters": "Nitelikli uzman emeğinin klonlanması ve pazar araştırmalarında sentetik insan simülasyonlarının kullanılması yeni bir ekonomi yaratıyor.",
+            "for_whom": "Sağlık Sektörü, Veri Bilimciler, Pazar Araştırmacıları",
+            "source": "MIT Tech Review",
+            "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+            "audio": "audio/2026-12-15/tr_6.mp3"
+          },
+          {
+            "ai_tag": "Google",
+            "category": "Araştırma",
+            "topics": [
+              "AlphaFold",
+              "Biyoloji & Sağlık"
+            ],
+            "importance": 7,
+            "title": "Google DeepMind, Hücresel İletişimi Haritalayan AlphaFold Kinome'u Yayınladı",
+            "summary": "DeepMind, 6 farklı türde 154,7 milyon kinaz sinyal tahminini içeren AlphaFold Kinome veri tabanını açtı. Model, 3D protein yapılarını kullanarak hücrelerin birbirlerine nasıl sinyal gönderdiğini ve hangi kinazların protein bölgelerini fosforilleştirdiğini hassas bir şekilde haritalıyor.",
+            "simple_summary": "Google DeepMind, hücrelerin kendi aralarında nasıl haberleştiğini gösteren devasa bir harita yayınladı. Bu harita, kanser ve genetik hastalıklara yönelik yeni ilaçların çok daha hızlı keşfedilmesini sağlayacak.",
+            "why_it_matters": "Hücresel iletişim mekanizmalarının haritalanması, hedefe yönelik ilaç tasarımında ve biyoteknolojide devrim niteliğinde bir adım teşkil ediyor.",
+            "for_whom": "Biyoteknoloji Girişimcileri, İlaç Araştırmacıları, Biyoloji Uzmanları",
+            "source": "Google DeepMind",
+            "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+            "audio": "audio/2026-12-15/tr_7.mp3"
+          }
+        ],
+        "tool_spotlight": {
+          "name": "shot-scraper video",
+          "best_for": "Yapay zeka ajanlarının yaptıkları işleri otomatik video kaydı haline getirmesi",
+          "tip": "CLI üzerinden tek bir komut vererek otonom ajanınızın tarayıcıdaki adımlarını MP4 formatında kaydedebilir ve test süreçlerinizi anında görselleştirebilirsiniz."
+        },
+        "founder_story": {
+          "title": "Gamma: 0'dan 100 Milyon Dolar ARR'a İçerik Üretici Stratejisiyle Ulaşmak",
+          "story": "Yapay zeka destekli sunum hazırlama aracı Gamma, geleneksel kurumsal satış ekiplerine yüz binlerce dolar harcamak yerine tamamen içerik üreticileriyle büyümeyi seçti. Her 3 yeni kullanıcıdan 1'ini doğrudan bağımsız tasarımcı ve teknoloji içerik üreticilerinin organik paylaşımlarından kazandılar. Ürünün çıktılarının görsel olarak doğrudan paylaşılabilir olması, şirketin 100 milyon dolarlık yıllık tekrarlayan gelire inanılmaz bir hızla ulaşmasını sağladı."
+        },
+        "full_audio": "audio/2026-12-15/tr_full.mp3"
+      },
+      "en": {
+        "headline": "OpenAI Unveils Skydive for Mac Control, Expanding the Autonomous Agent Era",
+        "tldr": "OpenAI launched Skydive, enabling ChatGPT to control macOS desktops via real-time vision and voice. Meanwhile, Google rolled out its proactive Gemini Agent, and enterprise AI adoption continues to accelerate worldwide.",
+        "news": [
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Agents",
+            "topics": [
+              "AI Agents",
+              "Computer Use",
+              "Autonomous Agent"
+            ],
+            "importance": 10,
+            "title": "OpenAI Launches 'Skydive' to Let ChatGPT Control Mac Desktops by Voice",
+            "summary": "OpenAI released Skydive for macOS, allowing ChatGPT to see the user's screen in real time and operate mouse and keyboard inputs autonomously. Users can issue voice or text commands while watching the agent complete multi-step tasks across apps at superhuman speed.",
+            "simple_summary": "You can now tell your Mac computer what to do just by talking to it. The AI sees your screen and moves the mouse to do tasks for you.",
+            "why_it_matters": "Direct operating system control by AI agents represents a major leap toward truly autonomous digital labor.",
+            "for_whom": "All Computer Users, Knowledge Workers, Developers, Founders",
+            "source": "OpenAI News",
+            "url": "https://openai.com/index/meet-skydive",
+            "audio": "audio/2026-12-15/en_0.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Agents",
+            "topics": [
+              "AI Agents",
+              "Google Gemini",
+              "Autonomous Assistant"
+            ],
+            "importance": 9,
+            "title": "Google Releases Proactive 'Gemini Agent' to Challenge Meta and Muse",
+            "summary": "Google launched its free Gemini Agent across the US, Canada, Australia, and South Korea, living in a continuous thread and proactively initiating helpful actions without waiting for user prompts. This shift marks the transition from reactive chatbots to persistent digital partners.",
+            "simple_summary": "Google's new AI assistant does not just wait for questions; it reaches out on its own to help organize your day. It works constantly in the background to handle tasks for you.",
+            "why_it_matters": "Proactive assistants represent the next stage of user interfaces, ending the traditional question-and-answer chatbot era.",
+            "for_whom": "Product Managers, Everyday Users, Enterprises",
+            "source": "WIRED AI",
+            "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+            "audio": "audio/2026-12-15/en_1.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "New Model",
+            "topics": [
+              "AI Agents",
+              "GPT-6.3 Astra",
+              "Coding & 3D"
+            ],
+            "importance": 9,
+            "title": "GPT-6.3 Astra Debuts: Built for 3D Creation and Swarm-Based Code Refactoring",
+            "summary": "OpenAI released GPT-6.3 Astra, featuring persistent mode, native multimodal audio/video, and 3x cheaper execution costs per task. Early adopters report subagent swarms deleting over 250,000 lines of dead code overnight and rendering code-driven 3D Blender animations effortlessly.",
+            "simple_summary": "OpenAI launched a cheaper and much stronger model that is fantastic at writing code and creating 3D graphics. It can coordinate dozens of small AI helpers to clean huge software projects overnight.",
+            "why_it_matters": "Parallel multi-agent systems are becoming the primary architecture for tackling large-scale software engineering challenges.",
+            "for_whom": "Software Engineers, CTOs, 3D Designers, Tech Founders",
+            "source": "Latent Space",
+            "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+            "audio": "audio/2026-12-15/en_2.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Product & Strategy",
+            "topics": [
+              "AI Agents",
+              "Fundraising",
+              "Enterprise AI"
+            ],
+            "importance": 8,
+            "title": "Perplexity Hits $35 Billion Valuation in Nvidia-Backed Funding Round",
+            "summary": "AI search pioneer Perplexity reached a $35 billion valuation following an investment round backed by Nvidia. The company's strategic pivot toward enterprise knowledge search and B2B workflow integrations drove this massive valuation surge.",
+            "simple_summary": "AI search engine Perplexity is now worth 35 billion dollars after a major investment from Nvidia. The company is seeing huge success by selling smart search tools to large businesses.",
+            "why_it_matters": "The massive investment validates enterprise AI search as one of the most lucrative and high-growth segments in the AI market.",
+            "for_whom": "Investors, Enterprise Leaders, Founders",
+            "source": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+            "audio": "audio/2026-12-15/en_3.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "New Model",
+            "topics": [
+              "AI Agents",
+              "DeepSeek",
+              "Open Source"
+            ],
+            "importance": 8,
+            "title": "DeepSeek Releases V4.1-Flash Update with Computer Use and Parallel Tool Calling",
+            "summary": "DeepSeek introduced an MIT-licensed update to V4.1-Flash, adding desktop computer control and parallel tool execution. Benchmark scores on Terminal-Bench 4.1 jumped from 39.2 to 61.1 while preserving its ultra-low API pricing.",
+            "simple_summary": "Open-source leader DeepSeek released a fast, cheap AI update that can control your computer screen. It is much smarter at technical tasks while keeping the price unchanged.",
+            "why_it_matters": "Affordable, open models with desktop agency democratize complex workflow automation for developers everywhere.",
+            "for_whom": "Open Source Developers, AI Engineers, Cost-Conscious Startups",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Product & Strategy",
+            "topics": [
+              "AI Agents",
+              "Vibe Coding",
+              "Lovable"
+            ],
+            "importance": 8,
+            "title": "Inside Lovable: Engineering the $13B 'Vibe Coding' Engine",
+            "summary": "Lovable revealed its multi-agent software architecture, which powers its $13 billion app creation platform. By deploying 100 agents to solve the same prompt and systematically filtering out uncompilable code, Lovable turns casual natural language descriptions into robust software.",
+            "simple_summary": "A popular coding tool worth 13 billion dollars revealed how it works by using 100 AI helpers at the same time. It lets anyone build complete apps simply by describing what they want.",
+            "why_it_matters": "Natural language programming is shifting software development from line-by-line coding to agentic consensus and orchestration.",
+            "for_whom": "Product Builders, Software Engineers, Solopreneurs",
+            "source": "Latent Space",
+            "url": "https://latent.space/p/lovable/"
+          },
+          {
+            "ai_tag": "Genel",
+            "category": "Research",
+            "topics": [
+              "Healthcare",
+              "AI Clones"
+            ],
+            "importance": 7,
+            "title": "Doctors Paid $500 an Hour to Build AI Clones for Pharma Market Research",
+            "summary": "Startups and pharmaceutical companies are paying physicians $500 per hour to train synthetic AI clones of their clinical judgment. These digital twins allow pharmaceutical researchers to run instant, low-cost interviews regarding prescription behavior and clinical insights.",
+            "simple_summary": "Drug companies are paying real doctors 500 dollars an hour to make digital AI clones of their medical brains. They can then ask the clone endless questions instead of booking expensive in-person meetings.",
+            "why_it_matters": "Cloning specialized professional decision-making introduces a new paradigm for rapid qualitative industry research.",
+            "for_whom": "Healthcare Professionals, Pharma Executives, Market Researchers",
+            "source": "MIT Tech Review",
+            "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+            "audio": "audio/2026-12-15/en_6.mp3"
+          },
+          {
+            "ai_tag": "Google",
+            "category": "Research",
+            "topics": [
+              "AlphaFold",
+              "Biotechnology"
+            ],
+            "importance": 7,
+            "title": "Google DeepMind Launches AlphaFold Kinome Mapping 154M Cellular Signals",
+            "summary": "Google DeepMind unveiled AlphaFold Kinome, delivering 154.7 million phosphorylation site predictions across six species. By utilizing 3D protein structures, the system decodes how living cells send signals and regulate internal biological processes.",
+            "simple_summary": "Google DeepMind released a huge map showing how living cells talk to each other inside the body. This breakthrough will help scientists create better medications for serious diseases much faster.",
+            "why_it_matters": "Mapping the cellular communication network unlocks unprecedented precision for cancer therapy and drug discovery.",
+            "for_whom": "Biotech Founders, Life Science Researchers, Drug Developers",
+            "source": "Google DeepMind",
+            "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+            "audio": "audio/2026-12-15/en_7.mp3"
+          }
+        ],
+        "tool_spotlight": {
+          "name": "shot-scraper video",
+          "best_for": "Helping autonomous AI agents record video demonstrations of their browser actions",
+          "tip": "Run a single command in your automated terminal pipeline to generate MP4 walkthroughs of whatever web tasks your agent just finished."
+        },
+        "founder_story": {
+          "title": "Gamma: Reaching $100M ARR Through Creator Distribution",
+          "story": "Instead of building an expensive enterprise sales team, presentation platform Gamma partnered directly with digital creators and design influencers. 1 out of every 3 new users came directly through creator recommendations and visual product showcases. By prioritizing organic social shareability inside the core product loop, Gamma scaled from zero to $100M ARR at historic speed."
+        },
+        "full_audio": "audio/2026-12-15/en_full.mp3"
+      }
+    },
     {
       "date": "2026-12-13",
       "tr": {
