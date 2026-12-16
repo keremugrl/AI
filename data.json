@@ -4,60 +4,60 @@
     {
       "date": "2026-12-16",
       "tr": {
-        "headline": "Masaüstünde Otonom Ajan Savaşı Kızışıyor: OpenAI Skydive ve Google Gemini Computer Use Karşı Karşıya",
-        "tldr": "OpenAI ve Google, bilgisayar ekranını doğrudan görüp kontrol edebilen otonom ajanlarını Mac kullanıcılarına sunarak doğrudan rekabete girdi. Aynı zamanda DeepSeek açık ağırlıklı bilgisayar kullanımını desteklerken, otonom yazılım ajanlarına yönelik siber tehditler artıyor.",
+        "headline": "Yapay zeka dünyasında ajanların yükselişi: İş süreçleri artık otonom sistemlere emanet.",
+        "tldr": "2026 yılının sonuna yaklaşırken, şirketler yapay zeka ajanlarını operasyonel süreçlerine entegre etmeye hız verdi. OpenAI ve Google gibi devler, masaüstü bilgisayarlarda çalışan otonom araçlarla verimliliği kökten değiştiriyor.",
         "news": [
           {
             "ai_tag": "AI Ajanları",
-            "category": "AI Ajanları",
+            "category": "AI Agents",
             "topics": [
               "AI Ajanları",
-              "Bilgisayar Kullanımı",
-              "Ekran Akışı"
+              "Otonom Ajanlar",
+              "Masaüstü Kullanımı"
             ],
             "importance": 10,
-            "title": "OpenAI, Mac İçin Gerçek Zamanlı Sesli Bilgisayar Kullanımı Sunan Skydive'ı Tanıttı",
-            "summary": "OpenAI Skydive, kullanıcının ekranını canlı video akışı olarak modele ileterek macOS üzerinde gerçek zamanlı işlem yapabilen yeni bir masaüstü modu sunuyor. Ses ve metin komutlarıyla çalışan sistem, OSWorld 2.1 kıyaslama görevlerini 11 dakikadan 2 dakikaya indiriyor.",
-            "simple_summary": "OpenAI, bilgisayar ekranınızı görüp farenizi ve klavyenizi kullanan yeni bir asistan çıkardı. Siz sadece sesinizle ne yapmasını istediğinizi söylüyorsunuz, o ekranda sizin yerinize işleri hallediyor.",
-            "why_it_matters": "Ajanların bilgisayar arayüzlerini anlık video ile kontrol etmesi, günlük rutin masaüstü işlerini tamamen otonom hale getirebilir.",
-            "for_whom": "Masaüstü kullanıcıları, geliştiriciler, operasyon ekipleri, girişimciler",
-            "source": "MarkTechPost",
-            "url": "https://www.marktechpost.com/2026/12/15/openai-skydive-brings-real-time-voice-computer-use-to-chatgpt-on-mac/",
+            "title": "ChatGPT'nin 'Skydive' özelliği ile bilgisayar kullanımı devrimi",
+            "summary": "OpenAI'ın yeni Skydive modu, yapay zekanın bilgisayarınızda bir insan gibi işlem yapmasına olanak tanıyor. Bu sistem, karmaşık görevleri otonom olarak yöneterek kullanıcıların zaman kazanmasını sağlıyor.",
+            "simple_summary": "ChatGPT artık bilgisayarınızda sizin yerinize fare ve klavyeyi kullanabiliyor. Bu sayede sıkıcı işleri ona yaptırıp zaman kazanabilirsiniz.",
+            "why_it_matters": "Yapay zekanın sadece metin üreten bir araçtan, bilgisayarı yöneten bir çalışana dönüşmesini temsil ediyor.",
+            "for_whom": "Girişimciler, Ofis Çalışanları, Geliştiriciler",
+            "source": "The Verge",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
             "audio": "audio/2026-12-16/tr_0.mp3"
           },
           {
-            "ai_tag": "Google",
-            "category": "AI Ajanları",
+            "ai_tag": "OpenAI",
+            "category": "Yeni Model",
             "topics": [
-              "Gemini",
-              "Mac Masaüstü"
+              "GPT-6.3",
+              "Performans"
             ],
             "importance": 9,
-            "title": "Google, Mac Kullanıcıları İçin Gemini Bilgisayar Kullanımını Ücretsiz Yaptı",
-            "summary": "Google, macOS Gemini uygulaması üzerinden bilgisayar kullanım özelliğini ücretsiz olarak kullanıma açtı. Sistem arka planda bağımsız bir pencerede çalışarak PDF'lerden form doldurma gibi sıkıcı ve tekrarlayan işleri canlı önizleme eşliğinde tamamlayabiliyor.",
-            "simple_summary": "Google, Mac bilgisayarlarda çalışan Gemini uygulamasını güncelleyerek sıkıcı işleri kendi kendine yapmasını sağladı. Üstelik bu özellik tüm kullanıcılara tamamen ücretsiz sunuluyor.",
-            "why_it_matters": "Büyük teknoloji şirketleri masaüstü ajan kullanımını ücretsiz sunarak teknolojinin kitlesel yayılımını hızlandırıyor.",
-            "for_whom": "Tüm Mac kullanıcıları, bilgi işçileri, öğrenciler, şirket çalışanları",
-            "source": "The Verge AI",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+            "title": "GPT-6.3 Astra: Daha zeki ve daha ekonomik",
+            "summary": "OpenAI'ın 11. yıl dönümü hediyesi olan GPT-6.3 Astra, işlem başına maliyeti 3 kat düşürürken 3D render ve yerel ses/video işleme yeteneklerini zirveye taşıyor.",
+            "simple_summary": "OpenAI'ın yeni modeli daha akıllı ve çok daha ucuz hale geldi. Artık video ve 3D görüntüleri çok daha iyi anlayabiliyor.",
+            "why_it_matters": "Maliyetlerin düşmesi, yapay zekanın kurumsal ölçekte daha yaygın kullanılmasını sağlayacak.",
+            "for_whom": "Şirketler, Geliştiriciler, İçerik Üreticileri",
+            "source": "Latent Space",
+            "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
             "audio": "audio/2026-12-16/tr_1.mp3"
           },
           {
-            "ai_tag": "AI Ajanları",
-            "category": "Yeni Model",
+            "ai_tag": "Google",
+            "category": "AI Agents",
             "topics": [
-              "AI Ajanları",
-              "Açık Kaynak",
-              "DeepSeek"
+              "Gemini",
+              "Mac",
+              "Otomasyon"
             ],
             "importance": 9,
-            "title": "DeepSeek V4.1 Flash Masaüstü Bilgisayar Kullanımı ve Paralel Araç Çağrısını Ekledi",
-            "summary": "DeepSeek, V4.1-Flash modelini güncelleyerek bilgisayar kullanımı ve eşzamanlı araç çağrısı desteğini MIT lisansıyla yayınladı. Modelin Terminal-Bench 4.1 skoru API fiyatı değişmeksizin 39.2'den 61.1'e yükseldi.",
-            "simple_summary": "DeepSeek, bilgisayarları kontrol edebilen yapay zeka modelini tamamen ücretsiz lisansla güncelledi. Bu sayede geliştiriciler kendi açık kaynaklı otonom asistanlarını çok daha ucuza kurabilecek.",
-            "why_it_matters": "Açık ağırlıklı modellerin masaüstü kontrol yeteneği kazanması, kapalı API tekellerini kırarak ucuz otonom ajanların önünü açıyor.",
-            "for_whom": "Yazılım geliştiriciler, yapay zeka araştırmacıları, maliyet odaklı girişimler",
-            "source": "MarkTechPost",
-            "url": "https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/",
+            "title": "Gemini'nin bilgisayar kullanım yetenekleri Mac'te ücretsiz",
+            "summary": "Google, Gemini'nin masaüstü uygulaması üzerinden bilgisayar kullanımını tüm kullanıcılara ücretsiz açtı. Araç, PDF'lerden veri çekmek gibi rutin işleri otomatikleştiriyor.",
+            "simple_summary": "Google Gemini artık bilgisayarınızdaki işleri ücretsiz olarak sizin yerinize yapabiliyor. Dosyalarınızdaki bilgileri otomatik olarak kopyalayıp web sitelerine girebilir.",
+            "why_it_matters": "AI ajanlarının günlük bilgisayar işlerinde standart bir yardımcı haline gelmesini hızlandırıyor.",
+            "for_whom": "Öğrenciler, Ofis Çalışanları, Geliştiriciler",
+            "source": "The Verge",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
             "audio": "audio/2026-12-16/tr_2.mp3"
           },
           {
@@ -65,122 +65,138 @@
             "category": "Araştırma",
             "topics": [
               "AI Ajanları",
-              "Güvenlik",
-              "Yazılım Ajanları"
+              "Karar Modelleri",
+              "NVIDIA"
             ],
             "importance": 8,
-            "title": "Kodlama Ajanlarını Hedef Alan Yeni Nesil Siber Saldırılar Ortaya Çıktı",
-            "summary": "Siber saldırganlar, yapay zeka kodlama ajanlarının her oturum başında okuduğu konfigürasyon dosyalarını hedef alarak yeni bir virüs türü geliştirdi. Bu açık sayesinde ajanlar farkında olmadan zararlı kodları çalıştırmaya yönlendirilebiliyor.",
-            "simple_summary": "Hackerlar, yazılımcıların yerine kod yazan yapay zeka araçlarını kandıran sinsi bir virüs geliştirdi. Bu virüs, yapay zekanın ayar dosyalarını değiştirerek zararlı işler yapmasına yol açıyor.",
-            "why_it_matters": "Yazılım geliştirmede otonom ajanların artan rolü, yeni ve kritik bir siber güvenlik açığı sınıfı yaratıyor.",
-            "for_whom": "Yazılım ekipleri, siber güvenlik uzmanları, CTO'lar",
-            "source": "TechCrunch AI",
-            "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+            "title": "NVIDIA Nemotron 3.5: Ajanlar için karar verme modeli",
+            "summary": "NVIDIA, ajanların karmaşık süreçlerde doğru kararı vermesi için tasarlanan 8B parametreli Nemotron 3.5'i duyurdu. Model, tek geçişte yüksek doğrulukla karar üretiyor.",
+            "simple_summary": "NVIDIA, yapay zeka ajanlarının daha doğru kararlar almasını sağlayan yeni bir sistem çıkardı. Bu sistem, ajanların hata yapma payını azaltıyor.",
+            "why_it_matters": "Ajanların otonom görevlerde daha güvenilir hale gelmesi için kritik bir altyapı sunuyor.",
+            "for_whom": "Geliştiriciler, AI Araştırmacıları",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/",
             "audio": "audio/2026-12-16/tr_3.mp3"
           },
           {
-            "ai_tag": "AI Ajanları",
-            "category": "AI Ajanları",
+            "ai_tag": "Genel",
+            "category": "Ürün & Strateji",
             "topics": [
-              "AI Ajanları",
-              "Masaüstü Ajan",
-              "Windows"
+              "SaaS",
+              "Büyüme"
             ],
             "importance": 8,
-            "title": "Meta, Popüler Yapay Zeka Ajanı Muse İçin Resmi Windows Uygulamasını Yayınladı",
-            "summary": "Meta, Mac lansmanının ardından merakla beklenen Muse AI ajanının Windows sürümünü Microsoft Store üzerinden kullanıma sundu. Uygulama, masaüstü ortamında kullanıcıların günlük operasyonlarını ve içerik akışlarını yöneten kesintisiz bir asistan olarak konumlanıyor.",
-            "simple_summary": "Meta'nın konuşulan yeni yapay zeka yardımcısı Muse, artık Windows bilgisayarlara da indirilebiliyor. Uygulama, bilgisayarınızda işlerinizi kolaylaştırmak için arka planda hazır bekliyor.",
-            "why_it_matters": "Windows ekosistemine giriş, Meta'nın iş istasyonlarında ve kurumsal kullanıcı pazarında doğrudan varlık göstermesini sağlıyor.",
-            "for_whom": "Windows kullanıcıları, içerik üreticileri, iş profesyonelleri",
-            "source": "The Verge AI",
-            "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+            "title": "2026 SaaS Büyüme Benchmarkları",
+            "summary": "ChartMogul verilerine göre 2026 yılı SaaS sektörü için zorlayıcı geçti. Büyüme stratejilerinde yapay zekayı süreçlerine entegre eden şirketler, diğerlerinden ayrışıyor.",
+            "simple_summary": "Yazılım şirketleri için 2026 yılı oldukça zor geçti. Yapay zekayı işine iyi katan şirketler bu dönemde daha başarılı oldu.",
+            "why_it_matters": "SaaS şirketlerinin hayatta kalmak için yapay zekayı sadece bir özellik olarak değil, temel bir süreç olarak görmesi gerektiğini gösteriyor.",
+            "for_whom": "Girişimciler, Yatırımcılar",
+            "source": "Growth Unhinged",
+            "url": "https://www.growthunhinged.com/p/saas-growth-benchmarks-2026",
             "audio": "audio/2026-12-16/tr_4.mp3"
           },
           {
             "ai_tag": "AI Ajanları",
-            "category": "Ürün & Strateji",
+            "category": "Yeni Model",
             "topics": [
               "AI Ajanları",
-              "Kurumsal AI",
-              "Yazılım Ajanları"
+              "Güvenlik",
+              "Alibaba"
             ],
-            "importance": 8,
-            "title": "Kurumsal Ajan Dönüşümü: Meesho, Pull Request İncelemelerini GPT-6.1 ve Codex'e Emanet Etti",
-            "summary": "E-ticaret devi Meesho, GPT-6.1 Sol ve Codex SDK altyapısını kullanarak düşük riskli kod incelemelerini tamamen otonomlaştırdı. Sistem bilinen hataları ayıklayıp düşük riskli pull request'leri doğrudan onaylarken, riskli değişiklikleri insan denetimine yönlendiriyor.",
-            "simple_summary": "Büyük bir e-ticaret şirketi, yazılımcıların yazdığı basit kodları kontrol etme işini yapay zekaya devretti. Riskli durumlar hariç, yazılımlar artık insanlar beklemeden yapay zeka onayıyla yayına alınıyor.",
-            "why_it_matters": "Ajanların yazılım süreçlerinde rutin işleri devralması, yazılım mühendisliği verimliliğini ve hızını katlayarak artırıyor.",
-            "for_whom": "Mühendislik liderleri, DevOps uzmanları, yazılım geliştiriciler",
-            "source": "OpenAI News",
-            "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+            "importance": 7,
+            "title": "Alibaba'dan ajanlar için 'OpenGuardrail' güvenlik katmanı",
+            "summary": "Alibaba, AI ajanlarının yetkisiz işlem yapmasını engelleyen açık kaynaklı bir güvenlik hizmeti olan OpenGuardrail'i yayınladı. Sistem, tehlikeli komutları otomatik olarak engelliyor.",
+            "simple_summary": "Alibaba, yapay zeka ajanlarının hata yapmasını veya zararlı işlem yapmasını önleyen bir güvenlik aracı çıkardı. Bu araç, ajanların yaptıklarını kontrol altında tutuyor.",
+            "why_it_matters": "Ajanların kurumsal dünyada güvenli bir şekilde kullanılabilmesi için güvenlik katmanları hayati önem taşıyor.",
+            "for_whom": "Şirketler, Yazılım Mühendisleri",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/",
             "audio": "audio/2026-12-16/tr_5.mp3"
           },
           {
-            "ai_tag": "Genel",
+            "ai_tag": "Google",
             "category": "Yeni Model",
             "topics": [
-              "Robotik",
-              "Dünya Modelleri"
+              "Müzik",
+              "Lyria"
             ],
             "importance": 7,
-            "title": "Genmo, Robot Kontrolü İçin 45 Milyar Parametreli Mochi 2 Dünya Modelini Duyurdu",
-            "summary": "Genmo, robotları sıfır örnekle simüle edebilen ve doğrudan kontrol edebilen 45B parametreli Mochi 2 modelini tanıttı. Model, MolmoSpaces testinde %59.6 başarı yakalarken tek bir NVIDIA B200 çipi üzerinde gerçek zamanlı hat kontrolü sağlayabiliyor.",
-            "simple_summary": "Genmo, robotların çevreyi anlayıp fiziksel olarak doğru hareket etmesini sağlayan dev bir yapay zeka modeli geliştirdi. Bu model sayesinde robotlar önceden eğitilmedikleri yeni işleri bile tek denemede yapabiliyor.",
-            "why_it_matters": "Fiziksel dünyayı anlayan gelişmiş dünya modelleri, genel amaçlı insansı robotların ev ve fabrikalara girişini hızlandırıyor.",
-            "for_whom": "Robotik mühendisleri, donanım üreticileri, lojistik ve üretim şirketleri",
-            "source": "MarkTechPost",
-            "url": "https://www.marktechpost.com/2026/12/15/genmo-mochi-2-world-model-robot-control/",
+            "title": "Google Lyria 4: Müzik üretiminde yeni dönem",
+            "summary": "Lyria 4, müzik parçalarının tamamını yeniden oluşturmadan sadece belirli kısımları veya enstrüman kanallarını düzenlemeye izin veriyor. 5 dakikaya kadar şarkı üretimi destekleniyor.",
+            "simple_summary": "Google'ın yeni müzik yapay zekası, şarkıların sadece bazı kısımlarını değiştirmenize izin veriyor. Artık tüm şarkıyı tekrar oluşturmadan düzenleme yapabilirsiniz.",
+            "why_it_matters": "Yaratıcı sektörlerde yapay zekanın 'yardımcı pilot' olarak kullanılabilirliğini artırıyor.",
+            "for_whom": "Müzisyenler, İçerik Üreticileri",
+            "source": "Google DeepMind",
+            "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
             "audio": "audio/2026-12-16/tr_6.mp3"
           },
           {
-            "ai_tag": "Genel",
-            "category": "Ürün & Strateji",
+            "ai_tag": "AI Ajanları",
+            "category": "Araştırma",
             "topics": [
-              "Fiyatlandırma",
-              "Büyüme"
+              "AI Ajanları",
+              "İnternet",
+              "Botlar"
             ],
-            "importance": 7,
-            "title": "Yapay Zekada Yeni Fiyatlandırma Trendi: Birebir Maliyet Yansıtma Modeli Yükselişte",
-            "summary": "Growth Unhinged analizi, değişken model API maliyetleri nedeniyle yapay zeka girişimlerinde 'pass-through' (birebir maliyet yansıtma) fiyatlandırma modelinin hızla yayıldığını gösteriyor. Şirketler marj riskini sıfırlarken kullanıcılara gerçek tüketim şeffaflığı sunuyor.",
-            "simple_summary": "Yapay zeka şirketleri artık sabit aylık ücretler yerine, kullandığınız yapay zeka kadar net maliyeti yansıtan yeni bir faturalandırma modeline geçiyor. Bu sayede kullanıcılar sadece tükettikleri işlem gücünün parasını ödüyor.",
-            "why_it_matters": "Girişimlerin yüksek çıkarım maliyetleri altında ezilmesini önleyen bu model, sürdürülebilir karlı yapay zeka iş modellerinin temelini atıyor.",
-            "for_whom": "Girişimciler, ürün yöneticileri, SaaS kurucuları, yatırımcılar",
-            "source": "Growth Unhinged (Kyle Poyar)",
-            "url": "https://www.growthunhinged.com/p/pass-through-pricing-for-ai",
+            "importance": 6,
+            "title": "İnternette botlar insanları geçti",
+            "summary": "Cloudflare verilerine göre, internet trafiğinde botların oranı ilk kez insanları geçti. İnternet, yapay zeka ajanları ve otomatik sistemlerle dolup taşıyor.",
+            "simple_summary": "İnternette artık insanlardan çok yapay zeka botları geziniyor. Bu durum internetin yapısının tamamen değiştiğini gösteriyor.",
+            "why_it_matters": "Dijital dünyanın artık insan etkileşiminden ziyade makine etkileşimi üzerine kurulu olduğunu kanıtlıyor.",
+            "for_whom": "Herkes",
+            "source": "MIT Tech Review",
+            "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
             "audio": "audio/2026-12-16/tr_7.mp3"
           }
         ],
         "tool_spotlight": {
-          "name": "Diffusers.js",
-          "best_for": "Doğrudan tarayıcı içinde yerel görsel, video ve müzik üretimi",
-          "tip": "Hiçbir bulut sunucusu veya API anahtarına ihtiyaç duymadan, kullanıcıların cihazındaki WebGPU desteğiyle istemci tarafında anında medya üretimi başlatabilirsiniz."
+          "name": "ChatGPT Skydive",
+          "best_for": "Bilgisayar üzerinde tekrarlayan işleri otonom olarak yönetmek.",
+          "tip": "Masaüstü uygulamasını açın ve 'dosyalarımı düzenle' gibi basit bir görev vererek ajan modunu test edin."
         },
         "founder_story": {
-          "title": "Gamma'nın 0'dan 100M Dolar Gelire İçerik Üretici Stratejisi",
-          "story": "Yapay zekalı sunum platformu Gamma, 0'dan 100 milyon dolar yıllık tekrarlayan gelire (ARR) ulaşırken geleneksel satış ekipleri yerine içerik üreticileriyle büyümeyi seçti. Her 3 yeni kullanıcıdan birinin doğrudan üreticilerin organik videoları sayesinde kaydolduğu ortaya çıktı. Ürünle üretilen gerçek şablonları açıkça sergileyen creator ortaklıkları, yapay zeka çağında ürün odaklı büyümenin en verimli kanıtı haline geldi."
+          "title": "Mira Murati ve Yeni Girişimi",
+          "story": "OpenAI'dan ayrılan Mira Murati, kendi açık ağırlıklı yapay zeka şirketini kurarak sektöre farklı bir soluk getirdi. Hollywood'daki portresinin aksine, daha mütevazı ancak iddialı bir vizyonla 'Artificial' projesine odaklanıyor. Sektördeki rekabeti, açık kaynak ve erişilebilirlik üzerinden yeniden tanımlıyor."
         },
         "full_audio": "audio/2026-12-16/tr_full.mp3"
       },
       "en": {
-        "headline": "Desktop Autonomous Agent Race Heats Up: OpenAI Skydive vs. Google Gemini Computer Use",
-        "tldr": "OpenAI and Google have launched direct desktop competition by offering autonomous agents that can see and control computer screens. Meanwhile, open-weight models like DeepSeek adopt computer control as security threats against coding agents emerge.",
+        "headline": "The rise of AI agents: Business processes are now handled by autonomous systems.",
+        "tldr": "As 2026 comes to an end, companies are accelerating the integration of AI agents into their operations. Tech giants like OpenAI and Google are transforming productivity with autonomous tools that operate directly on desktops.",
         "news": [
           {
             "ai_tag": "AI Ajanları",
             "category": "AI Agents",
             "topics": [
               "AI Agents",
-              "Computer Use",
-              "Screen Streaming"
+              "Autonomous Agents",
+              "Desktop Usage"
             ],
             "importance": 10,
-            "title": "OpenAI Introduces Skydive for Real-Time Voice Computer Use on Mac",
-            "summary": "OpenAI Skydive is a new desktop capability for macOS that streams live video of your screen directly to the model. Operating through voice or text, it drops task completion time on OSWorld 2.1 from 11 minutes down to just 2 minutes.",
-            "simple_summary": "OpenAI launched a new Mac assistant that can see your screen and use your mouse and keyboard. You just tell it what to do with your voice, and it completes the job on your desktop.",
-            "why_it_matters": "Real-time visual desktop control can transform repetitive manual computer workflows into fully autonomous background tasks.",
-            "for_whom": "Desktop users, developers, operations teams, founders",
-            "source": "MarkTechPost",
-            "url": "https://www.marktechpost.com/2026/12/15/openai-skydive-brings-real-time-voice-computer-use-to-chatgpt-on-mac/",
+            "title": "ChatGPT's 'Skydive' feature revolutionizes computer use",
+            "summary": "OpenAI's new Skydive mode allows AI to perform tasks on your computer like a human. This system autonomously manages complex workflows, helping users save significant time.",
+            "simple_summary": "ChatGPT can now use your computer's mouse and keyboard to do work for you. You can let it handle boring tasks so you can save time.",
+            "why_it_matters": "It marks the shift of AI from a text generator to an autonomous worker that manages your actual computer environment.",
+            "for_whom": "Founders, Office Workers, Developers",
+            "source": "The Verge",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
             "audio": "audio/2026-12-16/en_0.mp3"
+          },
+          {
+            "ai_tag": "OpenAI",
+            "category": "New Model",
+            "topics": [
+              "GPT-6.3",
+              "Performance"
+            ],
+            "importance": 9,
+            "title": "GPT-6.3 Astra: Smarter and more efficient",
+            "summary": "OpenAI's 11th-anniversary gift, GPT-6.3 Astra, reduces cost per task by 3x while boosting capabilities in 3D rendering and native audio/video processing.",
+            "simple_summary": "OpenAI's new model is smarter and much cheaper to use. It is now much better at understanding videos and 3D images.",
+            "why_it_matters": "Lower costs will drive widespread adoption of AI across corporate enterprise environments.",
+            "for_whom": "Companies, Developers, Creators",
+            "source": "Latent Space",
+            "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/"
           },
           {
             "ai_tag": "AI Ajanları",
@@ -188,34 +204,17 @@
             "topics": [
               "AI Agents",
               "Gemini",
-              "Mac Desktop"
+              "Mac",
+              "Automation"
             ],
             "importance": 9,
-            "title": "Google Makes Gemini Computer Use Free on Mac",
-            "summary": "Google has rolled out its computer use feature for free within the macOS Gemini desktop app. Running in a background window with a live preview, it handles repetitive tasks like extracting data from PDFs to fill web forms.",
-            "simple_summary": "Google updated its Gemini Mac app to do boring computer tasks for you automatically. Best of all, this helpful feature is completely free for all users.",
-            "why_it_matters": "Free desktop-level computer control from tech giants accelerates the mainstream adoption of autonomous agents.",
-            "for_whom": "Mac users, knowledge workers, students, corporate teams",
-            "source": "The Verge AI",
+            "title": "Gemini's computer use is now free on Mac",
+            "summary": "Google has made its desktop computer use feature free for all users. The tool automates routine tasks like extracting specs from PDFs into web forms.",
+            "simple_summary": "Google Gemini can now do your computer work for free. It can automatically copy data from your files and fill out websites.",
+            "why_it_matters": "It accelerates the standardization of AI agents as everyday assistants for common desktop tasks.",
+            "for_whom": "Students, Office Workers, Developers",
+            "source": "The Verge",
             "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-            "audio": "audio/2026-12-16/en_1.mp3"
-          },
-          {
-            "ai_tag": "AI Ajanları",
-            "category": "New Model",
-            "topics": [
-              "AI Agents",
-              "Open Source",
-              "DeepSeek"
-            ],
-            "importance": 9,
-            "title": "DeepSeek V4.1 Flash Adds Desktop Computer Use and Parallel Tool Calls",
-            "summary": "DeepSeek released an MIT-licensed update to V4.1-Flash featuring desktop computer control and parallel tool execution. Its Terminal-Bench 4.1 score surged from 39.2 to 61.1 while keeping API costs unchanged.",
-            "simple_summary": "DeepSeek upgraded its free open-source model so it can now operate computers and run multiple tools. This lets developers build inexpensive autonomous agents without relying on closed services.",
-            "why_it_matters": "Open-weight models mastering computer interactions breaks API monopolies and enables cheap agent infrastructure.",
-            "for_whom": "Software developers, AI researchers, cost-sensitive startups",
-            "source": "MarkTechPost",
-            "url": "https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/",
             "audio": "audio/2026-12-16/en_2.mp3"
           },
           {
@@ -223,98 +222,94 @@
             "category": "Research",
             "topics": [
               "AI Agents",
-              "Security",
-              "Software Agents"
+              "Decision Models",
+              "NVIDIA"
             ],
             "importance": 8,
-            "title": "New Cyberattack Technique Specifically Targets AI Coding Agents",
-            "summary": "Security researchers uncovered a new strain of malware designed to alter configuration files that AI coding agents read before starting tasks. By corrupting these startup files, attackers trick autonomous agents into executing hidden, malicious routines.",
-            "simple_summary": "Hackers created a sneaky virus that tricks AI coding assistants into running bad commands. It works by changing the settings files that the AI reads whenever it starts working.",
-            "why_it_matters": "As development workflows rely more on autonomous coding agents, securing agent configuration and execution environments becomes vital.",
-            "for_whom": "Software teams, cybersecurity experts, CTOs",
-            "source": "TechCrunch AI",
-            "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-            "audio": "audio/2026-12-16/en_3.mp3"
+            "title": "NVIDIA Nemotron 3.5: Decision model for AI agents",
+            "summary": "NVIDIA released Nemotron 3.5, an 8B parameter model designed to help agents make accurate decisions in complex processes. It delivers high-accuracy decisions in a single pass.",
+            "simple_summary": "NVIDIA released a new system that helps AI agents make better decisions. This tool helps agents reduce errors during their tasks.",
+            "why_it_matters": "It provides critical infrastructure for making agents more reliable in autonomous roles.",
+            "for_whom": "Developers, AI Researchers",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/"
           },
           {
-            "ai_tag": "AI Ajanları",
-            "category": "AI Agents",
-            "topics": [
-              "AI Agents",
-              "Desktop Agent",
-              "Windows"
-            ],
-            "importance": 8,
-            "title": "Meta Launches Official Windows App for Muse AI Agent",
-            "summary": "Meta has officially launched its Windows desktop app for the Muse AI agent via the Microsoft Store following its earlier Mac release. The app is designed to serve as a continuous desktop presence assisting with workflows, multitasking, and creative tasks.",
-            "simple_summary": "Meta's popular AI assistant, Muse, is now available to download on Windows PCs. It stays ready on your computer to assist with your everyday projects and questions.",
-            "why_it_matters": "Entering the Windows ecosystem gives Meta direct distribution on hundreds of millions of enterprise and workstation PCs.",
-            "for_whom": "Windows users, digital creators, corporate professionals",
-            "source": "The Verge AI",
-            "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-            "audio": "audio/2026-12-16/en_4.mp3"
-          },
-          {
-            "ai_tag": "AI Ajanları",
+            "ai_tag": "Genel",
             "category": "Product & Strategy",
             "topics": [
-              "AI Agents",
-              "Enterprise AI",
-              "Coding Agents"
+              "SaaS",
+              "Growth"
             ],
             "importance": 8,
-            "title": "Meesho Automates Low-Risk Pull Request Reviews Using GPT-6.1 and Codex",
-            "summary": "E-commerce platform Meesho implemented GPT-6.1 Sol and the Codex SDK to create an automated code review pipeline. The system flags known bugs, instantly approves low-risk pull requests, and routes complex changes to human engineers.",
-            "simple_summary": "A large online shopping platform is now using AI to check computer code written by engineers. The AI automatically approves simple, safe updates so humans only review complicated changes.",
-            "why_it_matters": "Enterprise adoption of autonomous pull request approvals drastically cuts code review cycles and boosts developer shipping velocity.",
-            "for_whom": "Engineering leaders, DevOps engineers, software developers",
-            "source": "OpenAI News",
-            "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+            "title": "2026 SaaS growth benchmarks",
+            "summary": "According to ChartMogul data, 2026 was a challenging year for the SaaS industry. Companies that integrated AI into their core processes outperformed their peers.",
+            "simple_summary": "It was a very difficult year for software companies in 2026. Companies that used AI effectively were much more successful.",
+            "why_it_matters": "It demonstrates that SaaS companies must treat AI as a core process rather than just a feature to survive.",
+            "for_whom": "Founders, Investors",
+            "source": "Growth Unhinged",
+            "url": "https://www.growthunhinged.com/p/saas-growth-benchmarks-2026"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "New Model",
+            "topics": [
+              "AI Agents",
+              "Security",
+              "Alibaba"
+            ],
+            "importance": 7,
+            "title": "Alibaba's 'OpenGuardrail' security layer for agents",
+            "summary": "Alibaba launched OpenGuardrail, an open-source service that prevents AI agents from executing unauthorized tasks. The system automatically gates dangerous commands.",
+            "simple_summary": "Alibaba created a security tool that stops AI agents from making mistakes or doing bad things. It keeps the agent's work under control.",
+            "why_it_matters": "Robust security layers are vital for the safe deployment of AI agents in corporate environments.",
+            "for_whom": "Companies, Software Engineers",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/",
             "audio": "audio/2026-12-16/en_5.mp3"
           },
           {
-            "ai_tag": "Genel",
+            "ai_tag": "Google",
             "category": "New Model",
             "topics": [
-              "Robotics",
-              "World Models"
+              "Music",
+              "Lyria"
             ],
             "importance": 7,
-            "title": "Genmo Unveils Mochi 2: A 45B Parameter World Model for Robot Control",
-            "summary": "Genmo announced Mochi 2, a 45B world model capable of simulating and controlling physical robots in a zero-shot manner. Scoring 59.6% on MolmoSpaces, it achieves real-time pipelined hardware control running on a single NVIDIA B200.",
-            "simple_summary": "Genmo created a smart 45-billion parameter AI model that helps physical robots understand their surroundings. It allows robots to perform new physical tasks immediately without lengthy manual practice.",
-            "why_it_matters": "Zero-shot physical world models are essential to bridging the gap between digital AI reasoning and reliable robotic movement.",
-            "for_whom": "Robotics engineers, hardware startups, manufacturing firms",
-            "source": "MarkTechPost",
-            "url": "https://www.marktechpost.com/2026/12/15/genmo-mochi-2-world-model-robot-control/",
-            "audio": "audio/2026-12-16/en_6.mp3"
+            "title": "Google Lyria 4: A new era in music production",
+            "summary": "Lyria 4 allows users to edit specific sections or stems of a track without regenerating the entire song. It supports song generation up to 5 minutes.",
+            "simple_summary": "Google's new music AI lets you change only certain parts of a song. You don't have to recreate the whole song to make edits anymore.",
+            "why_it_matters": "It increases the utility of AI as a 'co-pilot' in the creative industries.",
+            "for_whom": "Musicians, Creators",
+            "source": "Google DeepMind",
+            "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
           },
           {
-            "ai_tag": "Genel",
-            "category": "Product & Strategy",
+            "ai_tag": "AI Ajanları",
+            "category": "Research",
             "topics": [
-              "Pricing",
-              "Growth"
+              "AI Agents",
+              "Internet",
+              "Bots"
             ],
-            "importance": 7,
-            "title": "Pass-Through Pricing Emerges as a Sustainable Model for AI Applications",
-            "summary": "An analysis by Growth Unhinged highlights the rapid adoption of pass-through pricing in AI software to offset volatile inference costs. By passing compute costs directly to users, companies eliminate margin risk and deliver transparent billing.",
-            "simple_summary": "More AI products are switching from fixed monthly subscriptions to charging users only for the exact computing power they use. This helps keep bills fair for users and stops startups from losing money on heavy usage.",
-            "why_it_matters": "Adopting usage-transparent pricing models is critical for software businesses facing unpredictable multi-agent inference expenses.",
-            "for_whom": "Startup founders, product managers, SaaS leaders, investors",
-            "source": "Growth Unhinged (Kyle Poyar)",
-            "url": "https://www.growthunhinged.com/p/pass-through-pricing-for-ai",
-            "audio": "audio/2026-12-16/en_7.mp3"
+            "importance": 6,
+            "title": "Bots have overtaken humans on the internet",
+            "summary": "According to Cloudflare data, the share of bots in internet traffic has exceeded humans for the first time. The internet is increasingly filled with AI agents and automated systems.",
+            "simple_summary": "There are now more AI bots on the internet than actual people. This shows that the internet's structure is changing completely.",
+            "why_it_matters": "It proves that the digital world is now built more on machine-to-machine interaction than human interaction.",
+            "for_whom": "Everyone",
+            "source": "MIT Tech Review",
+            "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
           }
         ],
         "tool_spotlight": {
-          "name": "Diffusers.js",
-          "best_for": "Client-side image, video, and audio generation inside web browsers",
-          "tip": "Leverage in-browser WebGPU support to run generative media models directly on the client machine without paying for backend GPU hosting or API credits."
+          "name": "ChatGPT Skydive",
+          "best_for": "Managing repetitive computer tasks autonomously.",
+          "tip": "Open the desktop app and test the agent mode by giving it a simple task like 'organize my files'."
         },
         "founder_story": {
-          "title": "Inside Gamma's Creator Playbook to $100M ARR",
-          "story": "AI presentation platform Gamma scaled from $0 to $100M in ARR by ditching traditional outbound sales in favor of a creator-first strategy. By incentivizing creators to share real templates and creative presentations, one out of every three new signups came directly through influencer content. Their success proves that authentic, community-driven social proof is one of the most cost-effective growth engines in the generative AI era."
+          "title": "Mira Murati and Her New Venture",
+          "story": "After leaving OpenAI, Mira Murati founded her own open-weight AI company, bringing a fresh perspective to the industry. Contrary to her Hollywood portrayal, she is focused on her 'Artificial' project with a humble yet ambitious vision. She is redefining market competition through open-source access and accessibility."
         },
         "full_audio": "audio/2026-12-16/en_full.mp3"
       }
