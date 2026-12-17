@@ -1,6 +1,337 @@
 {
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-17",
   "reports": [
+    {
+      "date": "2026-12-17",
+      "tr": {
+        "headline": "Siber savunmada Gemini Titanium dönemi başlarken yapay zeka ajanları günlük cihazlarımıza entegre oluyor.",
+        "tldr": "Google, kritik açıkları tespit eden ilk sınır siber savunma modeli Gemini Titanium'u duyurdu. Meta ise Muse ajanını akıllı gözlüklere getirirken üretken modeller için karar modelleri ve otonom GTM stratejileri hız kazanıyor.",
+        "news": [
+          {
+            "ai_tag": "Google",
+            "category": "Yeni Model",
+            "topics": [
+              "Siber Güvenlik",
+              "Gemini Titanium",
+              "Sıfır Gün Açıkları"
+            ],
+            "importance": 10,
+            "title": "Google, İlk Özel Sınır Siber Güvenlik Modeli Gemini Titanium'u Duyurdu",
+            "summary": "Google DeepMind, kritik altyapılardaki sıfır gün açıklarını tespit etmek ve savunma operasyonlarını otomatikleştirmek için geliştirdiği Gemini Titanium modelini tanıttı. Model şimdiden Chromium üzerinde 140 bilinmeyen kritik güvenlik açığını yakaladı ve savunma odaklı onaylı ortakların erişimine açıldı.",
+            "simple_summary": "Google, bilgisayar korsanlarına karşı yazılımlardaki gizli açıkları bulan özel bir yapay zeka geliştirdi. Bu sistem daha şimdiden Chrome altyapısında daha önce kimsenin fark etmediği 140 güvenlik deliğini tek başına yakaladı.",
+            "why_it_matters": "Yapay zekanın savunma amaçlı sıfır gün açıklarını otonom olarak bulması, küresel yazılım güvenliğinde güç dengesini savunmacıların lehine çevirebilir.",
+            "for_whom": "Siber Güvenlik Uzmanları, Kurumsal Güvenlik Ekipleri, Geliştiriciler, CIO ve CISO'lar",
+            "source": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+            "audio": "audio/2026-12-17/tr_0.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Ajanları",
+            "topics": [
+              "AI Ajanları",
+              "Otonom Ajanlar",
+              "Ürün Tasarımı",
+              "Yapay Zeka Ajan Mimarisi"
+            ],
+            "importance": 9,
+            "title": "OpenAI: Yapay Zeka Ajanlarının Başarılı Olabilmesi İçin Basitleşmesi Gerekiyor",
+            "summary": "OpenAI yöneticisi Thibault Sottiaux, sektörün 'ajan çılgınlığında' dağıtım aşamasından gerçek dünyadaki görevleri güvenilir şekilde yapma aşamasına geçtiğini belirtti. Sottiaux'a göre karmaşık döngüler yerine daha basit, öngörülebilir ve insan kontrolünü merkeze alan ajan mimarileri başarıya ulaşacak.",
+            "simple_summary": "Yapay zekanın kendi kendine iş yapmasını sağlayan ajanlar şu an çok karmaşık tasarlandığı için sık sık hata veriyor. OpenAI, bu akıllı yardımcıların gerçekten faydalı olması için karmaşadan uzaklaşıp sadeleştirilmesi gerektiğini söylüyor.",
+            "why_it_matters": "Ajanların iş dünyasında kitlesel benimsenmesi karmaşık zincirlerden değil, yüksek güvenilirlik ve basit mimarilerden geçiyor.",
+            "for_whom": "Yapay Zeka Ajan Geliştiricileri, Ürün Yöneticileri, Girişimciler",
+            "source": "The Verge AI",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+            "audio": "audio/2026-12-17/tr_1.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Ajanları",
+            "topics": [
+              "AI Ajanları",
+              "Akıllı Gözlükler",
+              "Muse Asistan",
+              "Giyilebilir Teknoloji"
+            ],
+            "importance": 9,
+            "title": "Meta, Akıllı Gözlüklerine Muse Yapay Zeka Ajanını Getiriyor",
+            "summary": "Meta, çok modlu yapay zeka ajanı Muse'u Ray-Ban Meta akıllı gözlüklerinde beta olarak kullanıma sunmaya başladı. Kullanıcılar baktıkları nesneleri analiz ettirebiliyor, alışveriş sırasında hatırlatıcılar kurabiliyor ve doğrudan sesli etkileşimle günlük görevlerini yönetebiliyor.",
+            "simple_summary": "Meta'nın akıllı gözlüklerine doğrudan konuşabildiğiniz akıllı bir yapay zeka yardımcısı eklendi. Artık baktığınız bir ceketin fiyatını hatırlamasını isteyebilir veya sokaktaki nesneler hakkında gözlüğünüze sorular sorabilirsiniz.",
+            "why_it_matters": "Yapay zeka asistanları ekranlardan fiziksel dünyaya taşınarak her an aktif otonom gözlemcilere dönüşüyor.",
+            "for_whom": "Tüketiciler, Donanım Geliştiricileri, Ürün Tasarımcıları",
+            "source": "The Verge AI",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+            "audio": "audio/2026-12-17/tr_2.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Ürün & Strateji",
+            "topics": [
+              "AI Ajanları",
+              "Otonom GTM",
+              "B2B Büyüme",
+              "Satış Otomasyonu"
+            ],
+            "importance": 8,
+            "title": "Kendi Kendini Yöneten Satış ve Pazarlama (Self-Driving GTM) Dönemi",
+            "summary": "Kyle Poyar'ın analizine göre öncü B2B girişimleri, yapay zekayı eski süreçlere yamamak yerine baştan uca otonom GTM (Go-to-Market) akışları kuruyor. Müşteri adayı zenginleştirme, kişiselleştirilmiş sosyal medya reklamları ve dönüşüm takibi insan müdahalesi olmadan ajan ağlarıyla yürütülüyor.",
+            "simple_summary": "Şirketler artık pazarlama ve satış yapmak için tek tek insan çalıştırmak yerine otomatik kararlar alan yapay zeka sistemleri kuruyor. Bu sistemler müşterileri kendi kendine bulup onlara en uygun mesajı otomatik olarak iletiyor.",
+            "why_it_matters": "Geleneksel satış ekipleri yerine otonom ajan orkestrasyonu kullanan şirketler çok daha düşük maliyetle yüz milyonlarca dolarlık gelire ulaşabiliyor.",
+            "for_whom": "B2B Kurucuları, Pazarlama Liderleri, Satış Ekipleri, Büyüme Yöneticileri",
+            "source": "Growth Unhinged (Kyle Poyar)",
+            "url": "https://www.growthunhinged.com/p/self-driving-gtm",
+            "audio": "audio/2026-12-17/tr_3.mp3"
+          },
+          {
+            "ai_tag": "Google",
+            "category": "Yeni Model",
+            "topics": [
+              "Karar Modelleri",
+              "Olasılık Skorlama",
+              "Gemini Decision"
+            ],
+            "importance": 8,
+            "title": "Google, Çıktı Ücreti Olmayan Karar Modeli Gemini Decision 2'yi Çıkardı",
+            "summary": "Google, metin üretmek yerine doğrudan eylem olasılıkları ve sınıflandırma skorları üreten Gemini Decision 2 modelini duyurdu. Milyon girdi tokeni başına sadece 0.10 dolar maliyeti olan ve çıktı token ücreti almayan model, Artificial Analysis Decision Index'te 79 puan aldı.",
+            "simple_summary": "Google, uzun uzun cevaplar yazmak yerine sadece hızlı ve kesin kararlar veren yeni bir yapay zeka çıkardı. Üstelik bu sistem kararlarını verirken çok ucuz çalışıyor ve son kullanıcıya anlık hız kazandırıyor.",
+            "why_it_matters": "Metin üreten pahalı modeller yerine sadece karar veren kompakt modeller, otonom ajanların çalışma maliyetini dramatik biçimde düşürüyor.",
+            "for_whom": "Yazılım Mimarları, Makine Öğrenimi Mühendisleri, Finans ve Dolandırıcılık Tespit Ekipleri",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/16/google-gemini-decision-2-multimodal-decision-model/",
+            "audio": "audio/2026-12-17/tr_4.mp3"
+          },
+          {
+            "ai_tag": "Anthropic",
+            "category": "Araştırma",
+            "topics": [
+              "Yapay Zeka Güvenliği",
+              "Rekabet Baskısı",
+              "Etik Standartlar"
+            ],
+            "importance": 8,
+            "title": "Eski Araştırmacılardan İtiraf: OpenAI ve Anthropic Güvenlik Standartlarını Esnetti",
+            "summary": "OpenAI ve Anthropic'in eski güvenlik araştırmacıları, ticari rekabet ve finansal teşvikler nedeniyle şirketlerin dahili güvenlik kurallarını esnettiğine dair yeminli beyanlarda bulundu. İddialar, sınır modelleri piyasaya sürme yarışının kurumsal özdenetimi tehdit ettiğini gösteriyor.",
+            "simple_summary": "Eski çalışanlar, önde gelen yapay zeka şirketlerinin rakiplerinden geri kalmamak için güvenlik testlerini aceleye getirdiğini iddia etti. Hızlı ürün çıkarma hırsının, olası tehlikelerin önüne geçtiği belirtiliyor.",
+            "why_it_matters": "Yapay zeka güvenliğinde şirketlerin kendi kendini denetleme modelinin çöktüğünü ve resmi regülasyonların kaçınılmaz hale geldiğini işaret ediyor.",
+            "for_whom": "Yapay Zeka Düzenleyicileri, Politika Yapıcılar, Araştırmacılar, Yatırımcılar",
+            "source": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+            "audio": "audio/2026-12-17/tr_5.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Araştırma",
+            "topics": [
+              "AI Ajanları",
+              "İnternet Trafiği",
+              "Cloudflare",
+              "Bot Nüfusu"
+            ],
+            "importance": 7,
+            "title": "Cloudflare Verileri Doğruladı: İnternetteki Bot Sayısı İnsanları Geçti",
+            "summary": "Cloudflare'in yıllık internet analiz raporuna göre otonom web ajanları, kazıma botları ve otomatik servislerin trafiği tarihte ilk kez insan trafiğini geride bıraktı. Yapay zeka ajanlarının yaygınlaşması, web üzerindeki içerik tüketim alışkanlıklarını kökten dönüştürüyor.",
+            "simple_summary": "İnternette gezinirken artık diğer insanlardan çok bilgisayar programlarıyla karşılaşıyoruz. İlk kez yapay zeka botlarının oluşturduğu internet trafiği, gerçek insanların trafiğinden daha fazla çıktı.",
+            "why_it_matters": "Web sitelerinin tasarımı, reklam modelleri ve internet güvenliği artık insan kullanıcılardan çok yapay zeka ajanlarına göre şekillenmek zorunda kalacak.",
+            "for_whom": "Web Geliştiricileri, Dijital Pazarlamacılar, Siber Güvenlik Analistleri",
+            "source": "MIT Tech Review",
+            "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+            "audio": "audio/2026-12-17/tr_6.mp3"
+          },
+          {
+            "ai_tag": "OpenAI",
+            "category": "Ürün & Strateji",
+            "topics": [
+              "Güvenlik İncelemeleri",
+              "Daybreak",
+              "Uygulama Güvenliği"
+            ],
+            "importance": 7,
+            "title": "Brex, Uygulama Güvenliği İncelemelerini Daybreak ile Hızlandırıyor",
+            "summary": "Fintech devi Brex, OpenAI'ın güvenlik inceleme aracı Daybreak'i erken aşamada test ettiğini açıkladı. Geliştirici ekipleri, yüzlerce sahte güvenlik uyarısını elemek ve kritik kod açıklarına dakikalar içinde müdahale etmek için modelden yararlanıyor.",
+            "simple_summary": "Ünlü finans şirketi Brex, yazdığı kodlardaki güvenlik açıklarını bulmak için OpenAI'ın yeni güvenlik aracını kullanmaya başladı. Böylece mühendisler saatlerce süren kod kontrollerini dakikalar içinde bitiriyor.",
+            "why_it_matters": "Kodlama güvenliğinde yapay zeka destekli ön filtreleme, yazılım dağıtım hızlarını katlarken güvenlik ekiplerinin üzerindeki yükü azaltıyor.",
+            "for_whom": "Yazılım Mühendisleri, DevSecOps Ekipleri, Fintech Girişimcileri",
+            "source": "OpenAI News",
+            "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+            "audio": "audio/2026-12-17/tr_7.mp3"
+          }
+        ],
+        "tool_spotlight": {
+          "name": "Datasette Enrichments",
+          "best_for": "Büyük tablolardaki verilere satır satır yapay zeka dönüşümleri uygulamak",
+          "tip": "Veritabanınızdaki metin sütunlarını dışarı aktarmadan tek tıkla coğrafi konumlara dönüştürmek veya regex ile temizlemek için eklenti panelini kullanın."
+        },
+        "founder_story": {
+          "title": "Higgsfield: Yapay Zeka Videolarıyla Hızlı Büyüyen Startup",
+          "story": "Higgsfield kurucuları, Hollywood seviyesindeki video araçlarının bağımsız yaratıcılar için çok karmaşık olduğunu fark etti. Mobil odaklı ve anında paylaşılabilir video şablonları geliştirerek milyonlarca içerik üreticisine ulaştılar. Büyük stüdyolar yerine bireysel yaratıcılara odaklanan doğru ürün konumlandırması sayesinde dev rakipleri arasından sıyrılarak patlayıcı bir ARR büyümesi yakaladılar."
+        },
+        "full_audio": "audio/2026-12-17/tr_full.mp3"
+      },
+      "en": {
+        "headline": "Gemini Titanium marks a new era in cyber defense as AI agents land on smart glasses.",
+        "tldr": "Google unveiled Gemini Titanium, a dedicated frontier model that proactively fixes zero-day flaws. Meanwhile, Meta is bringing its Muse agent to smart glasses, and decision models are reshaping autonomous enterprise workflows.",
+        "news": [
+          {
+            "ai_tag": "Google",
+            "category": "New Model",
+            "topics": [
+              "Cybersecurity",
+              "Gemini Titanium",
+              "Zero-Day Vulnerabilities"
+            ],
+            "importance": 10,
+            "title": "Google Launches Gemini Titanium, Its First Dedicated Frontier Cyber Model",
+            "summary": "Google DeepMind introduced Gemini Titanium, an advanced frontier model engineered to detect zero-day exploits and automate defense operations. It has already uncovered 140 previously unknown vulnerabilities across Chromium and is now accessible to vetted defense partners.",
+            "simple_summary": "Google built a powerful new AI that finds secret security bugs in software before hackers do. It has already discovered 140 hidden vulnerabilities in Chrome that no human had spotted.",
+            "why_it_matters": "Autonomous zero-day discovery by defensive models fundamentally shifts the advantage toward enterprise security teams.",
+            "for_whom": "Security Engineers, Enterprise IT Leaders, Developers, CISOs",
+            "source": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+            "audio": "audio/2026-12-17/en_0.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Agents",
+            "topics": [
+              "AI Agents",
+              "Autonomous Agents",
+              "Product Design",
+              "Agent Architecture"
+            ],
+            "importance": 9,
+            "title": "OpenAI: AI Agents Need to Get Simpler to Handle Real-World Work",
+            "summary": "OpenAI's Thibault Sottiaux stated that the AI agent sector is moving from experimental loops to actual task execution in the physical and digital world. He emphasized that reliable, simpler architectures with human checkpoints will outpace overly complex, fragile agent pipelines.",
+            "simple_summary": "AI agents that perform tasks on their own are currently too complicated and make mistakes. OpenAI says we must simplify their design so they can reliably help people in real life.",
+            "why_it_matters": "Real-world agent adoption depends on predictable simplicity rather than endless unmonitored reasoning chains.",
+            "for_whom": "AI Engineers, Product Managers, Tech Founders",
+            "source": "The Verge AI",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+            "audio": "audio/2026-12-17/en_1.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Agents",
+            "topics": [
+              "AI Agents",
+              "Smart Glasses",
+              "Muse Assistant",
+              "Wearables"
+            ],
+            "importance": 9,
+            "title": "Meta Rolls Out Muse AI Agent on Smart Glasses",
+            "summary": "Meta has begun rolling out its multimodal Muse agent as a beta feature for Ray-Ban Meta smart glasses. Users can ask questions about items in front of them, schedule visual shopping reminders, and trigger hands-free assistance throughout the day.",
+            "simple_summary": "Meta is putting its smart assistant Muse directly into its smart glasses. You can now talk to your glasses to get info about whatever you are looking at.",
+            "why_it_matters": "Wearable AI agents are leaving phone screens behind to become persistent, real-time personal assistants in daily life.",
+            "for_whom": "Consumers, Wearable Tech Developers, Hardware Product Teams",
+            "source": "The Verge AI",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+            "audio": "audio/2026-12-17/en_2.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Product & Strategy",
+            "topics": [
+              "AI Agents",
+              "Autonomous GTM",
+              "B2B SaaS",
+              "Growth Playbook"
+            ],
+            "importance": 8,
+            "title": "Inside the Shift to Self-Driving GTM Strategies",
+            "summary": "Kyle Poyar highlights how high-growth B2B software companies are moving away from merely bolting AI onto manual workflows toward fully autonomous Go-to-Market engines. Lead scoring, personalized multi-channel ads, and retention sequences are increasingly run entirely by coordinated agent networks.",
+            "simple_summary": "Top software startups are no longer doing marketing and sales by hand. Instead, they run automated AI networks that find leads and talk to customers automatically.",
+            "why_it_matters": "Agentic go-to-market workflows allow lean startup teams to reach $100M ARR with unprecedented operational efficiency.",
+            "for_whom": "B2B Founders, CMOs, Growth Leads, Sales Teams",
+            "source": "Growth Unhinged (Kyle Poyar)",
+            "url": "https://www.growthunhinged.com/p/self-driving-gtm"
+          },
+          {
+            "ai_tag": "Google",
+            "category": "New Model",
+            "topics": [
+              "Decision Models",
+              "Probabilistic Scoring",
+              "Gemini Decision"
+            ],
+            "importance": 8,
+            "title": "Google Releases Gemini Decision 2 with Zero Output Token Pricing",
+            "summary": "Google launched Gemini Decision 2, a specialized multimodal decision engine that returns calibrated probabilities instead of generating verbose text. Scoring 79 on the Artificial Analysis Decision Index, the model charges only $0.10 per 1M input tokens with free output generation.",
+            "simple_summary": "Google launched an AI that skips writing long essays and just makes fast, accurate yes-or-no choices. It is extremely fast and very cheap to run.",
+            "why_it_matters": "Dedicated decision-making models dramatically lower latency and compute costs for agent validation steps.",
+            "for_whom": "Machine Learning Engineers, System Architects, Fraud & Risk Analysts",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/16/google-gemini-decision-2-multimodal-decision-model/",
+            "audio": "audio/2026-12-17/en_4.mp3"
+          },
+          {
+            "ai_tag": "Anthropic",
+            "category": "Research",
+            "topics": [
+              "AI Safety",
+              "Commercial Pressure",
+              "Model Governance"
+            ],
+            "importance": 8,
+            "title": "Former Researchers Allege OpenAI and Anthropic Bent Safety Standards",
+            "summary": "Sworn statements from former safety researchers at OpenAI and Anthropic claim commercial rivalry and equity incentives led both labs to compromise on rigorous safety reviews. The disclosures fuel debates over whether self-governance in frontier AI development is fundamentally flawed.",
+            "simple_summary": "Ex-employees claim top AI companies skipped key safety steps to beat their rivals to market. They warn that commercial competition is making companies ignore safety risks.",
+            "why_it_matters": "These statements could accelerate mandatory government audits and strict safety compliance laws worldwide.",
+            "for_whom": "Policy Makers, AI Safety Researchers, Tech Executives, Investors",
+            "source": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+            "audio": "audio/2026-12-17/en_5.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Research",
+            "topics": [
+              "AI Agents",
+              "Web Traffic",
+              "Cloudflare",
+              "Bot Activity"
+            ],
+            "importance": 7,
+            "title": "Cloudflare Data Confirms: Bots Now Outnumber Humans on the Web",
+            "summary": "According to Cloudflare's latest annual internet review, autonomous scrapers, AI agent crawlers, and automated bots generated more global traffic than human visitors for the first time in web history. The growth of AI agents is restructuring online content distribution and network traffic patterns.",
+            "simple_summary": "For the first time ever, there are more automated AI bots browsing the internet than real humans. Machines are now the primary audience of online web content.",
+            "why_it_matters": "Digital monetization, website infrastructure, and cybersecurity architectures must be re-engineered around machine consumers.",
+            "for_whom": "Web Developers, Security Professionals, Digital Advertisers",
+            "source": "MIT Tech Review",
+            "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+            "audio": "audio/2026-12-17/en_6.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Product & Strategy",
+            "topics": [
+              "AI Agents",
+              "Application Security",
+              "Daybreak",
+              "Automated Triage"
+            ],
+            "importance": 7,
+            "title": "Brex Speeds Up AppSec Reviews Using OpenAI Daybreak",
+            "summary": "Fintech platform Brex shared early findings from deploying OpenAI's Daybreak tool within its application security workflow. Engineers use the model to triage high-volume false-positive alerts, accelerating critical code fixes without compromising system compliance.",
+            "simple_summary": "Fintech company Brex is using OpenAI's Daybreak tool to spot security flaws in its software. This helps engineers fix real code problems in minutes instead of days.",
+            "why_it_matters": "Automated security triage removes developer bottlenecks and ensures faster, safer code deployments for enterprise fintech.",
+            "for_whom": "DevSecOps Engineers, Software Developers, Fintech Founders",
+            "source": "OpenAI News",
+            "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+            "audio": "audio/2026-12-17/en_7.mp3"
+          }
+        ],
+        "tool_spotlight": {
+          "name": "Datasette Enrichments",
+          "best_for": "Applying row-by-row AI transformations and geocoding directly to database tables",
+          "tip": "Use it to batch geocode addresses or run AI regex extractions directly within your existing SQLite database without exporting data."
+        },
+        "founder_story": {
+          "title": "Higgsfield: Fueling Rapid Growth in Consumer AI Video",
+          "story": "Higgsfield's founders realized that studio-grade generative video platforms were far too difficult for everyday creators. By tailoring dynamic, one-tap mobile video generation workflows, they rapidly captured millions of content makers. Their laser focus on individual creators instead of enterprise film studios proved that solving consumer pain points can deliver massive ARR in a crowded AI space."
+        },
+        "full_audio": "audio/2026-12-17/en_full.mp3"
+      }
+    },
     {
       "date": "2026-12-16",
       "tr": {
