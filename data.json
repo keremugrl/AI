@@ -1,6 +1,320 @@
 {
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-18",
   "reports": [
+    {
+      "date": "2026-12-18",
+      "tr": {
+        "headline": "Yapay zeka dünyasında otonom ajanlar ve yeni nesil açık kaynak modellerin yükselişi sürüyor.",
+        "tldr": "Bugün yapay zeka dünyasında, Google ve Mistral gibi devlerin yeni güçlü modelleri ile ajan tabanlı çalışma sistemlerinin yaygınlaştığı bir gün yaşıyoruz. Otonom ajanlar iş akışlarını otomatikleştirirken, güvenlik ve veri yönetimi şirketlerin ana gündemi haline geldi.",
+        "news": [
+          {
+            "ai_tag": "Google",
+            "category": "Yeni Model",
+            "topics": [
+              "Gemini Titanium",
+              "Siber Güvenlik"
+            ],
+            "importance": 10,
+            "title": "Google, Gemini Titanium ile siber savunmada devrim yapıyor",
+            "summary": "Google DeepMind, siber güvenlik için özel olarak eğitilen Gemini Titanium modelini duyurdu. Model, Chromium üzerinde 140'tan fazla bilinmeyen güvenlik açığını tespit ederek proaktif savunma yeteneği sunuyor.",
+            "simple_summary": "Google, bilgisayar korsanlarını daha hızlı yakalamak için yeni bir güvenlik yapay zekası geliştirdi. Bu sistem, yazılımlardaki gizli hataları herkesten önce bulabiliyor.",
+            "why_it_matters": "Yapay zekanın siber güvenlikte saldırıdan ziyade savunma tarafında kritik bir rol oynamaya başladığını gösteriyor.",
+            "for_whom": "Siber Güvenlik Uzmanları, Şirketler, Yazılım Geliştiriciler",
+            "source": "Google DeepMind",
+            "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+            "audio": "audio/2026-12-18/tr_0.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Araç",
+            "topics": [
+              "AI Ajanları",
+              "OpenBot",
+              "Ajan Platformu"
+            ],
+            "importance": 9,
+            "title": "CopilotKit, kurumsal kullanım için OpenBot'u yayınladı",
+            "summary": "CopilotKit, her botun kendi izole bilgisayar ortamına sahip olduğu açık kaynaklı bir ajan çalışma alanı olan OpenBot'u kullanıma sundu. Şirketler artık kendi ajanlarını güvenli bir şekilde barındırabiliyor.",
+            "simple_summary": "CopilotKit, şirketlerin kendi özel yapay zeka yardımcılarını güvenli bir şekilde çalıştırmalarını sağlayan yeni bir platform çıkardı. Bu sayede her bot, kendisine ait özel bir çalışma alanında görevlerini yerine getiriyor.",
+            "why_it_matters": "Kurumsal dünyada ajanların 'sandbox' (izole) ortamda çalışması, güvenlik ve verimlilik için bir zorunluluk haline geliyor.",
+            "for_whom": "Girişimciler, Şirketler, Geliştiriciler",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/",
+            "audio": "audio/2026-12-18/tr_1.mp3"
+          },
+          {
+            "ai_tag": "Genel",
+            "category": "Yeni Model",
+            "topics": [
+              "Mistral",
+              "Açık Kaynak"
+            ],
+            "importance": 9,
+            "title": "Mistral AI, Mistral 5 Flash ve Nano modellerini tanıttı",
+            "summary": "Mistral AI, NVIDIA ile iş birliği içinde geliştirilen 1 milyon token bağlam kapasiteli yeni açık ağırlıklı modellerini duyurdu. Modeller, yüksek performans ve düşük maliyet dengesi sunuyor.",
+            "simple_summary": "Mistral, büyük miktarda bilgiyi tek seferde okuyabilen yeni ve daha ucuz yapay zeka modelleri piyasaya sürdü. Bu modeller, geliştiricilerin daha az maliyetle daha karmaşık işler yapmasına olanak tanıyor.",
+            "why_it_matters": "Açık kaynaklı modellerin, kapalı kaynaklı devlerle maliyet ve performans açısından rekabet gücünü artırıyor.",
+            "for_whom": "Geliştiriciler, Araştırmacılar",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/",
+            "audio": "audio/2026-12-18/tr_2.mp3"
+          },
+          {
+            "ai_tag": "Anthropic",
+            "category": "Araştırma",
+            "topics": [
+              "Claude",
+              "Hipotez Testi"
+            ],
+            "importance": 8,
+            "title": "Claude Conjectures: Anthropic 100 milyon dolarlık test bütçesi ayırdı",
+            "summary": "Anthropic, 2.3 milyon yapay zeka tarafından üretilen veri setini kullanarak hipotezleri test etmek için 100 milyon dolar yatırım yaptı. Bu girişim, modelin kendi kendine öğrenme sınırlarını zorluyor.",
+            "simple_summary": "Anthropic, yapay zekanın kendi kendine yeni fikirler üretip bunları test etmesi için büyük bir bütçe ayırdı. Şirket, bu yöntemle yapay zekanın daha zeki hale gelmesini hedefliyor.",
+            "why_it_matters": "Yapay zekanın sadece içerik üretmekle kalmayıp, bilimsel hipotezleri doğrulamada bir araştırma ortağına dönüşmesini temsil ediyor.",
+            "for_whom": "Araştırmacılar, Girişimciler",
+            "source": "Latent Space",
+            "url": "https://latent.space/p/ainews-claude-conjectures/",
+            "audio": "audio/2026-12-18/tr_3.mp3"
+          },
+          {
+            "ai_tag": "OpenAI",
+            "category": "Ürün & Strateji",
+            "topics": [
+              "GPT-6.3",
+              "Güvenlik"
+            ],
+            "importance": 8,
+            "title": "GPT-6.3 Astra'nın yetenekleri tartışma yarattı",
+            "summary": "OpenAI'ın yeni modeli GPT-6.3 Astra, el yazısı okuma ve görsel analiz gibi yetenekleriyle viral oldu. Ancak modelin gizlilik üzerindeki olası etkileri yoğun bir şekilde eleştiriliyor.",
+            "simple_summary": "OpenAI'ın en yeni yapay zekası, fotoğraflardan el yazılarını okuyabiliyor ve karmaşık görüntüleri analiz edebiliyor. Bu durum, insanların özel bilgilerinin güvende olup olmadığı konusunda endişelere yol açtı.",
+            "why_it_matters": "Yapay zeka modellerinin görsel algılama yeteneği arttıkça, kişisel gizlilik ve güvenlik sınırlarının yeniden tanımlanması gerekiyor.",
+            "for_whom": "Genel Kullanıcılar, Etik Uzmanları",
+            "source": "The Verge",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+            "audio": "audio/2026-12-18/tr_4.mp3"
+          },
+          {
+            "ai_tag": "Genel",
+            "category": "Araştırma",
+            "topics": [
+              "İnternet",
+              "Botlar"
+            ],
+            "importance": 7,
+            "title": "İnternette botlar ilk kez insanları geçti",
+            "summary": "Cloudflare verilerine göre internet trafiğinde botlar artık insan kullanıcı sayısını geride bıraktı. Bu durum, web'in geleceği ve içerik kalitesi üzerinde büyük bir baskı oluşturuyor.",
+            "simple_summary": "İnternetteki trafiğin yarısından fazlasını artık insanlar değil, otomatik çalışan yazılımlar yani botlar oluşturuyor. Bu durum, internetin daha önce hiç olmadığı kadar kalabalık ancak daha yalnız hissedilmesine neden oluyor.",
+            "why_it_matters": "Dijital ekosistemin insan merkezli olmaktan çıkıp, makine merkezli bir yapıya dönüştüğünü kanıtlıyor.",
+            "for_whom": "İnternet Kullanıcıları, Dijital Pazarlamacılar, Şirketler",
+            "source": "MIT Tech Review",
+            "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+            "audio": "audio/2026-12-18/tr_5.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Araştırma",
+            "topics": [
+              "AI Ajanları",
+              "Otomatik Denetim",
+              "Ajanlar"
+            ],
+            "importance": 7,
+            "title": "Yapay zeka uzmanları, ajanları denetlemek için ajan kullanmak istiyor",
+            "summary": "OpenAI ve Anthropic çalışanlarının da dahil olduğu bir grup, güçlü modellerin davranışlarını izlemek için sisteme 'bekçi' yapay zeka ajanları yerleştirmeyi öneriyor.",
+            "simple_summary": "Yapay zekayı daha güvenli hale getirmek isteyen uzmanlar, yapay zekayı izlemek için başka bir yapay zeka kullanmayı planlıyor. Bu 'bekçi' ajanlar, sistemin kurallara uyup uymadığını sürekli kontrol edecek.",
+            "why_it_matters": "Yapay zekanın kontrol edilemez hale gelme riskine karşı, yine kendi teknolojisiyle denetim mekanizması kurulması bir dönüm noktası.",
+            "for_whom": "Etik Uzmanları, Şirketler, Geliştiriciler",
+            "source": "WIRED",
+            "url": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
+            "audio": "audio/2026-12-18/tr_6.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Ürün & Strateji",
+            "topics": [
+              "AI Ajanları",
+              "Perplexity",
+              "Araştırma"
+            ],
+            "importance": 7,
+            "title": "Perplexity, Hydra 1 Flash modelini yayınladı",
+            "summary": "Perplexity, web araştırmaları için optimize edilmiş ve oldukça düşük maliyetli 321B parametreli Hydra 1 Flash modelini duyurdu. Model, ajan tabanlı araştırma ekipleri için tasarlandı.",
+            "simple_summary": "Perplexity, internette hızlı ve ucuza araştırma yapabilen yeni bir yapay zeka modeli çıkardı. Bu model, özellikle karmaşık araştırma görevlerini tek başına veya bir ekip gibi çalışarak çözebiliyor.",
+            "why_it_matters": "Araştırma ve veri toplama süreçlerinde maliyetin düşmesi, yapay zekanın iş dünyasında daha geniş ölçekte kullanılmasını sağlayacak.",
+            "for_whom": "Analistler, Araştırmacılar, Şirketler",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/",
+            "audio": "audio/2026-12-18/tr_7.mp3"
+          }
+        ],
+        "tool_spotlight": {
+          "name": "OpenBot (CopilotKit)",
+          "best_for": "Güvenli ve izole edilmiş kurumsal ajan geliştirme.",
+          "tip": "Kendi ajanlarınızı Kubernetes üzerinde self-host ederek veri gizliliğini en üst düzeye çıkarın."
+        },
+        "founder_story": {
+          "title": "Murati ve Thinking Machines'in dönüşü",
+          "story": "Mira Murati'nin kurduğu Thinking Machines, zorlu bir yılın ardından ilk gerçek zamanlı yapay zeka modelini başarıyla piyasaya sürdü. Bu gelişme, şirketin yaşadığı krizleri atlatıp teknoloji dünyasında tekrar ivme kazandığını gösteriyor. Başarılı bir ürün lansmanı, ekibin inancını ve piyasadaki konumunu tazeledi."
+        },
+        "full_audio": "audio/2026-12-18/tr_full.mp3"
+      },
+      "en": {
+        "headline": "The rise of autonomous agents and next-gen open-weight models continues to reshape the AI landscape.",
+        "tldr": "Today, the AI world is buzzing with new powerful models from Google and Mistral, alongside the growing adoption of agent-based workflows. Autonomous agents are automating complex tasks while security and data governance remain top priorities for enterprises.",
+        "news": [
+          {
+            "ai_tag": "Google",
+            "category": "New Model",
+            "topics": [
+              "Gemini Titanium",
+              "Cybersecurity"
+            ],
+            "importance": 10,
+            "title": "Google revolutionizes cyber defense with Gemini Titanium",
+            "summary": "Google DeepMind has unveiled Gemini Titanium, a model specifically trained for cybersecurity. It has already identified over 140 previously unknown vulnerabilities in Chromium, offering proactive defense capabilities.",
+            "simple_summary": "Google has created a new security AI to help catch hackers faster. This system can find hidden errors in software before anyone else can.",
+            "why_it_matters": "It demonstrates AI taking a critical, proactive role in cybersecurity defense rather than just offensive tasks.",
+            "for_whom": "Cybersecurity Experts, Companies, Developers",
+            "source": "Google DeepMind",
+            "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+            "audio": "audio/2026-12-18/en_0.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Tool",
+            "topics": [
+              "AI Agents",
+              "OpenBot",
+              "Agent Platform"
+            ],
+            "importance": 9,
+            "title": "CopilotKit releases OpenBot for enterprise use",
+            "summary": "CopilotKit has launched OpenBot, an open-source agent workspace where every bot has its own sandboxed environment. Companies can now self-host their agents securely.",
+            "simple_summary": "CopilotKit has released a new platform that lets companies run their own private AI assistants safely. Each bot gets its own private workspace to do its work.",
+            "why_it_matters": "Running agents in sandboxed environments is becoming a necessity for corporate security and operational efficiency.",
+            "for_whom": "Founders, Companies, Developers",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/",
+            "audio": "audio/2026-12-18/en_1.mp3"
+          },
+          {
+            "ai_tag": "Genel",
+            "category": "New Model",
+            "topics": [
+              "Mistral",
+              "Open Source"
+            ],
+            "importance": 9,
+            "title": "Mistral AI introduces Mistral 5 Flash and Nano models",
+            "summary": "Mistral AI, in collaboration with NVIDIA, has announced new open-weight models with a 1 million token context window. These models focus on balancing high performance with cost-efficiency.",
+            "simple_summary": "Mistral has released new, cheaper AI models that can read a huge amount of information at once. These tools allow developers to do more complex work for less money.",
+            "why_it_matters": "It boosts the competitiveness of open-source models against closed-source giants in terms of cost and performance.",
+            "for_whom": "Developers, Researchers",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/",
+            "audio": "audio/2026-12-18/en_2.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Research",
+            "topics": [
+              "AI Agents",
+              "Claude",
+              "Hypothesis Testing"
+            ],
+            "importance": 8,
+            "title": "Claude Conjectures: Anthropic allocates $100M for testing",
+            "summary": "Anthropic has invested $100 million to test hypotheses using 2.3 million AI-generated leads. This initiative pushes the boundaries of autonomous self-learning models.",
+            "simple_summary": "Anthropic has set aside a huge budget for AI to generate and test its own new ideas. They hope this will help the AI become smarter on its own.",
+            "why_it_matters": "It marks a shift where AI acts as a research partner capable of validating scientific hypotheses rather than just generating content.",
+            "for_whom": "Researchers, Founders",
+            "source": "Latent Space",
+            "url": "https://latent.space/p/ainews-claude-conjectures/",
+            "audio": "audio/2026-12-18/en_3.mp3"
+          },
+          {
+            "ai_tag": "OpenAI",
+            "category": "Product & Strategy",
+            "topics": [
+              "GPT-6.3",
+              "Privacy"
+            ],
+            "importance": 8,
+            "title": "GPT-6.3 Astra's capabilities spark controversy",
+            "summary": "OpenAI's new model, GPT-6.3 Astra, has gone viral for its handwriting and visual analysis skills. However, concerns regarding privacy and surveillance are mounting.",
+            "simple_summary": "OpenAI's latest AI can read handwriting from photos and analyze complex images. This has led to worries about whether people's private information is still safe.",
+            "why_it_matters": "As visual perception in AI grows, society needs to redefine the boundaries of personal privacy and security.",
+            "for_whom": "General Users, Ethics Experts",
+            "source": "The Verge",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+            "audio": "audio/2026-12-18/en_4.mp3"
+          },
+          {
+            "ai_tag": "Genel",
+            "category": "Research",
+            "topics": [
+              "Internet",
+              "Bots"
+            ],
+            "importance": 7,
+            "title": "Bots outnumber humans on the internet for the first time",
+            "summary": "According to Cloudflare data, bot traffic has surpassed human traffic on the internet. This shift creates significant pressure on the future of the web and content quality.",
+            "simple_summary": "More than half of the internet traffic is now created by automatic software called bots, not humans. This makes the internet feel more crowded but lonelier than ever before.",
+            "why_it_matters": "It proves that the digital ecosystem is shifting from being human-centric to machine-centric.",
+            "for_whom": "Internet Users, Digital Marketers, Companies",
+            "source": "MIT Tech Review",
+            "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+            "audio": "audio/2026-12-18/en_5.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Research",
+            "topics": [
+              "AI Agents",
+              "Automated Auditing",
+              "Agents"
+            ],
+            "importance": 7,
+            "title": "AI insiders propose using agents to audit other agents",
+            "summary": "A group including OpenAI and Anthropic staff is proposing the use of 'watchdog' AI agents to monitor and audit the behavior of powerful frontier models.",
+            "simple_summary": "Experts wanting to make AI safer are planning to use AI to watch other AI. These 'watchdog' agents will constantly check if the system is following the rules.",
+            "why_it_matters": "Using the technology itself to build oversight mechanisms is a turning point in addressing the risks of uncontrollable AI.",
+            "for_whom": "Ethics Experts, Companies, Developers",
+            "source": "WIRED",
+            "url": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
+            "audio": "audio/2026-12-18/en_6.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Product & Strategy",
+            "topics": [
+              "AI Agents",
+              "Perplexity",
+              "Research"
+            ],
+            "importance": 7,
+            "title": "Perplexity releases Hydra 1 Flash model",
+            "summary": "Perplexity has announced Hydra 1 Flash, a 321B parameter model optimized for web research at a very low cost. It is designed for agent-based research teams.",
+            "simple_summary": "Perplexity has launched a new AI model that can research the internet quickly and cheaply. It can work alone or as part of a team to solve complex research tasks.",
+            "why_it_matters": "Reducing the cost of research and data collection will enable wider enterprise adoption of AI.",
+            "for_whom": "Analysts, Researchers, Companies",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/",
+            "audio": "audio/2026-12-18/en_7.mp3"
+          }
+        ],
+        "tool_spotlight": {
+          "name": "OpenBot (CopilotKit)",
+          "best_for": "Secure and sandboxed enterprise agent development.",
+          "tip": "Self-host your agents on Kubernetes to ensure maximum data privacy."
+        },
+        "founder_story": {
+          "title": "Murati and the comeback of Thinking Machines",
+          "story": "After a challenging year, Mira Murati's Thinking Machines has successfully launched its first real-time AI model. This milestone demonstrates the company's resilience in overcoming crises and regaining momentum in the tech world. A successful product launch has restored team confidence and strengthened their market position."
+        },
+        "full_audio": "audio/2026-12-18/en_full.mp3"
+      }
+    },
     {
       "date": "2026-12-17",
       "tr": {
