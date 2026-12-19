@@ -1,6 +1,322 @@
 {
-  "updated_at": "2026-12-18",
+  "updated_at": "2026-12-19",
   "reports": [
+    {
+      "date": "2026-12-19",
+      "tr": {
+        "headline": "Canlı Etkileşim Çağı Başladı: OpenAI, Google ve Anthropic'ten Otonom Ajan ve Gerçek Zamanlı Video Hamlesi",
+        "tldr": "Yapay zeka sektörü metin tabanlı sohbetlerden eşzamanlı video, ses ve otonom araştırma ajanlarına hızla geçiş yapıyor. OpenAI ve Google tam çift yönlü canlı modellerini tanıtırken, Anthropic bilimsel keşifler yapan ajanlar için 100 milyon dolarlık fon açtı.",
+        "news": [
+          {
+            "ai_tag": "OpenAI",
+            "category": "Yeni Model",
+            "topics": [
+              "Canlı Video",
+              "Gerçek Zamanlı İletişim"
+            ],
+            "importance": 10,
+            "title": "OpenAI, Gerçek Zamanlı Görüntü ve Ses Sunan GPT-Live-1.2 Modelini Tanıttı",
+            "summary": "OpenAI, ChatGPT ve API kullanıcıları için tam çift yönlü (full-duplex) video desteğine sahip GPT-Live-1.2 modelini yayınladı. Model, kullanıcı konuşurken ortamı kameradan gerçek zamanlı izleyip gecikmesiz olarak yanıt verebiliyor.",
+            "simple_summary": "Artık telefonunuzun kamerasını açıp yapay zekaya bir nesneyi gösterirken aynı anda canlı olarak sohbet edebileceksiniz. Yapay zeka gördüklerini ve duyduklarını anında işleyip tıpkı bir insan gibi yanıt veriyor.",
+            "why_it_matters": "Metin ve gecikmeli ses aşaması geride kalırken, cihazların dünyayı insan gözüyle anlık algılayıp doğrudan etkileşime girdiği yeni bir multimedya çağı başlıyor.",
+            "for_whom": "Geliştiriciler, Son Kullanıcılar, Donanım Üreticileri, Girişimciler",
+            "source": "OpenAI News",
+            "url": "https://openai.com/index/introducing-gpt-live-1-2",
+            "audio": "audio/2026-12-19/tr_0.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Ajanları",
+            "topics": [
+              "AI Ajanları",
+              "Biyoloji",
+              "Bilimsel Ajanlar"
+            ],
+            "importance": 9,
+            "title": "Anthropic, Claude Tarafından Üretilen Hipotezleri Doğrulamak İçin 100 Milyon Dolar Hibe Dağıtıyor",
+            "summary": "Anthropic'in Claude tabanlı otonom ajanları biyoloji alanında on binlerce bilimsel varsayım ve keşif ipucu üretti. Şirket, bu teorilerin laboratuvar ortamında test edilmesi için bilim insanlarına toplam 100 milyon dolar hibe sağlayacağını duyurdu.",
+            "simple_summary": "Yapay zeka tıp ve biyoloji alanında binlerce yeni bilimsel fikir ve hipotez ortaya attı. Şirket, araştırmacıların bu fikirleri laboratuvarlarda deneyip doğrulaması için dev bir bütçe ayırdı.",
+            "why_it_matters": "Yapay zeka ajanları yalnızca veri özetlemekle kalmayıp doğrudan bilimsel keşif hipotezleri kurarak temel bilimlerin hızlanmasında kilit rol oynamaya başlıyor.",
+            "for_whom": "Bilim İnsanları, Biyoteknoloji Şirketleri, Araştırmacılar, Girişimciler",
+            "source": "The Verge AI",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+            "audio": "audio/2026-12-19/tr_1.mp3"
+          },
+          {
+            "ai_tag": "Google",
+            "category": "Yeni Model",
+            "topics": [
+              "Gemini Live",
+              "Doğal Konuşma"
+            ],
+            "importance": 9,
+            "title": "Google DeepMind, Gemini Live 1 ve Gemini Live Duplex 1'i Duyurdu",
+            "summary": "Google DeepMind, doğal ve kesintisiz konuşma sınırlarını genişleten Gemini Live 1 ve Gemini Live Duplex 1 modellerini tanıttı. Modeller, gerçek zamanlı sesli diyaloglarda duraksamaları ve kesintileri doğal bir biçimde yönetebiliyor.",
+            "simple_summary": "Google, insan gibi araya girilebilen ve anında konuşabilen yeni sesli yapay zeka modellerini çıkardı. Bu teknoloji sayesinde sesli asistanlarla konuşurken bekleme süresi tamamen ortadan kalkıyor.",
+            "why_it_matters": "Canlı ses ve diyalog alanında OpenAI ile DeepMind arasındaki rekabet, sesli asistanların günlük işlerde insan hızına ulaşmasını sağlıyor.",
+            "for_whom": "Müşteri Hizmetleri Ekipleri, Ürün Geliştiricileri, Mobil Kullanıcılar",
+            "source": "Google DeepMind",
+            "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+            "audio": "audio/2026-12-19/tr_2.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Araştırma",
+            "topics": [
+              "AI Ajanları",
+              "Otonom Araştırma",
+              "İnsan Denetimi"
+            ],
+            "importance": 8,
+            "title": "OpenAI, Ajan Tabanlı Araştırmalarda İnsan Denetimini Ölçen Yeni Çerçevesini Paylaştı",
+            "summary": "OpenAI, otonom kod ve deney ajanlarının aldığı kararları araştırmacıların ne kadar takip edebildiğini ölçümleyen bir çalışma yayınladı. Amaç, deney tasarlayan ajanların kontrol kaybı yaşamadan insan gözetiminde kalmasını sağlamak.",
+            "simple_summary": "Bilimsel araştırmalar yapan yapay zeka ajanlarının hata yapıp yapmadığını insanların ne kadar fark edebildiği test edildi. Böylece otonom sistemlerin kontrolden çıkmadan güvenle çalışması hedefleniyor.",
+            "why_it_matters": "Otonom yazılım ve araştırma ajanları karmaşıklaştıkça insan denetiminin (human-in-the-loop) bilimsel olarak doğrulanması kritik bir güvenlik standardı haline geliyor.",
+            "for_whom": "Yapay Zeka Araştırmacıları, Güvenlik Uzmanları, Mühendislik Yöneticileri",
+            "source": "OpenAI News",
+            "url": "https://openai.com/index/human-oversight-of-ai-research",
+            "audio": "audio/2026-12-19/tr_3.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Ürün & Strateji",
+            "topics": [
+              "AI Ajanları",
+              "Büyüme",
+              "GTM Stratejisi"
+            ],
+            "importance": 8,
+            "title": "Kyle Poyar: GTM Ekipleri Süreçlere Yapay Zeka Eklemek Yerine Otonom Modellere Geçiyor",
+            "summary": "Growth Unhinged bülteninde Kyle Poyar, başarılı şirketlerin eski pazarlama ve satış süreçlerine yapay zekayı yamamak yerine 'kendi kendini yöneten' (self-driving) ajan odaklı GTM sistemleri kurduğunu paylaştı. Bu sayede müşteri adayı tespiti ve etkileşimi tamamen otonom hale geliyor.",
+            "simple_summary": "Şirketler artık satış ve pazarlama işlerini adım adım elle yapmak yerine otonom yapay zeka sistemlerine devrediyor. Bu yaklaşım işleri çok daha hızlı ve hatasız büyütmeyi sağlıyor.",
+            "why_it_matters": "Geleneksel SaaS satış hunileri yerini doğrudan otonom ajanların yürüttüğü akıllı ve kişiselleştirilmiş büyüme mekanizmalarına bırakıyor.",
+            "for_whom": "Girişimciler, Büyüme (Growth) Liderleri, Satış ve Pazarlama Yöneticileri",
+            "source": "Growth Unhinged (Kyle Poyar)",
+            "url": "https://www.growthunhinged.com/p/self-driving-gtm",
+            "audio": "audio/2026-12-19/tr_4.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Yeni Model",
+            "topics": [
+              "AI Ajanları",
+              "Ses Modelleri",
+              "Gerçek Zamanlı API"
+            ],
+            "importance": 7,
+            "title": "Meta, Dakikası 2 Sente Çalışan Muse Realtime Voice Modelini Erişime Açtı",
+            "summary": "Meta, konuşmadan konuşmaya (speech-to-speech) çalışan Muse Realtime Voice modelini API üzerinden yayınladı. Dakikası 0.02 dolar gibi son derece düşük bir maliyetle sunulan model, arka planda bağımsız ajanlar işlem yaparken eşzamanlı ses üretebiliyor.",
+            "simple_summary": "Meta, arka planda işlemler sürerken insanla çok ucuza ve akıcı bir şekilde konuşabilen yeni sesli yapay zekasını tanıttı. Dakikası sadece 2 sent olan bu sistem, sesli yapay zekayı herkes için erişilebilir kılıyor.",
+            "why_it_matters": "Düşük maliyetli ses modelleri, yapay zeka çağrı merkezlerinin ve sesli müşteri ajanlarının kitlesel benimsenmesini hızlandıracaktır.",
+            "for_whom": "Geliştiriciler, Çağrı Merkezi Çözüm Ortakları, Girişimciler",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/",
+            "audio": "audio/2026-12-19/tr_5.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Araç",
+            "topics": [
+              "AI Ajanları",
+              "Kodlama Ajanları",
+              "Geliştirici Araçları"
+            ],
+            "importance": 7,
+            "title": "Yazılım Ekipleri İçin Kodlama Ajanlarında Alternatif Arayışı Hızlandı",
+            "summary": "Kilo Code'un v7 sürümündeki mimari değişiklikler sonrası geliştiriciler stabil ve açık kaynak kodlama ajanlarına yöneliyor. Ajan tabanlı kodlama araçlarında güvenilirlik, lisans şeffaflığı ve model esnekliği seçim kriterlerinin merkezine oturdu.",
+            "simple_summary": "Yazılımcılar kod yazan yapay zeka yardımcılarında yaşanan değişiklikler nedeniyle daha esnek ve güvenilir yeni araçlara geçiş yapıyor. Ajanların hata yapmadan kod yazması geliştiriciler için kritik önem taşıyor.",
+            "why_it_matters": "Yazılım üretiminin büyük bir kısmı otonom ajanlara devredilirken geliştiriciler kararlı ve lisansı net araç ekosistemlerine öncelik veriyor.",
+            "for_whom": "Yazılım Geliştiricileri, CTO'lar, Mühendislik Ekipleri",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/",
+            "audio": "audio/2026-12-19/tr_6.mp3"
+          },
+          {
+            "ai_tag": "Genel",
+            "category": "Ürün & Strateji",
+            "topics": [
+              "Kurumsal Entegrasyon",
+              "Organizasyonel Boşluk"
+            ],
+            "importance": 7,
+            "title": "Ethan Mollick: Tek Kişilik Yapay Zeka Araçları Şirketlerin Çok Oyunculu Dünyasına Uymuyor",
+            "summary": "Wharton profesörü Ethan Mollick 'Kurumsal Yapay Zeka Boşluğu' başlıklı analizinde, yapay zekanın çoğunlukla tek kişilik verimlilik için optimize edildiğini, ekiplerin ortak çalışma kültürüne entegre edilmekte zorlandığını vurguladı.",
+            "simple_summary": "Yapay zeka bireysel olarak çalışanların işini çok kolaylaştırsa da büyük şirketlerin ekip çalışmasına tam olarak uyum sağlayamıyor. Bu durum, şirketlerin yapay zekadan tam verim almasını engelliyor.",
+            "why_it_matters": "Gelecek dönemde sadece iyi çalışan modeller değil, şirket içi iş akışlarını kolektif olarak koordine edebilen ajan ağları öne çıkacak.",
+            "for_whom": "Şirket Yöneticileri, İK ve Operasyon Liderleri, Kurucular",
+            "source": "One Useful Thing (Ethan Mollick)",
+            "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+            "audio": "audio/2026-12-19/tr_7.mp3"
+          }
+        ],
+        "tool_spotlight": {
+          "name": "Meta Muse Realtime Voice",
+          "best_for": "Arka planda otonom ajan çalışırken eşzamanlı, düşük gecikmeli ve uygun maliyetli sesli diyalog yürütme",
+          "tip": "Mevcut müşteri destek botlarınıza dakikası sadece 0.02 dolara çalışan bu API'yi bağlayarak kullanıcıları bekletmeden anlık yanıt veren sesli asistanlar kurgulayabilirsiniz."
+        },
+        "founder_story": {
+          "title": "Gamma: İçerik Üreticileriyle 0'dan 100 Milyon Dolar ARR'a Ulaşma",
+          "story": "Yapay zeka destekli sunum aracı Gamma, geleneksel reklam harcamaları yerine doğrudan tasarım ve üretkenlik alanındaki içerik üreticileriyle iş birliği kurdu. Her üç yeni kullanıcıdan birini bu creator ortaklıkları sayesinde kazanan şirket, sıfırdan 100 milyon dolar yıllık yinelenen gelire (ARR) ulaştı. Ürünü kullanıcıların gözü önünde canlı canlı deneyimletmek, B2B SaaS alanında en güçlü büyüme kaldıracı olmaya devam ediyor."
+        },
+        "full_audio": "audio/2026-12-19/tr_full.mp3"
+      },
+      "en": {
+        "headline": "The Era of Live Interaction Arrives: OpenAI, Google, and Anthropic Advance Real-Time Video and Autonomous Agents",
+        "tldr": "The AI industry is rapidly shifting from text prompts to real-time full-duplex video, voice, and autonomous science agents. While OpenAI and Google released live interaction models, Anthropic launched a $100M grant to validate AI-generated biology hypotheses.",
+        "news": [
+          {
+            "ai_tag": "OpenAI",
+            "category": "New Model",
+            "topics": [
+              "Live Video",
+              "Real-Time Interaction"
+            ],
+            "importance": 10,
+            "title": "OpenAI Introduces GPT-Live-1.2 with Full-Duplex Video",
+            "summary": "OpenAI has officially launched GPT-Live-1.2 for ChatGPT and the API, enabling full-duplex video interaction. The model can see what users share on camera while listening and responding without conversational latency.",
+            "simple_summary": "You can now point your phone camera at anything and talk to the AI in real time. It sees what you see and talks back instantly just like a person on a video call.",
+            "why_it_matters": "Moving beyond text chat, real-time visual perception allows AI models to assist humans in physical environments instantly.",
+            "for_whom": "Developers, End Users, Hardware Makers, Founders",
+            "source": "OpenAI News",
+            "url": "https://openai.com/index/introducing-gpt-live-1-2",
+            "audio": "audio/2026-12-19/en_0.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Agents",
+            "topics": [
+              "AI Agents",
+              "Biology",
+              "Scientific Agents"
+            ],
+            "importance": 9,
+            "title": "Anthropic Offers $100M in Grants to Test Claude's Scientific Discoveries",
+            "summary": "Anthropic announced that Claude agents have generated tens of thousands of potential biology discoveries and conjectures. To validate these hypotheses in physical wet labs, the company is committing up to $100 million in grants to scientists.",
+            "simple_summary": "AI agents have generated thousands of brand new scientific ideas in biology. Anthropic is giving $100M to scientists so they can test these ideas in real laboratories.",
+            "why_it_matters": "Autonomous agents are transitioning from data assistants into active hypothesis generators, accelerating the scientific discovery loop.",
+            "for_whom": "Scientists, Biotech Companies, Researchers, Founders",
+            "source": "The Verge AI",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+            "audio": "audio/2026-12-19/en_1.mp3"
+          },
+          {
+            "ai_tag": "Google",
+            "category": "New Model",
+            "topics": [
+              "Gemini Live",
+              "Natural Voice"
+            ],
+            "importance": 9,
+            "title": "Google DeepMind Unveils Gemini Live 1 and Gemini Live Duplex 1",
+            "summary": "Google DeepMind announced Gemini Live 1 and Gemini Live Duplex 1 to push the frontier of natural audio conversations. The models handle natural turn-taking, background interruptions, and expressive two-way voice streaming.",
+            "simple_summary": "Google released two new voice models that let you have realistic, fluid conversations without waiting. You can interrupt the AI naturally and it will adapt immediately.",
+            "why_it_matters": "The race for zero-latency speech interfaces between DeepMind and OpenAI makes voice-first agent interactions the new standard.",
+            "for_whom": "Customer Support Teams, Product Engineers, Mobile Users",
+            "source": "Google DeepMind",
+            "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+            "audio": "audio/2026-12-19/en_2.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Research",
+            "topics": [
+              "AI Agents",
+              "Autonomous Research",
+              "Human Oversight"
+            ],
+            "importance": 8,
+            "title": "OpenAI Publishes Framework to Measure Human Oversight of AI Agents",
+            "summary": "OpenAI released research detailing how human oversight is tracked when Codex and autonomous agents design experiments. The study evaluates how frequently human scientists successfully spot sub-optimal agent decisions during execution.",
+            "simple_summary": "Researchers tested how well humans can watch over AI agents that run their own experiments. This ensures autonomous agents do not make dangerous or incorrect choices unnoticed.",
+            "why_it_matters": "As autonomous coding and research agents handle more end-to-end tasks, reliable oversight mechanisms are vital for safety.",
+            "for_whom": "AI Researchers, Safety Engineers, Engineering Leaders",
+            "source": "OpenAI News",
+            "url": "https://openai.com/index/human-oversight-of-ai-research",
+            "audio": "audio/2026-12-19/en_3.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Product & Strategy",
+            "topics": [
+              "AI Agents",
+              "Growth",
+              "GTM Strategy"
+            ],
+            "importance": 8,
+            "title": "Kyle Poyar: Top Teams Shift from Bolting AI to Self-Driving GTM",
+            "summary": "In Growth Unhinged, Kyle Poyar highlights that leading tech companies no longer simply attach AI copilots onto legacy workflows. Instead, they build self-driving, agentic go-to-market systems that autonomously qualify and nurture prospects.",
+            "simple_summary": "Companies are replacing old sales checklists with smart, independent AI systems. These autonomous tools find customers and manage conversations automatically.",
+            "why_it_matters": "Sales and marketing architectures are shifting from human-driven pipelines toward autonomous agent networks that scale efficiently.",
+            "for_whom": "Founders, Growth Leaders, B2B Sales & Marketing Teams",
+            "source": "Growth Unhinged (Kyle Poyar)",
+            "url": "https://www.growthunhinged.com/p/self-driving-gtm",
+            "audio": "audio/2026-12-19/en_4.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "New Model",
+            "topics": [
+              "AI Agents",
+              "Voice Models",
+              "Real-Time API"
+            ],
+            "importance": 7,
+            "title": "Meta Releases Muse Realtime Voice at $0.02 Per Minute",
+            "summary": "Meta introduced Muse Realtime Voice, a speech-to-speech model available on the Meta Model API. At just $0.02 per minute, it can carry natural conversations while background agents or custom models execute workflows.",
+            "simple_summary": "Meta launched an ultra-cheap voice AI that costs only 2 cents per minute to talk with. It can speak fluently while doing complex tasks in the background.",
+            "why_it_matters": "Dramatically lower API pricing for speech-to-speech models lowers the barrier for widespread deployment of voice agents.",
+            "for_whom": "Developers, Contact Centers, SaaS Builders",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/",
+            "audio": "audio/2026-12-19/en_5.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Tool",
+            "topics": [
+              "AI Agents",
+              "Coding Agents",
+              "Developer Tools"
+            ],
+            "importance": 7,
+            "title": "Developers Evaluate Alternatives as Coding Agents Reshuffle",
+            "summary": "Following recent framework rewrites in tools like Kilo Code, software developers are actively exploring verified, stable coding agent alternatives. Stability, clear licensing, and reliable automated refactoring are driving developer migrations.",
+            "simple_summary": "Software engineers are switching to more stable AI coding assistants after unexpected updates disrupted older tools. Having reliable tools that write bug-free code is becoming essential.",
+            "why_it_matters": "Software development is shifting toward autonomous agentic maintenance, making tool reliability and vendor lock-in key concerns.",
+            "for_whom": "Software Engineers, CTOs, Engineering Teams",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/",
+            "audio": "audio/2026-12-19/en_6.mp3"
+          },
+          {
+            "ai_tag": "Genel",
+            "category": "Product & Strategy",
+            "topics": [
+              "Enterprise AI",
+              "Organizational Gap"
+            ],
+            "importance": 7,
+            "title": "Ethan Mollick: Single-Player AI Struggles in a Multiplayer World",
+            "summary": "Wharton professor Ethan Mollick explored 'The Organizational AI Gap', noting that while AI dramatically boosts individual performance, enterprise organizations lack systems to coordinate shared, multiplayer intelligence.",
+            "simple_summary": "AI tools work great when used by one person alone, but they struggle to help entire company teams work together. Companies must rethink team structures to truly benefit from AI.",
+            "why_it_matters": "Unlocking the next wave of corporate productivity requires collaborative AI systems rather than siloed personal productivity assistants.",
+            "for_whom": "Business Executives, HR & Operations Leaders, Founders",
+            "source": "One Useful Thing (Ethan Mollick)",
+            "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap"
+          }
+        ],
+        "tool_spotlight": {
+          "name": "Meta Muse Realtime Voice",
+          "best_for": "Low-latency, ultra-cheap voice interactions while background agents execute backend tasks",
+          "tip": "Hook your existing customer service agents into this API at $0.02/min to deliver natural, interruption-friendly voice calls without blowing up infrastructure costs."
+        },
+        "founder_story": {
+          "title": "Gamma: How Creator Partnerships Drove $0 to $100M ARR",
+          "story": "Instead of relying purely on expensive performance marketing, AI presentation platform Gamma partnered with creators in design and productivity. Creators brought in 1 out of every 3 new user signups, accelerating the company from zero to $100M ARR. Showing real product utility through authentic community voices remains one of the most effective scaling levers in AI software."
+        },
+        "full_audio": "audio/2026-12-19/en_full.mp3"
+      }
+    },
     {
       "date": "2026-12-18",
       "tr": {
