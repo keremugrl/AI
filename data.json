@@ -1,6 +1,324 @@
 {
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-20",
   "reports": [
+    {
+      "date": "2026-12-20",
+      "tr": {
+        "headline": "OpenAI ve Google gerçek zamanlı video ajanlarıyla 'Canlı Etkileşim' çağını başlattı",
+        "tldr": "Yapay zeka sektörü metin tabanlı sohbet pencerelerini terk ederek kesintisiz ses ve canlı görüntü işleyen otonom ajanlara geçiyor. OpenAI'ın GPT-Live-1.2 ve Google'ın Gemini Live Duplex modelleriyle birlikte işletmelerde kendi kendine çalışan otonom satış ve operasyon sistemleri hız kazandı.",
+        "news": [
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Yeni Model",
+            "topics": [
+              "AI Ajanları",
+              "Canlı Video",
+              "Gerçek Zamanlı İletişim"
+            ],
+            "importance": 10,
+            "title": "OpenAI, tam çift yönlü video yeteneğine sahip GPT-Live-1.2 modelini duyurdu",
+            "summary": "OpenAI, ChatGPT ve API kullanıcıları için tam çift yönlü (full-duplex) video ve ses desteği sunan GPT-Live-1.2 modelini yayınladı. Model, kullanıcının paylaştığı ekranı veya kamera görüntüsünü eş zamanlı izlerken sıfıra yakın gecikmeyle yanıt verebiliyor.",
+            "simple_summary": "Yapay zeka artık kameranızdan veya ekranınızdan ne yaptığınızı anlık olarak görüp sizinle canlı insan gibi konuşabiliyor. Konuşurken sözünü kesebilir ve sanki yanınızdaki bir uzmanmış gibi anında geri bildirim alabilirsiniz.",
+            "why_it_matters": "Gecikmesiz çift yönlü canlı etkileşim, yapay zekayı pasif bir soru-cevap aracından gerçek zamanlı bir iş ortağına ve asistana dönüştürüyor.",
+            "for_whom": "Geliştiriciler, Müşteri Hizmetleri Ekipleri, Ürün Yöneticileri, Girişimciler",
+            "source": "OpenAI News",
+            "url": "https://openai.com/index/introducing-gpt-live-1-2",
+            "audio": "audio/2026-12-20/tr_0.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Ajanları",
+            "topics": [
+              "AI Ajanları",
+              "Otonom Bilgisayar Kullanımı",
+              "Masaüstü Ajanları"
+            ],
+            "importance": 9,
+            "title": "ChatGPT'nin bilgisayarı yöneten 'Skydive' sesli ajan modu Windows'a geldi",
+            "summary": "OpenAI'ın bilgisayar ekranını okuyup uygulamaları doğrudan kontrol edebilen Skydive sesli kontrol modu macOS'in ardından Windows masaüstü uygulamasına da sunuldu. Sistem, kullanıcı adına form doldurma, pazarlık yapma ve çok adımlı görevleri yerine getirme yeteneğine sahip.",
+            "simple_summary": "Yapay zeka artık sadece bilgisayar ekranınıza bakmakla kalmıyor, farenizi ve klavyenizi kullanarak sizin yerinize işlerinizi yapıyor. Sadece sesinizle söyleyerek internetten alışveriş yaptırabilir veya belgelerinizi düzenletebilirsiniz.",
+            "why_it_matters": "Ajanların doğrudan işletim sistemlerini yönetebilmesi, yazılımların arayüz mimarilerini ve günlük beyaz yaka iş akışlarını temelden değiştiriyor.",
+            "for_whom": "Tüm Bilgisayar Kullanıcıları, Ofis Çalışanları, Yazılımcılar, Yöneticiler",
+            "source": "The Verge AI",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+            "audio": "audio/2026-12-20/tr_1.mp3"
+          },
+          {
+            "ai_tag": "Google",
+            "category": "Yeni Model",
+            "topics": [
+              "Gemini Live",
+              "Ses ve Görüntü"
+            ],
+            "importance": 9,
+            "title": "Google DeepMind, Gemini Live 1 ve Gemini Live Duplex 1 modellerini tanıttı",
+            "summary": "Google DeepMind, konuşma frontier'ını genişleten Gemini Live 1 ve çift yönlü etkileşim yeteneğine sahip Gemini Live Duplex 1 modellerini duyurdu. Modeller doğal konuşma ritmi, anlık araya girme toleransı ve çok modlu algılama üzerine optimize edildi.",
+            "simple_summary": "Google, insan gibi duraklamadan, lafınızı kesmeden ve ortamdaki ses tonunuzu anlayarak konuşabilen yeni sesli yapay zekasını çıkardı. Konuşurken siz araya girseniz bile kafası karışmadan yanıt vermeye devam ediyor.",
+            "why_it_matters": "OpenAI ile Google arasındaki gerçek zamanlı multimodal etkileşim rekabeti, sesli asistan pazarındaki kalite çıtasını hızla yukarı çekiyor.",
+            "for_whom": "Geliştiriciler, Donanım Üreticileri, Yapay Zeka Araştırmacıları",
+            "source": "Google DeepMind",
+            "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+            "audio": "audio/2026-12-20/tr_2.mp3"
+          },
+          {
+            "ai_tag": "Anthropic",
+            "category": "Araştırma",
+            "topics": [
+              "Claude Conjectures",
+              "Bilimsel Keşif"
+            ],
+            "importance": 8,
+            "title": "Anthropic, yapay zekanın ürettiği bilimsel hipotezleri test etmek için 100 milyon dolar ayırıyor",
+            "summary": "Anthropic, 'Claude Conjectures' programı kapsamında model tarafından üretilen 2,3 milyon araştırma fikrini doğrulamak amacıyla 100 milyon dolara kadar bütçe açtığını duyurdu. Program, henüz yayınlanmamış Model 7 mimarisinin ilk sonuçlarını ve bilimsel keşif potansiyelini sergiliyor.",
+            "simple_summary": "Anthropic'in yapay zekası bilim insanları için 2 milyondan fazla yeni araştırma fikri ve teori üretti. Şirket, bu teorilerin laboratuvarlarda gerçekten çalışıp çalışmadığını kanıtlamak için 100 milyon dolarlık dev bir fon kurdu.",
+            "why_it_matters": "Yapay zekanın sadece var olan bilgiyi özetlemek yerine sıfırdan doğrulanabilir bilimsel teoriler üretmeye başlaması AGI yolunda kritik bir eşiktir.",
+            "for_whom": "Bilim İnsanları, Araştırmacılar, Biyoteknoloji ve Malzeme Bilimi Girişimcileri",
+            "source": "Latent Space",
+            "url": "https://latent.space/p/ainews-claude-conjectures/",
+            "audio": "audio/2026-12-20/tr_3.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Araç",
+            "topics": [
+              "AI Ajanları",
+              "Kurumsal Veri",
+              "Ajan Mimarisi"
+            ],
+            "importance": 8,
+            "title": "Databricks, kurumsal ajanlar için 'Unity Ontology' bağlam katmanını açık kaynak yaptı",
+            "summary": "Databricks, Genie kurumsal yapay zeka ajanlarının arkasındaki anlamsal bağlam katmanı olan Unity Ontology'yi açık kaynak olarak sundu. Bu altyapı, kurumsal veri modellerinin ve iş kurallarının yapay zeka ajanları tarafından hatasız anlaşılmasını sağlıyor.",
+            "simple_summary": "Büyük şirketlerin verileri genelde çok karmaşıktır ve yapay zeka ajanları şirket verilerini okurken hata yapabilir. Databricks'in ücretsiz açtığı bu araç, yapay zekanın şirket kurallarını ve tablolarını tıpkı kıdemli bir çalışan gibi doğru anlamasına yardımcı oluyor.",
+            "why_it_matters": "Ajanların kurumsal veritabanlarında güvenilir işlem yapabilmesi için anlamsal bir standart sunarak kurumsal ajan benimsemesini hızlandırıyor.",
+            "for_whom": "Veri Mühendisleri, Kurumsal Mimarlar, CTO'lar, Ajan Geliştiricileri",
+            "source": "Latent Space",
+            "url": "https://latent.space/p/databricks-unity-ontology/",
+            "audio": "audio/2026-12-20/tr_4.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Ürün & Strateji",
+            "topics": [
+              "AI Ajanları",
+              "Otonom Satış",
+              "GTM Stratejisi"
+            ],
+            "importance": 8,
+            "title": "B2B'de yeni dönem: Eski süreçlere yapay zeka eklemek yerine 'Otonom GTM' sistemleri kuruluyor",
+            "summary": "Büyüme uzmanı Kyle Poyar'ın analizine göre, önde gelen SaaS şirketleri klasik satış süreçlerine chatbot eklemek yerine uçtan uca kendi kendine çalışan pazara gidiş (GTM) sistemleri inşa ediyor. Müşteri adayı tespitinden kişiselleştirilmiş demoya kadar tüm adımlar ajan zincirleriyle otomatize ediliyor.",
+            "simple_summary": "Artık başarılı şirketler personellerine yapay zeka kullandırmakla yetinmiyor, satış ve pazarlamayı baştan sona tek başına yürüten yapay zeka sistemleri kuruyor. Bu sistemler müşteriyi buluyor, mesaj atıyor ve hatta ürünü tanıtıp satışı kapatıyor.",
+            "why_it_matters": "Yazılım şirketlerinin büyüme dinamikleri radikal bir şekilde değişiyor; minimum insan gücüyle yüz milyonlarca dolarlık ciroya ulaşmak standart hale geliyor.",
+            "for_whom": "B2B Kurucuları, Satış ve Pazarlama Yöneticileri, Büyüme Ekipleri",
+            "source": "Growth Unhinged (Kyle Poyar)",
+            "url": "https://www.growthunhinged.com/p/self-driving-gtm",
+            "audio": "audio/2026-12-20/tr_5.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Araştırma",
+            "topics": [
+              "AI Ajanları",
+              "Model İnce Ayar",
+              "Otonom Optimizasyon"
+            ],
+            "importance": 7,
+            "title": "Google Research, modelleri otonom eğiten 'Model Specializer' ajan sistemini tanıttı",
+            "summary": "Google Research, büyük dil modellerinin ince ayar (fine-tuning) süreçlerini yöneten deneysel bir ajan sistemi duyurdu. Sistem, denetimli eğitim ve prompt optimizasyonu arasında otonom karar vererek modellerin test performansını yüzde 76 oranında artırdı.",
+            "simple_summary": "Yapay zekayı eğitmek normalde uzman mühendislerin haftalarca deneme yanılma yapmasını gerektirir. Google'ın yeni geliştirdiği ajan, diğer yapay zekaları kendi kendine inceleyip eksiklerini tespit ederek en iyi şekilde eğitiyor.",
+            "why_it_matters": "Model geliştirme süreçlerinin bizzat yapay zeka ajanları tarafından optimize edilmesi, Ar-Ge maliyetlerini ve zamanını önemli ölçüde düşürüyor.",
+            "for_whom": "Makine Öğrenimi Mühendisleri, Yapay Zeka Araştırmacıları, MLOps Ekipleri",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/",
+            "audio": "audio/2026-12-20/tr_6.mp3"
+          },
+          {
+            "ai_tag": "Genel",
+            "category": "Ürün & Strateji",
+            "topics": [
+              "Kurumsal Adaptasyon",
+              "Organizasyonel Verimlilik"
+            ],
+            "importance": 7,
+            "title": "Ethan Mollick: Şirketler tek kişilik yapay zeka kullanımından çok oyunculu sisteme geçemiyor",
+            "summary": "Prof. Ethan Mollick, bireysel çalışanların yapay zeka sayesinde süper üretken hale geldiğini ancak kurumların bu kazanımları ortak bir iş akışına entegre edemediğini belirtti. 'Organizasyonel YZ Uçurumu', şirketlerin silo araçlar yüzünden gerçek verimlilik sıçramasını kaçırmasına neden oluyor.",
+            "simple_summary": "Çalışanlar tek başlarına yapay zekayı çok iyi kullanarak işlerini hızlandırıyor ama şirket yönetimleri bu araçları ortak bir sistem haline getiremiyor. Sonuçta herkes kendi köşesinde ayrı bir yapay zeka kullanıyor ve şirket bütününde beklenen devasa verimlilik artışı yakalanamıyor.",
+            "why_it_matters": "Yapay zekanın gerçek ekonomik değeri bireysel chat kullanımında değil, ekiplerin birbirine bağlı ortak ajan süreçleri kurmasında yatıyor.",
+            "for_whom": "CEO'lar, İK Yöneticileri, Operasyon Liderleri, Takım Yöneticileri",
+            "source": "One Useful Thing (Ethan Mollick)",
+            "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+            "audio": "audio/2026-12-20/tr_7.mp3"
+          }
+        ],
+        "tool_spotlight": {
+          "name": "Inworld Realtime STT-1.5",
+          "best_for": "Ultra düşük gecikmeli (58 ms) sesli yapay zeka ajanları geliştirmek",
+          "tip": "Müşteri hizmetleri botlarınıza veya sesli ajanlarınıza entegre ederek konuşma araya girme (interruption) süresini sıfıra indirip insan doğallığında diyaloglar yakalayabilirsiniz."
+        },
+        "founder_story": {
+          "title": "Gamma: İçerik Üreticileriyle 0'dan 100 Milyon Dolar ARR'a",
+          "story": "Geleneksel slayt hazırlama alışkanlıklarını yapay zeka ile yıkan Gamma, 0'dan 100 milyon dolar yıllık tekrarlayan gelire (ARR) ulaşarak rekor kırdı. Ekip, bütçesini pahalı reklamlara gömmek yerine doğrudan içerik üreticileri ve kullanıcı topluluklarıyla organik büyüme motoru kurdu. Yeni kayıt olan her 3 kullanıcıdan birinin üretici içerikleri sayesinde geldiğini kanıtlayan şirket, ürün odaklı büyümede (PLG) yeni bir standart belirledi."
+        },
+        "full_audio": "audio/2026-12-20/tr_full.mp3"
+      },
+      "en": {
+        "headline": "OpenAI and Google usher in the 'Live Interaction' era with real-time video agents",
+        "tldr": "AI is shifting rapidly from standard text chatboxes to autonomous agents that process live video and bidirectional audio without delay. With OpenAI's GPT-Live-1.2 and Google's Gemini Live Duplex, autonomous go-to-market and operational agents are entering the mainstream.",
+        "news": [
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "New Model",
+            "topics": [
+              "AI Agents",
+              "Live Video",
+              "Real-Time Interaction"
+            ],
+            "importance": 10,
+            "title": "OpenAI introduces GPT-Live-1.2 with full-duplex video and audio",
+            "summary": "OpenAI rolled out GPT-Live-1.2 for ChatGPT and API developers, featuring native full-duplex video and voice capabilities. The model watches screens or live camera feeds and responds in real time with near-zero latency.",
+            "simple_summary": "AI can now watch your camera or screen live and talk with you just like a real person sitting next to you. You can interrupt it anytime, and it responds immediately without awkward delays.",
+            "why_it_matters": "Real-time multimodal interaction turns AI from a passive question-answering tool into an active collaborator and copilot.",
+            "for_whom": "Developers, Customer Support Teams, Product Managers, Founders",
+            "source": "OpenAI News",
+            "url": "https://openai.com/index/introducing-gpt-live-1-2",
+            "audio": "audio/2026-12-20/en_0.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Agents",
+            "topics": [
+              "AI Agents",
+              "Computer Use",
+              "Desktop Agents"
+            ],
+            "importance": 9,
+            "title": "ChatGPT's 'Skydive' voice and computer control mode launches on Windows",
+            "summary": "OpenAI brought its Skydive computer-control voice mode to Windows desktop apps following its macOS launch. The autonomous agent can view the screen, click buttons, fill out forms, and execute complex cross-application tasks.",
+            "simple_summary": "AI can now control your mouse and keyboard on your Windows PC to do tasks for you. You just talk to it, and it browses websites, enters data, or edits files on your screen.",
+            "why_it_matters": "Direct OS-level agency fundamentally alters desktop software interfaces and everyday knowledge-work productivity.",
+            "for_whom": "PC Users, Knowledge Workers, Software Engineers, Enterprise Teams",
+            "source": "The Verge AI",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+            "audio": "audio/2026-12-20/en_1.mp3"
+          },
+          {
+            "ai_tag": "Google",
+            "category": "New Model",
+            "topics": [
+              "Gemini Live",
+              "Speech & Vision"
+            ],
+            "importance": 9,
+            "title": "Google DeepMind unveils Gemini Live 1 and Gemini Live Duplex 1",
+            "summary": "Google DeepMind expanded its conversational frontier by launching Gemini Live 1 and full-duplex Gemini Live Duplex 1. The models are optimized for natural conversational cadence, smooth turn-taking, and robust interruption handling.",
+            "simple_summary": "Google released a new voice AI that talks smoothly without awkward pauses. It listens to your tone and keeps conversation flowing even if you interrupt it mid-sentence.",
+            "why_it_matters": "Intensifying competition between Google and OpenAI is rapidly elevating voice agents into fluent everyday companions.",
+            "for_whom": "Developers, Hardware Creators, AI Researchers",
+            "source": "Google DeepMind",
+            "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+            "audio": "audio/2026-12-20/en_2.mp3"
+          },
+          {
+            "ai_tag": "Anthropic",
+            "category": "Research",
+            "topics": [
+              "Claude Conjectures",
+              "Scientific Discovery"
+            ],
+            "importance": 8,
+            "title": "Anthropic commits up to $100M to test 2.3 million AI-generated research hypotheses",
+            "summary": "Anthropic unveiled 'Claude Conjectures', committing up to $100M to experimentally validate 2.3 million scientific research leads generated by its models. The program offers an early glimpse into the reasoning capabilities of its unreleased Model 7 architecture.",
+            "simple_summary": "Anthropic's AI came up with over 2 million novel scientific theories and research leads. The company is now funding real-world lab experiments with up to $100 million to test if they work.",
+            "why_it_matters": "AI moving from summarizing existing knowledge to formulating novel, testable scientific hypotheses marks a critical milestone toward true AGI.",
+            "for_whom": "Scientists, Academic Researchers, Biotech & Deeptech Founders",
+            "source": "Latent Space",
+            "url": "https://latent.space/p/ainews-claude-conjectures/",
+            "audio": "audio/2026-12-20/en_3.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Tool",
+            "topics": [
+              "AI Agents",
+              "Enterprise Data",
+              "Agent Architecture"
+            ],
+            "importance": 8,
+            "title": "Databricks open-sources Unity Ontology as context layer for enterprise agents",
+            "summary": "Databricks has open-sourced Unity Ontology, the semantic context layer powering its Genie enterprise agents. This layer enables autonomous agents to interpret business definitions and enterprise relational schemas with high accuracy.",
+            "simple_summary": "Company databases are usually messy, making it easy for AI agents to get confused and make mistakes. This new open tool acts as a clear rulebook so AI agents can query company data safely and accurately.",
+            "why_it_matters": "Establishing standard semantic layers is essential for building autonomous enterprise agents that businesses can actually trust.",
+            "for_whom": "Data Engineers, Enterprise Architects, CTOs, AI Agent Builders",
+            "source": "Latent Space",
+            "url": "https://latent.space/p/databricks-unity-ontology/",
+            "audio": "audio/2026-12-20/en_4.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Product & Strategy",
+            "topics": [
+              "AI Agents",
+              "Autonomous Sales",
+              "GTM Strategy"
+            ],
+            "importance": 8,
+            "title": "Self-driving GTM: Top B2B companies replace bolted-on AI with autonomous workflows",
+            "summary": "Analysis by Kyle Poyar highlights that leading SaaS organizations are ditching basic chatbot add-ons in favor of full self-driving go-to-market systems. Autonomous agent pipelines now handle prospecting, enriched outreach, and tailored product demos end-to-end.",
+            "simple_summary": "Leading software companies are no longer just asking employees to use ChatGPT for small tasks. Instead, they are building automated AI systems that find leads, write emails, and close deals on their own.",
+            "why_it_matters": "Software growth playbooks are transforming as lean teams hit massive ARR benchmarks powered primarily by agent-driven sales funnels.",
+            "for_whom": "B2B Founders, Revenue Leaders, Growth Marketers, Sales Teams",
+            "source": "Growth Unhinged (Kyle Poyar)",
+            "url": "https://www.growthunhinged.com/p/self-driving-gtm",
+            "audio": "audio/2026-12-20/en_5.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Research",
+            "topics": [
+              "AI Agents",
+              "Model Fine-Tuning",
+              "Autonomous Optimization"
+            ],
+            "importance": 7,
+            "title": "Google Research introduces Model Specializer for autonomous LLM fine-tuning",
+            "summary": "Google Research revealed Model Specializer, an agentic system that automates the fine-tuning of language models. By autonomously deciding between supervised fine-tuning and prompt optimization, it improved held-out benchmark scores across 76% of simulated runs.",
+            "simple_summary": "Training AI models usually requires human engineers to run endless tests by hand. Google built an AI agent that automatically tests and trains other AI models to make them much smarter.",
+            "why_it_matters": "Automating post-training and alignment via agentic loops significantly lowers R&D friction and model optimization costs.",
+            "for_whom": "Machine Learning Engineers, AI Researchers, MLOps Practitioners",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/",
+            "audio": "audio/2026-12-20/en_6.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Product & Strategy",
+            "topics": [
+              "AI Agents",
+              "Enterprise Adoption",
+              "Workplace Productivity"
+            ],
+            "importance": 7,
+            "title": "Ethan Mollick highlights 'The Organizational AI Gap': Single-player gains vs team silos",
+            "summary": "Ethan Mollick argues that while individual professionals are experiencing massive productivity leaps using AI, organizations struggle to weave these into shared workflows. This gap leaves companies full of isolated power users while overall enterprise collaboration remains stagnant.",
+            "simple_summary": "Individual employees are using AI to get their personal work done much faster, but whole companies fail to connect these tools together. Without unified team systems, businesses miss out on the real power of artificial intelligence.",
+            "why_it_matters": "Sustainable competitive advantage comes from rewiring company-wide collaborative workflows, not isolated personal AI prompts.",
+            "for_whom": "CEOs, People Ops Leaders, Operations Directors, Team Managers",
+            "source": "One Useful Thing (Ethan Mollick)",
+            "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+            "audio": "audio/2026-12-20/en_7.mp3"
+          }
+        ],
+        "tool_spotlight": {
+          "name": "Inworld Realtime STT-1.5",
+          "best_for": "Ultra-low latency (58 ms) streaming speech-to-text for interactive voice agents",
+          "tip": "Use its streaming API with integrated turn-detection to create voice agents that react to human speech without awkward pauses or delay."
+        },
+        "founder_story": {
+          "title": "Gamma: Reaching $100M ARR Through Creator-Led Growth",
+          "story": "By rethinking slide decks into dynamic AI-generated web pages, Gamma scaled from zero to $100M ARR at breakneck speed. Rather than burning cash on broad enterprise ads, the team leaned into creators who showcased genuine productivity workflows on social channels. With one out of every three new signups driven directly by creators, Gamma created a blueprint for capital-efficient, product-led viral expansion."
+        },
+        "full_audio": "audio/2026-12-20/en_full.mp3"
+      }
+    },
     {
       "date": "2026-12-19",
       "tr": {
