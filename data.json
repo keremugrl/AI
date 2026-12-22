@@ -1,6 +1,337 @@
 {
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "reports": [
+    {
+      "date": "2026-12-22",
+      "tr": {
+        "headline": "Anthropic Claude 5.6 serisini duyururken, Meta otonom ajanların birbiriyle konuştuğu yeni ağını tanıttı.",
+        "tldr": "Yapay zeka dünyası Claude 5.6 modellerinin kodlama ve akıl yürütme sıçraması ile Meta'nın çoklu ajan ağını konuşuyor. Aynı zamanda otonom ajan altyapıları ve yeni nesil kurumsal büyüme modelleri hızla standartlaşıyor.",
+        "news": [
+          {
+            "ai_tag": "Anthropic",
+            "category": "Yeni Model",
+            "topics": [
+              "Claude 5.6",
+              "Akıl Yürütme",
+              "Yapay Zeka Güvenliği"
+            ],
+            "importance": 10,
+            "title": "Anthropic, Claude Opus 5.6 ve Sonnet 5.6 Modellerini Tanıttı",
+            "summary": "Anthropic, kodlama ve mantıksal akıl yürütmede zirveye yerleşen Claude Opus 5.6 ve Sonnet 5.6 modellerini kullanıma sundu. Yeni modeller görev başına maliyeti yarı yarıya düşürürken, şirketin getirdiği yeni güvenlik ve AI araştırması kısıtlamaları geliştiriciler arasında tartışma yarattı.",
+            "simple_summary": "Anthropic, bilgisayar kodu yazmada ve zor problemleri çözmede çok daha yetenekli iki yeni yapay zeka modeli çıkardı. Bu modeller eskisinden çok daha ucuza çalışıyor ancak bazı konularda daha sıkı güvenlik kurallarına sahip.",
+            "why_it_matters": "En üst seviye zekanın maliyetinin yarı yarıya düşmesi, otonom yazılım geliştirme süreçlerini kitlesel olarak hızlandıracak.",
+            "for_whom": "Yazılımcılar, Yapay Zeka Mühendisleri, Girişimciler",
+            "source": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+            "audio": "audio/2026-12-22/tr_0.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Ajanları",
+            "topics": [
+              "AI Ajanları",
+              "Meta Muse",
+              "Ajan Ağları",
+              "Otonom İletişim"
+            ],
+            "importance": 9,
+            "title": "Meta Muses Tanıtıldı: Kişisel Yapay Zeka Ajanları Artık Birbiriyle İletişim Kuruyor",
+            "summary": "Meta, Muse yapay zeka asistanlarının arka planda birbiriyle konuşmasını ve ortak hedefler için iş birliği yapmasını sağlayan Muse Network'ü duyurdu. Kullanıcıların kişisel ajanları, aile veya iş arkadaşlarının ajanlarıyla senkronize olarak planlama ve veri alışverişi yapabiliyor.",
+            "simple_summary": "Artık telefonunuzdaki yapay zeka asistanı, arkadaşınızın yapay zeka asistanıyla kendi kendine konuşup ortak plan yapabilecek. Bu sayede randevular ve ortak işler insan müdahalesi olmadan arka planda çözülebilecek.",
+            "why_it_matters": "Ajanların insan aracılığı olmadan doğrudan birbirleriyle protokoller üzerinden anlaşması, otonom internet ekonomisinin ilk somut adımıdır.",
+            "for_whom": "Ürün Yöneticileri, Son Kullanıcılar, Teknoloji Meraklıları",
+            "source": "The Verge AI",
+            "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+            "audio": "audio/2026-12-22/tr_1.mp3"
+          },
+          {
+            "ai_tag": "OpenAI",
+            "category": "Ürün & Strateji",
+            "topics": [
+              "OpenAI Voyager",
+              "Bilimsel Keşif",
+              "İleri Düzey Yetenekler"
+            ],
+            "importance": 9,
+            "title": "OpenAI, Çığır Açan Araştırmalar İçin 'OpenAI Voyager' Programını Duyurdu",
+            "summary": "OpenAI, şirketlerin ve araştırmacıların bugüne kadar çözülemeyen büyük bilimsel ve teknik sorunları aşmalarını sağlayacak OpenAI Voyager programını başlattı. Program, araştırmacılara henüz halka açılmamış en yeni yapay zeka yeteneklerine ve frontier modellere doğrudan erişim veriyor.",
+            "simple_summary": "OpenAI, bilim insanlarının zorlu problemleri çözebilmesi için en gelişmiş gizli modellerini açtığı özel bir program başlattı. Bu program sayesinde araştırmacılar yıllardır çözülemeyen bilimsel sorulara çok daha hızlı yanıt bulabilecek.",
+            "why_it_matters": "Yeni nesil temel modellerin ilk kez kapalı beta biçiminde doğrudan bilimsel atılımlara odaklanarak konumlandırılmasını simgeliyor.",
+            "for_whom": "Araştırmacılar, Ar-Ge Liderleri, Kurumsal İnovasyon Ekipleri",
+            "source": "OpenAI News",
+            "url": "https://openai.com/index/voyager",
+            "audio": "audio/2026-12-22/tr_2.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Araç",
+            "topics": [
+              "AI Ajanları",
+              "Ajan Çatıları",
+              "LangGraph",
+              "OpenAI Agents SDK"
+            ],
+            "importance": 8,
+            "title": "2026'nın Öne Çıkan Yapay Zeka Ajan Çatıları: LangGraph, Agents SDK ve Pydantic AI",
+            "summary": "Yayınlanan yeni sektör analizine göre LangGraph insan döngülü karmaşık iş akışlarında liderliğini korurken, OpenAI Agents SDK hafif çoklu-ajan döngüleriyle hız kazanıyor. Pydantic AI ise uçtan uca tip güvenliği sağlayarak üretim ortamlarında en çok tercih edilen ajan altyapılarından biri oldu.",
+            "simple_summary": "Kendi başına çalışan yapay zeka robotları yapmak için kullanılan en iyi yazılım araçları karşılaştırıldı. Şirketler artık hatasız ve güvenilir çalışan robotlar inşa etmek için standart yazılım çatılarını benimsiyor.",
+            "why_it_matters": "Ajan geliştirme süreci deneysel aşamadan çıkıp kurumsal seviyede güvenilir ve standart yazılım kalıplarına oturuyor.",
+            "for_whom": "Yazılım Geliştiriciler, Çözüm Mimarları, CTO'lar",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/",
+            "audio": "audio/2026-12-22/tr_3.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Yeni Model",
+            "topics": [
+              "AI Ajanları",
+              "Gemini Live Duplex",
+              "Doğal Konuşma",
+              "Gerçek Zamanlı AI"
+            ],
+            "importance": 8,
+            "title": "Google DeepMind, Gemini Live 1 ve Gemini Live Duplex 1'i Tanıttı",
+            "summary": "Google DeepMind, gerçek zamanlı konuşma yeteneklerini yeni bir boyuta taşıyan Gemini Live 1 ve çift yönlü otonom iletişim kurabilen Duplex 1 modellerini duyurdu. Modeller insan doğallığında kesintisiz sesli diyalog yürütebiliyor ve karmaşık görevleri ses üzerinden tamamlayabiliyor.",
+            "simple_summary": "Google, sizinle tıpkı gerçek bir insan gibi akıcı ve beklemeden konuşabilen yeni sesli yapay zeka modellerini çıkardı. Bu modeller lafınızı bölmeden dinleyebiliyor ve telefon görüşmelerini sizin adınıza yapabiliyor.",
+            "why_it_matters": "Sesli etkileşimde gecikme süresinin sıfıra inmesi, müşteri hizmetleri ve kişisel asistan deneyiminde dönüşüm yaratacak.",
+            "for_whom": "Ürün Geliştiriciler, Müşteri Deneyimi Yöneticileri, Tüketiciler",
+            "source": "Google DeepMind",
+            "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+            "audio": "audio/2026-12-22/tr_4.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Yeni Model",
+            "topics": [
+              "AI Ajanları",
+              "Açık Kaynak",
+              "INTELLECT-4",
+              "Recursive LLM"
+            ],
+            "importance": 7,
+            "title": "Prime Intellect, 284 Milyar Parametreli Açık Ağırlıklı Ajan Modeli INTELLECT-4'ü Yayınladı",
+            "summary": "Prime Intellect, doğrudan özyinelemeli dil modeli mimarisiyle eğitilmiş 284 milyar parametreli INTELLECT-4 modelini açık kaynak olarak sundu. Model, bağımsız ajan testlerinde kapalı rakiplerle yarışacak düzeyde muhakeme ve araç kullanma performansı sergiliyor.",
+            "simple_summary": "Açık kaynak dünyasına, kendi kendine adımlar planlayıp araçları kullanabilen devasa bir yapay zeka modeli ücretsiz olarak hediye edildi. Bu model sayesinde geliştiriciler dev şirketlere bağımlı kalmadan güçlü ajanlar çalıştırabilecek.",
+            "why_it_matters": "Açık kaynak ajan modellerinin kapalı tescilli modellerle arasındaki yetenek farkı hızla kapanıyor.",
+            "for_whom": "Açık Kaynak Geliştiricileri, Yapay Zeka Araştırmacıları, Girişimciler",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/",
+            "audio": "audio/2026-12-22/tr_5.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Ürün & Strateji",
+            "topics": [
+              "AI Ajanları",
+              "Y Combinator",
+              "AI-Native Büyüme",
+              "Ajan Pazarları"
+            ],
+            "importance": 7,
+            "title": "Y Combinator'ın AI Dönüşümü: Girişimler Artık İnsanlar İçin Değil Ajanlar İçin Üretiyor",
+            "summary": "YC ortağı Jared Friedman, yapay zeka araçları sayesinde girişimlerin daha hızlandırma programı bitmeden 2 milyon dolar yıllık tekrarlayan gelire ulaştığını açıkladı. Yeni trendin insan kullanıcılara yönelik arayüzler yerine doğrudan diğer yapay zeka ajanlarına hizmet sunan ürünler geliştirmek olduğu vurgulandı.",
+            "simple_summary": "Dünyanın en ünlü girişim hızlandırma programında şirketler artık insanlara değil, diğer yapay zeka robotlarına ürün satmaya başladı. Kodlama yapay zeka ile yapıldığı için küçük ekipler rekor hızda para kazanır hale geldi.",
+            "why_it_matters": "B2B pazarının yapısı insan odaklı yazılımlardan makineden-makineye (B2Agent) iş modellerine doğru evriliyor.",
+            "for_whom": "Girişimciler, Yatırımcılar, B2B Şirketleri",
+            "source": "Latent Space",
+            "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+            "audio": "audio/2026-12-22/tr_6.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Ürün & Strateji",
+            "topics": [
+              "AI Ajanları",
+              "SaaS 2026",
+              "GTM Stratejileri",
+              "Büyüme Metrikleri"
+            ],
+            "importance": 7,
+            "title": "SaaS Büyüme Raporu 2026: Yapay Zekayı Süreçlere Eklemeyenler Hızla Pazar Kaybediyor",
+            "summary": "Kyle Poyar'ın ChartMogul verileriyle hazırladığı 2026 raporu, geleneksel iş modellerine yapay zekayı yüzeysel entegre eden yazılım şirketlerinin yavaşladığını ortaya koydu. Pazar payını hızla artıran kazananlar, süreçleri yamamak yerine tamamen otonom uçtan uca iş akışları kurgulayan ekiplerden oluşuyor.",
+            "simple_summary": "Eski usul yazılım şirketlerinin büyümesi yavaşlarken, iş süreçlerini baştan sona yapay zekayla yöneten şirketler hızla büyüyor. Sadece mevcut ürünün üzerine yapay zeka butonu koymak artık müşterileri ikna etmeye yetmiyor.",
+            "why_it_matters": "Yapay zekanın yüzeysel bir özellik değil, yazılım şirketleri için temel bir iş modeli gerekliliği olduğunu kanıtlıyor.",
+            "for_whom": "Şirket Yöneticileri, Pazarlama ve Satış Liderleri, Ürün Ekipleri",
+            "source": "Growth Unhinged (Kyle Poyar)",
+            "url": "https://www.growthunhinged.com/p/saas-growth-benchmarks-2026",
+            "audio": "audio/2026-12-22/tr_7.mp3"
+          }
+        ],
+        "tool_spotlight": {
+          "name": "Pydantic AI",
+          "best_for": "Tip güvenli, hataya dayanıklı ve kurumsal seviyede yapay zeka ajanları inşa etmek.",
+          "tip": "Mevcut Python modellerinizdeki veri doğrulama şemalarını ajanınızın araç çağrılarına doğrudan bağlayarak yanıtların bozulmasını engelleyin."
+        },
+        "founder_story": {
+          "title": "Gamma: 0'dan 100M$ ARR'ye İçerik Üreticileriyle Ulaşmak",
+          "story": "Gamma ekibi, karmaşık sunum hazırlama süreçlerini yapay zeka ile otomatikleştirirken geleneksel B2B reklamları yerine içerik üreticilerini merkezine aldı. Platformda hazırlanan yaratıcı sunumları doğrudan sosyal medyada paylaşan kullanıcılar, her 3 yeni kayıttan birini sağladı. Sonuç olarak şirket, devasa pazarlama bütçeleri harcamadan hızla 100 milyon dolar yıllık tekrarlayan gelire ulaşmayı başardı."
+        },
+        "full_audio": "audio/2026-12-22/tr_full.mp3"
+      },
+      "en": {
+        "headline": "Anthropic debuts Claude 5.6 models while Meta reveals a connected network of autonomous agents.",
+        "tldr": "The AI industry is buzzing with the release of Claude 5.6 and Meta's new agent-to-agent communication network. At the same time, agent development frameworks and AI-native startups are reshaping the software landscape.",
+        "news": [
+          {
+            "ai_tag": "Anthropic",
+            "category": "New Model",
+            "topics": [
+              "Claude 5.6",
+              "Reasoning",
+              "AI Safety"
+            ],
+            "importance": 10,
+            "title": "Anthropic Releases Claude Opus 5.6 and Sonnet 5.6",
+            "summary": "Anthropic has launched Claude Opus 5.6 and Sonnet 5.6, setting new benchmarks in coding and complex reasoning while cutting task costs in half. The release also brings tighter restrictions on AI self-improvement research, triggering debates across the developer community.",
+            "simple_summary": "Anthropic released two powerful new AI models that are much smarter at writing code and solving logic puzzles. They cost half as much to run as previous versions, but come with stricter safety boundaries.",
+            "why_it_matters": "A 50% cost reduction for state-of-the-art intelligence makes autonomous software development far more accessible.",
+            "for_whom": "Developers, AI Engineers, Founders",
+            "source": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+            "audio": "audio/2026-12-22/en_0.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Agents",
+            "topics": [
+              "AI Agents",
+              "Meta Muse",
+              "Agent Networks",
+              "Autonomous Collaboration"
+            ],
+            "importance": 9,
+            "title": "Meta Muses Can Now Talk Directly to Each Other",
+            "summary": "Meta introduced the Muse Network, allowing its personal AI agents to communicate and coordinate in the background without human intervention. The network enables users' agents to sync schedules, trade information, and achieve shared goals collaboratively.",
+            "simple_summary": "Your personal AI assistant can now talk directly to your friend's assistant to make plans for you. They handle scheduling and share needed details quietly in the background without bothering you.",
+            "why_it_matters": "Direct agent-to-agent collaboration marks a major step toward an autonomous internet economy run by AI proxies.",
+            "for_whom": "Product Managers, Tech Enthusiasts, End Users",
+            "source": "The Verge AI",
+            "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces"
+          },
+          {
+            "ai_tag": "OpenAI",
+            "category": "Product & Strategy",
+            "topics": [
+              "OpenAI Voyager",
+              "Scientific Discovery",
+              "Frontier Capabilities"
+            ],
+            "importance": 9,
+            "title": "OpenAI Unveils Voyager Program for Breakthrough Scientific Research",
+            "summary": "OpenAI has announced OpenAI Voyager, a program giving enterprise teams and researchers access to its most advanced, unreleased AI capabilities. The initiative aims to help scientists model complex physical systems and solve decades-old research challenges.",
+            "simple_summary": "OpenAI created a special program that gives top scientists early access to secret, ultra-smart AI models. Researchers will use these tools to tackle hard science questions that humans could not solve for decades.",
+            "why_it_matters": "It signals a shift where frontier AI models are prioritized directly for scientific breakthroughs over consumer chat apps.",
+            "for_whom": "Researchers, R&D Teams, Enterprise Innovators",
+            "source": "OpenAI News",
+            "url": "https://openai.com/index/voyager"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Tool",
+            "topics": [
+              "AI Agents",
+              "Agent Frameworks",
+              "LangGraph",
+              "OpenAI Agents SDK"
+            ],
+            "importance": 8,
+            "title": "Top AI Agent Frameworks in 2026: LangGraph, Agents SDK, and Pydantic AI",
+            "summary": "A comprehensive comparison highlights LangGraph as the leading tool for checkpointed, human-in-the-loop agent workflows, while OpenAI Agents SDK offers the leanest multi-agent setup. Pydantic AI is gaining strong traction by providing end-to-end type safety for reliable production deployments.",
+            "simple_summary": "Experts reviewed the best software toolkits used to build autonomous AI agents. These tools help software teams build smart agents that work reliably without crashing or making silly errors.",
+            "why_it_matters": "Agent engineering is maturing rapidly from experimental scripts into robust, typed software engineering standards.",
+            "for_whom": "Software Engineers, Solutions Architects, CTOs",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/",
+            "audio": "audio/2026-12-22/en_3.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "New Model",
+            "topics": [
+              "AI Agents",
+              "Gemini Live Duplex",
+              "Natural Voice",
+              "Real-Time AI"
+            ],
+            "importance": 8,
+            "title": "Google DeepMind Launches Gemini Live 1 and Gemini Live Duplex 1",
+            "summary": "Google DeepMind has introduced Gemini Live 1 and Gemini Live Duplex 1, advancing zero-latency conversational AI. The new models can hold human-like, interruptible voice conversations and execute two-way phone tasks autonomously.",
+            "simple_summary": "Google released new voice AI models that talk just like a real person without any awkward delays. You can interrupt them anytime, and they can even make phone calls to get tasks done for you.",
+            "why_it_matters": "Near-zero voice latency turns AI assistants into truly natural, real-time partners for daily communication.",
+            "for_whom": "Product Builders, Customer Experience Teams, Consumers",
+            "source": "Google DeepMind",
+            "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+            "audio": "audio/2026-12-22/en_4.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "New Model",
+            "topics": [
+              "AI Agents",
+              "Open Weights",
+              "INTELLECT-4",
+              "Recursive Reasoning"
+            ],
+            "importance": 7,
+            "title": "Prime Intellect Debuts INTELLECT-4, an Open-Weight 284B Agent Model",
+            "summary": "Prime Intellect has released INTELLECT-4, a 284-billion parameter mixture-of-experts model trained specifically as a recursive language agent. It delivers top-tier performance on open agent benchmarks, rivaling closed models on reasoning and multi-step tool execution.",
+            "simple_summary": "A massive 284-billion parameter AI model was released for free to the open-source community. It is specially trained to act like an autonomous agent that plans and uses tools on its own.",
+            "why_it_matters": "Open-weight models are rapidly closing the gap with proprietary systems on complex, multi-step agent benchmarks.",
+            "for_whom": "Open Source Developers, AI Researchers, Startup Founders",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Product & Strategy",
+            "topics": [
+              "AI Agents",
+              "Y Combinator",
+              "AI-Native Growth",
+              "Agent Marketplaces"
+            ],
+            "importance": 7,
+            "title": "How Y Combinator Reinvented Itself: Startups Now Build for AI Agents",
+            "summary": "YC partner Jared Friedman shared how AI-native founders are now reaching $2M ARR during their batch by leveraging AI coding workflows. He pointed out that the next massive market is not software for human users, but APIs and infrastructure built specifically for AI agents.",
+            "simple_summary": "Y Combinator startups are reaching millions in sales faster than ever thanks to AI coding tools. Instead of creating apps for humans to click, founders are now building products that other AI robots use.",
+            "why_it_matters": "The core software market is transitioning from human-facing SaaS to machine-to-machine (B2Agent) business models.",
+            "for_whom": "Founders, Venture Capitalists, SaaS Executives",
+            "source": "Latent Space",
+            "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Product & Strategy",
+            "topics": [
+              "AI Agents",
+              "SaaS 2026",
+              "GTM Benchmarks",
+              "Autonomous Workflows"
+            ],
+            "importance": 7,
+            "title": "2026 SaaS Growth Benchmarks: Simply Bolting on AI Is No Longer Enough",
+            "summary": "Kyle Poyar's analysis of new 2026 ChartMogul data reveals a sharp slowdown for SaaS companies that only added surface-level AI wrappers. High-growth outperformers are completely redesigning go-to-market workflows around self-driving, end-to-end automation.",
+            "simple_summary": "A new report shows that software companies simply adding an 'AI button' to old products are failing to grow. The winning companies are the ones that rebuild their entire business around automated, self-driving AI workflows.",
+            "why_it_matters": "It proves that AI is a fundamental business model transformation rather than an optional marketing feature.",
+            "for_whom": "Startup Founders, Sales Leaders, Growth Marketers",
+            "source": "Growth Unhinged (Kyle Poyar)",
+            "url": "https://www.growthunhinged.com/p/saas-growth-benchmarks-2026",
+            "audio": "audio/2026-12-22/en_7.mp3"
+          }
+        ],
+        "tool_spotlight": {
+          "name": "Pydantic AI",
+          "best_for": "Building type-safe, resilient, and enterprise-grade autonomous agents.",
+          "tip": "Use your existing Python Pydantic models directly as tool schemas to ensure strict output validation and prevent agent hallucinations."
+        },
+        "founder_story": {
+          "title": "Gamma: Scaling from $0 to $100M ARR with Creators",
+          "story": "The team behind Gamma automated slide generation with AI, but instead of relying on expensive enterprise ads, they turned to content creators. Everyday users showcased dynamic presentations on social channels, driving one out of every three new signups organically. By treating their community as the primary growth engine, Gamma achieved $100M ARR in record time."
+        },
+        "full_audio": "audio/2026-12-22/en_full.mp3"
+      }
+    },
     {
       "date": "2026-12-21",
       "tr": {
