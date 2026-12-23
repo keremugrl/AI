@@ -1,6 +1,323 @@
 {
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "reports": [
+    {
+      "date": "2026-12-23",
+      "tr": {
+        "headline": "Otonom Yapay Zeka Ajanları Mobil Cihazlara ve Yazılım Geliştirme Süreçlerine Hızla Hakim Oluyor",
+        "tldr": "Yapay zeka modelleri kod yazmanın ötesine geçerek tüm iş akışlarını yöneten otonom ajanlara dönüşüyor. Devin'in iOS ekosistemine girişi ve Anthropic'in şirket içi kodlarının %80'inden fazlasını Claude'a devretmesi, sektörde yeni bir dönemin başladığını kanıtlıyor.",
+        "news": [
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Ajanları",
+            "topics": [
+              "AI Ajanları",
+              "Otonom Kodlama",
+              "Mobil Ajanlar"
+            ],
+            "importance": 10,
+            "title": "Cognition, Otonom Kodlama Ajanı Devin'i iPhone ve iPad'e Getirdi",
+            "summary": "Cognition, popüler AI yazılım mühendisi Devin'i mobil cihazlara taşıyarak iOS ve iPadOS uygulamasını duyurdu. Geliştiriciler artık bilgisayar başında olmadan görev atayabiliyor, PR incelemeleri yapabiliyor ve kodları doğrudan telefondan merge edebiliyor.",
+            "simple_summary": "Yazılımcıların yerine kod yazabilen yapay zeka Devin, artık cep telefonlarında çalışıyor. Geliştiriciler yoldayken bile telefonlarından tek dokunuşla yapay zekaya yazılım projelerini tamamlatabiliyor.",
+            "why_it_matters": "Yazılım geliştirme süreçleri tamamen cihazdan bağımsız ve kesintisiz otonom bir yapıya evriliyor.",
+            "for_whom": "Yazılım Geliştiriciler, Girişimciler, Mühendislik Yöneticileri",
+            "source": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+            "audio": "audio/2026-12-23/tr_0.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Araştırma",
+            "topics": [
+              "AI Ajanları",
+              "Claude Code",
+              "Yazılımda Tekillik"
+            ],
+            "importance": 9,
+            "title": "Anthropic'te Birleştirilen Kodların %80'den Fazlasını Artık Claude Yazıyor",
+            "summary": "Boris Cherny'nin paylaştığı verilere göre, Şubat 2025'te şirket kodlarının çok küçük bir kısmını yazan Claude Code, bugün Anthropic bünyesinde birleştirilen kodların %80'inden fazlasını üretiyor. Yazılım üretim hızı geleneksel sınırları aşarak otonom döngülere teslim ediliyor.",
+            "simple_summary": "Dünyanın en büyük yapay zeka şirketlerinden Anthropic'in kendi yazdığı programların yüzde 80'ini artık yapay zekanın kendisi geliştiriyor. İnsan mühendisler yazmaktan çok denetleyen konuma geçti.",
+            "why_it_matters": "Yapay zeka modellerinin kendi kendilerini kodladığı ve geliştirdiği döngü resmen ana akım operasyon haline geldi.",
+            "for_whom": "Yazılımcılar, Teknoloji Liderleri, Araştırmacılar",
+            "source": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+            "audio": "audio/2026-12-23/tr_1.mp3"
+          },
+          {
+            "ai_tag": "OpenAI",
+            "category": "Yeni Model",
+            "topics": [
+              "Finansal Zeka",
+              "GPT-6.3 Astra"
+            ],
+            "importance": 9,
+            "title": "OpenAI, Finans Sektörüne Özel GPT-6.3 Astra Destekli ChatGPT'yi Duyurdu",
+            "summary": "OpenAI, finansal kurumlar için özel olarak optimize edilen GPT-6.3 Astra modelini tanıttı. Yeni sürüm; derin finansal akıl yürütme, şirket tarama filtreleri ve genişletilmiş kurumsal finansal veri analitiği yetenekleri sunuyor.",
+            "simple_summary": "OpenAI, bankalar ve finansçılar için özel ve çok zeki yeni bir model çıkardı. Bu sistem şirketlerin bilanço ve yatırım raporlarını saniyeler içinde analiz edebiliyor.",
+            "why_it_matters": "Dikey sektörlere özgü derin akıl yürüten modeller kurumsal üretkenliği doğrudan artırıyor.",
+            "for_whom": "Finans Analistleri, Fon Yöneticileri, Girişimciler",
+            "source": "OpenAI News",
+            "url": "https://openai.com/index/chatgpt-financial-services-updates",
+            "audio": "audio/2026-12-23/tr_2.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Ajanları",
+            "topics": [
+              "AI Ajanları",
+              "Güvenlik Ajanları",
+              "Ajan Güvenliği"
+            ],
+            "importance": 8,
+            "title": "Google DeepMind, AI Ajanları İçin Gerçek Zamanlı Güvenlik Denetleyicisi Geliştirdi",
+            "summary": "Google DeepMind, otonom yapay zeka ajanlarının aldıkları kararları anlık denetleyen dahili güvenlik ajanını duyurdu. Sistem, ajanların yetki aşımı yapmasını veya siber güvenlik açığı oluşturmasını gerçek zamanlı engelliyor.",
+            "simple_summary": "Google, bağımsız çalışan yapay zekaların hata yapmasını veya tehlikeli işlere kalkışmasını engelleyen bir 'bekçi yapay zeka' geliştirdi. Bu sistem diğer ajanların adımlarını anbean denetliyor.",
+            "why_it_matters": "Otonom ajanların kurumlarda güvenle yetkilendirilmesi için bağımsız güvenlik katmanları zorunlu hale geliyor.",
+            "for_whom": "Siber Güvenlik Uzmanları, AI Geliştiricileri, Kurumsal Yöneticiler",
+            "source": "Google DeepMind",
+            "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+            "audio": "audio/2026-12-23/tr_3.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Ajanları",
+            "topics": [
+              "AI Ajanları",
+              "Ajanlar Arası İletişim",
+              "Sosyal Ağlar"
+            ],
+            "importance": 8,
+            "title": "Meta'dan Yeni Vizyon: Birbiriyle Konuşup Plan Yapan Kişisel Ajanlar (Muse)",
+            "summary": "Meta, kullanıcıların kişisel yapay zeka temsilcileri olan Muse ajanlarının doğrudan birbiriyle iletişim kurmasını hedefliyor. Takvim ayarlama, buluşma planlama ve sosyal etkileşimler artık insanların yerine ajanlar arasında gerçekleşecek.",
+            "simple_summary": "Meta, gelecekte arkadaşlarınızla plan yapmak yerine yapay zekalarınızın birbiriyle konuşup anlaşmasını istiyor. Sizin asistanınız arkadaşınızın asistanıyla konuşup en uygun buluşma saatini takvime işliyor.",
+            "why_it_matters": "Ajanlar arası iletişim (A2A), sosyal ağların ve günlük kişisel asistan deneyiminin temel omurgası oluyor.",
+            "for_whom": "Ürün Yöneticileri, Tüketici Teknolojisi Takipçileri, Tasarımcılar",
+            "source": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+            "audio": "audio/2026-12-23/tr_4.mp3"
+          },
+          {
+            "ai_tag": "Genel",
+            "category": "Ürün & Strateji",
+            "topics": [
+              "GTM Stratejisi",
+              "Büyüme"
+            ],
+            "importance": 8,
+            "title": "Gamma 100M$ ARR Barajına Ulaştı: Büyümenin 3'te 1'i İçerik Üreticilerinden Geldi",
+            "summary": "AI sunum aracı Gamma, sıfırdan 100 milyon dolar yıllık tekrarlayan gelire (ARR) ulaşırken yeni kayıtların üçte birini içerik üreticileri ortaklıklarıyla sağladı. Yazılım şirketleri için ürün odaklı büyüme ile içerik üretici ağları kritik bir birleşime dönüştü.",
+            "simple_summary": "Yapay zeka ile sunum hazırlayan Gamma şirketi, gelirini 100 milyon dolara çıkarırken başarısının sırrını açıkladı. Yeni kullanıcılarının üçte birini sosyal medyadaki içerik üreticileri sayesinde kazandılar.",
+            "why_it_matters": "Klasik SaaS pazarlama kanalları tıkanırken üretici ekonomisi destekli viral büyüme en karlı kanal haline geliyor.",
+            "for_whom": "Girişimciler, Pazarlama Ekipleri, Büyüme Yöneticileri",
+            "source": "Growth Unhinged (Kyle Poyar)",
+            "url": "https://www.growthunhinged.com/p/gamma-creator-playbook",
+            "audio": "audio/2026-12-23/tr_5.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Yeni Model",
+            "topics": [
+              "AI Ajanları",
+              "Açık Ağırlıklı Modeller",
+              "Otonom Ajanlar"
+            ],
+            "importance": 7,
+            "title": "Prime Intellect, 284B Parametreli INTELLECT-4 Modelini Yayınladı",
+            "summary": "Prime Intellect, yerel olarak özyinelemeli (recursive) bir dil modeli olarak eğitilen açık ağırlıklı INTELLECT-4 modelini duyurdu. 284 milyar parametreli MoE mimarisine sahip model, karmaşık ajan kıyaslama testlerinde açık modeller arasında zirveye yerleşti.",
+            "simple_summary": "Açık kaynak dünyasına son derece güçlü ve devasa yeni bir yapay zeka modeli sunuldu. Bu model karmaşık ve uzun süreli görevleri kendi kendine başarıyla tamamlayabiliyor.",
+            "why_it_matters": "Açık ağırlıklı modellerin kapalı ticari modellerle olan ajan yeteneği farkı hızla kapanıyor.",
+            "for_whom": "Açık Kaynak Geliştiricileri, Yapay Zeka Mühendisleri",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/",
+            "audio": "audio/2026-12-23/tr_6.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Araştırma",
+            "topics": [
+              "AI Ajanları",
+              "Girişimcilik",
+              "AI-Native Şirketler"
+            ],
+            "importance": 7,
+            "title": "Y Combinator'ın AI Dönüşümü: Girişimler Program Sırasında 2M$ ARR'a Ulaşıyor",
+            "summary": "Y Combinator ortağı Jared Friedman, YC girişimlerinin program devam ederken 2 milyon dolar ARR seviyesine nasıl ulaştığını anlattı. Yapay zeka ile kodlamanın getirdiği hız sayesinde girişimciler artık insanlardan ziyade ajanlara yönelik yazılımlar inşa ediyor.",
+            "simple_summary": "Dünyanın en ünlü girişim hızlandırıcısı YC, yapay zekanın şirket kurmayı nasıl değiştirdiğini paylaştı. Yeni girişimler az kişiyle rekor sürede milyonlarca dolar ciro yapabiliyor.",
+            "why_it_matters": "Yazılım şirketlerinin kuruluş ve ölçeklenme maliyetleri dramatik şekilde düşerek insan gücü ihtiyacını optimize ediyor.",
+            "for_whom": "Girişimciler, Yatırımcılar, Ürün Geliştiriciler",
+            "source": "Latent Space",
+            "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+            "audio": "audio/2026-12-23/tr_7.mp3"
+          }
+        ],
+        "tool_spotlight": {
+          "name": "Devin for iOS",
+          "best_for": "Yoldayken kodlama görevlerini ve pull request incelemelerini otonom olarak yönetmek.",
+          "tip": "Günün sonunda bekleyen küçük hata düzeltmelerini cep telefonunuzdan Devin'e atayın; siz uyurken pull request'leri test edip hazırlasın."
+        },
+        "founder_story": {
+          "title": "Gamma: 0'dan 100M$ ARR'a İçerik Üreticileriyle Ulaşmak",
+          "story": "Geleneksel sunum yazılımlarına meydan okuyan Gamma, pahalı reklamlar vermek yerine sosyal medyadaki niş içerik üreticileriyle iş birliği yaptı. Ürünün görsel çekiciliğini TikTok ve LinkedIn videolarıyla harmanlayan ekip, kullanıcıların üçte birini sıfır doğrudan reklam bütçesiyle kazandı. Bu strateji sayesinde ekip büyüklüğünü artırmadan 100 milyon dolarlık yıllık tekrarlayan gelire rekor sürede ulaştılar."
+        },
+        "full_audio": "audio/2026-12-23/tr_full.mp3"
+      },
+      "en": {
+        "headline": "Autonomous AI Agents Take Over Mobile Devices and Software Development Pipelines",
+        "tldr": "AI models are rapidly evolving from mere coding helpers into fully autonomous agents managing end-to-end workflows. Devin launching on iOS and Anthropic having over 80% of its internal code written by Claude mark a historic shift in technology.",
+        "news": [
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Agents",
+            "topics": [
+              "AI Agents",
+              "Autonomous Coding",
+              "Mobile Agents"
+            ],
+            "importance": 10,
+            "title": "Cognition Brings AI Software Engineer Devin to iPhone and iPad",
+            "summary": "Cognition has launched native iOS and iPadOS apps for its AI software engineer, Devin. Developers can now delegate engineering tasks, review pull requests, and merge code on the go directly from mobile devices.",
+            "simple_summary": "Devin, the AI that writes computer code for you, is now available on iPhones and iPads. Developers can now manage and finish coding projects on their phones without touching a computer.",
+            "why_it_matters": "Software engineering is becoming completely device-agnostic and driven by continuous autonomous agents.",
+            "for_whom": "Developers, Founders, Engineering Leaders",
+            "source": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Research",
+            "topics": [
+              "AI Agents",
+              "Claude Code",
+              "Software Singularity"
+            ],
+            "importance": 9,
+            "title": "Claude Now Writes Over 80% of Merged Code at Anthropic",
+            "summary": "Boris Cherny revealed that while Claude wrote single-digit percentages of Anthropic's merged code in early 2025, it now authors more than 80%. Software development at frontier labs is rapidly turning into an autonomous recursive loop.",
+            "simple_summary": "Top AI company Anthropic says that more than 80% of its own code is now written by Claude. Human engineers now mostly review and guide what the AI creates.",
+            "why_it_matters": "The concept of AI recursively building and improving software has officially become standard practice at top AI labs.",
+            "for_whom": "Software Engineers, Tech Executives, Researchers",
+            "source": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+            "audio": "audio/2026-12-23/en_1.mp3"
+          },
+          {
+            "ai_tag": "OpenAI",
+            "category": "New Model",
+            "topics": [
+              "Financial Reasoning",
+              "GPT-6.3 Astra"
+            ],
+            "importance": 9,
+            "title": "OpenAI Unveils ChatGPT for Financial Services Powered by GPT-6.3 Astra",
+            "summary": "OpenAI announced a specialized ChatGPT for Financial Services powered by GPT-6.3 Astra. It features advanced financial reasoning, real-time company screening tools, and expanded integration with institutional financial databases.",
+            "simple_summary": "OpenAI released a super-smart new tool designed specifically for finance and banking teams. It can scan financial reports and analyze entire company balance sheets in seconds.",
+            "why_it_matters": "Verticalized reasoning models are setting a new standard for high-stakes enterprise workflows.",
+            "for_whom": "Financial Analysts, Fund Managers, Enterprise Founders",
+            "source": "OpenAI News",
+            "url": "https://openai.com/index/chatgpt-financial-services-updates",
+            "audio": "audio/2026-12-23/en_2.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Agents",
+            "topics": [
+              "AI Agents",
+              "Security Agents",
+              "Agent Oversight"
+            ],
+            "importance": 8,
+            "title": "Google DeepMind Introduces Real-Time Security Oversight for AI Agents",
+            "summary": "Google DeepMind shared early findings on a built-in security oversight agent designed to monitor autonomous systems in real time. The supervisor prevents agents from exceeding permissions, making unauthorized calls, or creating security flaws.",
+            "simple_summary": "Google built a guardian AI that watches over other AI agents while they work. It makes sure autonomous programs do not make dangerous mistakes or break security rules.",
+            "why_it_matters": "Autonomous agents require dedicated runtime safety layers before companies can safely give them real system credentials.",
+            "for_whom": "Cybersecurity Pros, AI Engineers, Enterprise IT Leaders",
+            "source": "Google DeepMind",
+            "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+            "audio": "audio/2026-12-23/en_3.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Agents",
+            "topics": [
+              "AI Agents",
+              "Agent-to-Agent",
+              "Social Networking"
+            ],
+            "importance": 8,
+            "title": "Meta Envisions Agent-to-Agent Networking With Personal Muse Assistants",
+            "summary": "Meta unveiled its vision for social networking where users' personal AI agents, named Muse, coordinate directly with one another. Tasks like calendar scheduling and event planning will soon happen entirely agent-to-agent without human back-and-forth.",
+            "simple_summary": "Meta wants our personal AI assistants to talk directly to our friends' AI assistants. Instead of texting back and forth to find dinner times, your AIs handle the planning for you.",
+            "why_it_matters": "Agent-to-agent communication (A2A) will form the primary fabric of future consumer applications.",
+            "for_whom": "Product Managers, Consumer Tech Enthusiasts, Designers",
+            "source": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+            "audio": "audio/2026-12-23/en_4.mp3"
+          },
+          {
+            "ai_tag": "Genel",
+            "category": "Product & Strategy",
+            "topics": [
+              "GTM Strategy",
+              "Creator Playbook"
+            ],
+            "importance": 8,
+            "title": "Gamma Hits $100M ARR: How Creators Drove 1 in 3 New Signups",
+            "summary": "AI presentation platform Gamma scaled from $0 to $100M ARR by leveraging creator partnerships for a third of its new signups. The company proved that blending virality with product-led freemium loops outperforms traditional enterprise sales tactics.",
+            "simple_summary": "Gamma, an AI tool that makes presentations, reached $100 million in yearly sales. They got one out of every three customers by partnering with popular social media creators.",
+            "why_it_matters": "Creator-led acquisition is becoming the most effective growth engine as conventional SaaS marketing channels face fatigue.",
+            "for_whom": "Founders, Growth Marketers, GTM Leaders",
+            "source": "Growth Unhinged (Kyle Poyar)",
+            "url": "https://www.growthunhinged.com/p/gamma-creator-playbook",
+            "audio": "audio/2026-12-23/en_5.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "New Model",
+            "topics": [
+              "AI Agents",
+              "Open Weights",
+              "Autonomous Agents"
+            ],
+            "importance": 7,
+            "title": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model",
+            "summary": "Prime Intellect launched INTELLECT-4, a 284B Mixture-of-Experts model trained natively as a recursive language model. It leads competitive open-source benchmarks on complex agent tasks, narrowing the gap with proprietary systems.",
+            "simple_summary": "A powerful new open-source AI model was released that anyone can study and build with. It is specially trained to act as an independent agent and solve multi-step problems.",
+            "why_it_matters": "The performance gap between closed proprietary agents and community open-weight models is closing rapidly.",
+            "for_whom": "Open-Source Developers, AI Researchers, Systems Architects",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/",
+            "audio": "audio/2026-12-23/en_6.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Research",
+            "topics": [
+              "AI Agents",
+              "Entrepreneurship",
+              "AI-Native Startups"
+            ],
+            "importance": 7,
+            "title": "How Y Combinator Reinvented Itself: Startups Now Hit $2M ARR During the Batch",
+            "summary": "Y Combinator partner Jared Friedman detailed how AI-native development enables early-stage startups to reach $2M ARR before graduation. With coding agents collapsing engineering cycles, the newest market opportunity lies in building software for agents rather than humans.",
+            "simple_summary": "Startup accelerator Y Combinator shared how AI tools let founders build software faster than ever. Tiny teams can now make millions of dollars in revenue before even finishing the program.",
+            "why_it_matters": "Company creation costs have plunged, shifting startup value towards building products designed for agents to operate.",
+            "for_whom": "Startup Founders, Investors, Product Builders",
+            "source": "Latent Space",
+            "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/"
+          }
+        ],
+        "tool_spotlight": {
+          "name": "Devin for iOS",
+          "best_for": "Delegating coding tasks and managing pull requests autonomously from your phone.",
+          "tip": "Assign recurring bug fixes or test writing tasks to Devin from your phone before going to bed; wake up to tested pull requests ready to merge."
+        },
+        "founder_story": {
+          "title": "Gamma: Reaching $100M ARR Through Creators",
+          "story": "Instead of hiring expensive enterprise sales teams, Gamma partnered with micro and macro creators who showcased the magical instant slide creation on TikTok and LinkedIn. This visual proof resonated with millions of knowledge workers, fueling an organic freemium wave that drove one-third of all signups. By treating creators as first-class distribution partners, Gamma crossed $100M ARR with an exceptionally lean core team."
+        },
+        "full_audio": "audio/2026-12-23/en_full.mp3"
+      }
+    },
     {
       "date": "2026-12-22",
       "tr": {
