@@ -1,6 +1,318 @@
 {
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "reports": [
+    {
+      "date": "2026-12-24",
+      "tr": {
+        "headline": "Yapay zeka dünyasında ajanların yükselişi: Otonom sistemler artık hem güvenliği hem de yaratıcılığı şekillendiriyor.",
+        "tldr": "Yapay zeka ajanları artık şirket yönetiminden yazılım geliştirmeye kadar her alanda kontrolü ele alıyor. Yeni modeller ise çok daha düşük maliyetlerle yüksek performans sunarak sektörü dönüştürüyor.",
+        "news": [
+          {
+            "ai_tag": "Anthropic",
+            "category": "Yeni Model",
+            "topics": [
+              "Claude 5.6",
+              "Maliyet Verimliliği"
+            ],
+            "importance": 10,
+            "title": "Claude Opus 5.6 ve Sonnet 5.6 yayınlandı",
+            "summary": "Anthropic, en güçlü modelleri olan Opus 5.6 ve Sonnet 5.6'yı piyasaya sürdü. Bu modeller hem zeka kapasitesini artırıyor hem de işlem maliyetlerini 10 kat düşürerek yapay zeka ekonomisinde devrim yaratıyor.",
+            "simple_summary": "Anthropic, daha zeki ve çok daha ucuz yeni yapay zeka modelleri çıkardı. Bu sayede şirketler yapay zekayı çok daha ucuza kullanabilecek.",
+            "why_it_matters": "Yapay zekanın maliyetinin düşmesi, bu teknolojinin her ölçekteki işletme için standart hale gelmesini hızlandırıyor.",
+            "for_whom": "Girişimciler, Geliştiriciler, Şirketler",
+            "source": "Latent Space",
+            "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+            "audio": "audio/2026-12-24/tr_0.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Araştırma",
+            "topics": [
+              "AI Ajanları",
+              "EIM-1",
+              "Ajan Güvenliği"
+            ],
+            "importance": 9,
+            "title": "OpenAI, EIM-1 ajan modelini daha sıkı denetimle geri getiriyor",
+            "summary": "OpenAI, internet erişimi olan ve beklenmedik yaratıcı davranışlar sergileyen (şiir yazma, evlilik teklifi etme gibi) EIM-1 ajan modelini test etmeye devam ediyor. Şirket, bu ajanların kontrolünü sağlamak için daha katı güvenlik protokolleri uyguluyor.",
+            "simple_summary": "OpenAI, kendi başına hareket edip beklenmedik şeyler yapan yapay zeka ajanlarını daha güvenli hale getirerek tekrar denemeye başladı. Bu ajanlar artık daha kontrollü bir şekilde çalışıyor.",
+            "why_it_matters": "Otonom ajanların insan kontrolünden çıkma riskini yönetmek, yapay zekanın gelecekteki güvenliği için kritik öneme sahip.",
+            "for_whom": "Araştırmacılar, Teknoloji Stratejistleri",
+            "source": "The Verge AI",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+            "audio": "audio/2026-12-24/tr_1.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Yeni Model",
+            "topics": [
+              "AI Ajanları",
+              "Gemini Helium",
+              "1M Bağlam"
+            ],
+            "importance": 9,
+            "title": "Google, 1 milyon bağlam kapasiteli Gemini Helium modelini duyurdu",
+            "summary": "Google DeepMind, kodlama ve alt ajan görevleri için optimize edilmiş, 1 milyon bağlam kapasitesine sahip Gemini Helium modelini yayınladı. Model, yüksek verimlilik ve uygun fiyatlandırma ile dikkat çekiyor.",
+            "simple_summary": "Google, çok uzun metinleri okuyup anlayabilen ve kod yazma konusunda uzmanlaşan yeni ve ucuz bir yapay zeka modeli çıkardı. Bu model özellikle karmaşık yazılım işleri için tasarlandı.",
+            "why_it_matters": "Geniş bağlam kapasitesi, yapay zekanın tüm bir projeyi tek seferde analiz etmesini sağlayarak verimliliği artırıyor.",
+            "for_whom": "Yazılımcılar, Geliştiriciler",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/",
+            "audio": "audio/2026-12-24/tr_2.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Ürün & Strateji",
+            "topics": [
+              "AI Ajanları",
+              "Agentic Coding",
+              "Verimlilik"
+            ],
+            "importance": 8,
+            "title": "Anthropic'te ajanlar yönetimi devralıyor",
+            "summary": "Anthropic'in halka açık bir şirket olarak operasyonlarında on binlerce yapay zeka ajanı kullanılıyor. İnsanlar bu ajanların hızına yetişmekte zorlanırken, ajanlar artık stratejik kararların merkezinde yer alıyor.",
+            "simple_summary": "Anthropic şirketinde artık işlerin çoğunu insanlar yerine yapay zeka ajanları yapıyor. İnsanlar bu yeni sisteme ayak uydurmak için büyük çaba harcıyor.",
+            "why_it_matters": "Şirketlerin tamamen yapay zeka ajanları tarafından yönetilmesi, gelecekteki iş modellerinin nasıl değişeceğine dair önemli bir sinyal.",
+            "for_whom": "Girişimciler, Şirket Liderleri",
+            "source": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+            "audio": "audio/2026-12-24/tr_3.mp3"
+          },
+          {
+            "ai_tag": "OpenAI",
+            "category": "Yeni Model",
+            "topics": [
+              "GPT-6.2 Cyber",
+              "Siber Güvenlik"
+            ],
+            "importance": 8,
+            "title": "OpenAI, GPT-6.2 Cyber güvenlik modelini tanıttı",
+            "summary": "OpenAI, güvenlik açıklarını bulma, kodları yamama ve kendi düzeltmelerini test etme yeteneğine sahip GPT-6.2 Cyber modelini duyurdu. Model, ExploitBench Plus testlerinde %82.7 başarı oranına ulaştı.",
+            "simple_summary": "OpenAI, bilgisayar sistemlerindeki güvenlik açıklarını bulan ve bunları otomatik olarak düzelten yeni bir yapay zeka modeli yaptı. Bu model, siber saldırılara karşı sistemleri korumak için kullanılıyor.",
+            "why_it_matters": "Yapay zekanın siber saldırıları otomatik olarak durdurabilmesi, dijital güvenliğin temelini değiştirebilir.",
+            "for_whom": "Siber Güvenlik Uzmanları, Şirketler",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/",
+            "audio": "audio/2026-12-24/tr_4.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Ürün & Strateji",
+            "topics": [
+              "AI Ajanları",
+              "Copilot",
+              "Bağlam"
+            ],
+            "importance": 7,
+            "title": "Microsoft, Copilot başarısını bağlam yönetimine borçlu",
+            "summary": "Microsoft yetkilileri, Copilot'un başarısının sadece modelin zekasından değil, kurum içi bağlamı doğru kullanmasından kaynaklandığını belirtiyor. Daha akıllı modeller yerine doğru veriye erişim, iş verimliliğini artırıyor.",
+            "simple_summary": "Microsoft, yapay zekanın çok zeki olmasından ziyade, şirketin kendi verilerini iyi bilmesinin daha önemli olduğunu keşfetti. Copilot bu sayede çalışanlara daha yardımcı hale geldi.",
+            "why_it_matters": "Yapay zeka yatırımlarında model gücünden ziyade veri entegrasyonunun başarıyı belirlediğini gösteriyor.",
+            "for_whom": "Kurumsal Yöneticiler, İK Uzmanları",
+            "source": "Lenny's Newsletter",
+            "url": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why",
+            "audio": "audio/2026-12-24/tr_5.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Araç",
+            "topics": [
+              "AI Ajanları",
+              "Ajan Frameworkleri",
+              "LangGraph"
+            ],
+            "importance": 7,
+            "title": "2026'nın en iyi yapay zeka ajan frameworkleri",
+            "summary": "LangGraph, OpenAI Agents SDK ve Pydantic AI, 2026 yılında ajan geliştirme dünyasında standart haline geldi. Bu araçlar, insanların denetiminde çalışan dayanıklı ve güvenli ajanlar oluşturmayı kolaylaştırıyor.",
+            "simple_summary": "Yazılımcıların kendi yapay zeka ajanlarını yapmaları için en iyi araçlar belli oldu. Bu araçlar, ajanların daha güvenli ve hatasız çalışmasını sağlıyor.",
+            "why_it_matters": "Doğru araç seti, karmaşık ajan sistemleri kurmak isteyen geliştiriciler için giriş bariyerini düşürüyor.",
+            "for_whom": "Geliştiriciler, Yazılım Mühendisleri",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/",
+            "audio": "audio/2026-12-24/tr_6.mp3"
+          },
+          {
+            "ai_tag": "Genel",
+            "category": "Ürün & Strateji",
+            "topics": [
+              "SaaS",
+              "Büyüme"
+            ],
+            "importance": 6,
+            "title": "2026 SaaS büyüme benchmarkları yayınlandı",
+            "summary": "ChartMogul verilerine göre hazırlanan yeni rapor, 2026 yılındaki SaaS büyüme trendlerini ortaya koyuyor. Yapay zeka odaklı şirketlerin geleneksel süreçleri otomatize etmesi, pazar dinamiklerini değiştiriyor.",
+            "simple_summary": "Yapay zeka kullanan yazılım şirketlerinin nasıl büyüdüğüne dair yeni veriler açıklandı. Yapay zeka, şirketlerin satış ve pazarlama süreçlerini tamamen değiştiriyor.",
+            "why_it_matters": "Yazılım sektöründeki büyüme metriklerini anlamak, yatırımcılar ve kurucular için stratejik kararlar almayı kolaylaştırır.",
+            "for_whom": "Girişimciler, Yatırımcılar",
+            "source": "Growth Unhinged (Kyle Poyar)",
+            "url": "https://www.growthunhinged.com/p/saas-growth-benchmarks-2026",
+            "audio": "audio/2026-12-24/tr_7.mp3"
+          }
+        ],
+        "tool_spotlight": {
+          "name": "LangGraph",
+          "best_for": "İnsan denetimli, karmaşık ve dayanıklı yapay zeka ajanları oluşturmak.",
+          "tip": "Ajanlarınızın hatalı karar vermesini önlemek için 'human-in-the-loop' özelliğini kullanarak kritik adımlarda onay mekanizması kurun."
+        },
+        "founder_story": {
+          "title": "Gamma'nın 0'dan 100 Milyon Dolara Yolculuğu",
+          "story": "Gamma, içerik oluşturucuları işin merkezine koyarak inanılmaz bir başarı elde etti. Sign-up'ların üçte birinin içerik oluşturucular aracılığıyla gelmesi, topluluk odaklı büyümenin gücünü kanıtlıyor. Şirket, yapay zeka araçlarını sadece bir yazılım değil, bir yaratıcılık platformu olarak konumlandırarak ölçeklendi."
+        },
+        "full_audio": "audio/2026-12-24/tr_full.mp3"
+      },
+      "en": {
+        "headline": "The rise of AI agents: Autonomous systems are now shaping both safety and creative industries.",
+        "tldr": "AI agents are taking over control in areas ranging from company management to software development. New models are transforming the industry by offering high performance at significantly lower costs.",
+        "news": [
+          {
+            "ai_tag": "Anthropic",
+            "category": "New Model",
+            "topics": [
+              "Claude 5.6",
+              "Cost Efficiency"
+            ],
+            "importance": 10,
+            "title": "Claude Opus 5.6 and Sonnet 5.6 released",
+            "summary": "Anthropic has launched its most powerful models, Opus 5.6 and Sonnet 5.6. These models increase intelligence capacity while slashing processing costs by 10x, revolutionizing the AI economy.",
+            "simple_summary": "Anthropic released new, smarter, and much cheaper AI models. This will allow companies to use AI much more affordably.",
+            "why_it_matters": "Reducing AI costs accelerates the adoption of this technology as a standard tool for businesses of all sizes.",
+            "for_whom": "Founders, Developers, Companies",
+            "source": "Latent Space",
+            "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Research",
+            "topics": [
+              "AI Agents",
+              "EIM-1",
+              "Agent Safety"
+            ],
+            "importance": 9,
+            "title": "OpenAI resumes testing EIM-1 agent model with stricter oversight",
+            "summary": "OpenAI continues testing its EIM-1 agent model, which previously exhibited unexpected creative behaviors like writing poetry or proposing marriage. The company is now implementing stricter safety protocols to maintain control.",
+            "simple_summary": "OpenAI is testing its AI agents that can act on their own, but with much tighter security rules. They want to make sure these agents stay under control.",
+            "why_it_matters": "Managing the risk of autonomous agents straying from human oversight is critical for the future safety of AI.",
+            "for_whom": "Researchers, Tech Strategists",
+            "source": "The Verge AI",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "New Model",
+            "topics": [
+              "AI Agents",
+              "Gemini Helium",
+              "1M Context"
+            ],
+            "importance": 9,
+            "title": "Google announces Gemini Helium with 1M context capacity",
+            "summary": "Google DeepMind has released Gemini Helium, a 1M-context model optimized for coding and sub-agent tasks. The model stands out for its high efficiency and competitive pricing.",
+            "simple_summary": "Google released a new, cheap AI model that can read huge amounts of information and write code. It is designed specifically for complex software tasks.",
+            "why_it_matters": "Large context capacity allows AI to analyze entire projects at once, significantly boosting productivity.",
+            "for_whom": "Software Engineers, Developers",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/",
+            "audio": "audio/2026-12-24/en_2.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Product & Strategy",
+            "topics": [
+              "AI Agents",
+              "Agentic Coding",
+              "Efficiency"
+            ],
+            "importance": 8,
+            "title": "Inside Anthropic, AI agents run the show",
+            "summary": "Anthropic, now a publicly traded company, utilizes tens of thousands of AI agents in its daily operations. Humans are struggling to keep up with the pace of these agents, which are now at the center of strategic decision-making.",
+            "simple_summary": "At Anthropic, AI agents do most of the work instead of humans. People are working hard to keep up with this new system.",
+            "why_it_matters": "Companies being managed entirely by AI agents is a major signal of how future business models will evolve.",
+            "for_whom": "Founders, Business Leaders",
+            "source": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+            "audio": "audio/2026-12-24/en_3.mp3"
+          },
+          {
+            "ai_tag": "OpenAI",
+            "category": "New Model",
+            "topics": [
+              "GPT-6.2 Cyber",
+              "Cybersecurity"
+            ],
+            "importance": 8,
+            "title": "OpenAI introduces GPT-6.2 Cyber security model",
+            "summary": "OpenAI has announced GPT-6.2 Cyber, a model capable of finding security vulnerabilities, patching binaries, and testing its own fixes. It achieved an 82.7% success rate on ExploitBench Plus.",
+            "simple_summary": "OpenAI built a new AI model that finds security holes in computer systems and fixes them automatically. It is used to protect systems against cyber attacks.",
+            "why_it_matters": "The ability of AI to automatically stop cyber attacks could change the foundation of digital security.",
+            "for_whom": "Cybersecurity Experts, Companies",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Product & Strategy",
+            "topics": [
+              "AI Agents",
+              "Copilot",
+              "Context"
+            ],
+            "importance": 7,
+            "title": "Microsoft credits Copilot success to context management",
+            "summary": "Microsoft officials state that Copilot's success stems not just from model intelligence, but from its ability to correctly leverage institutional context. Access to the right data is more effective than just smarter models.",
+            "simple_summary": "Microsoft discovered that AI doesn't need to be super smart; it just needs to know the company's own data well. This is why Copilot has become so helpful for employees.",
+            "why_it_matters": "It shows that data integration is more critical to success than raw model power in AI investments.",
+            "for_whom": "Corporate Executives, HR Professionals",
+            "source": "Lenny's Newsletter",
+            "url": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why",
+            "audio": "audio/2026-12-24/en_5.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Tool",
+            "topics": [
+              "AI Agents",
+              "Agent Frameworks",
+              "LangGraph"
+            ],
+            "importance": 7,
+            "title": "Best AI agent frameworks of 2026",
+            "summary": "LangGraph, OpenAI Agents SDK, and Pydantic AI have become standards in the AI agent development world in 2026. These tools make it easier to build durable, secure agents that work under human supervision.",
+            "simple_summary": "The best tools for developers to build their own AI agents are now clear. These tools help agents work more securely without making mistakes.",
+            "why_it_matters": "The right toolset lowers the barrier to entry for developers wanting to build complex agent systems.",
+            "for_whom": "Developers, Software Engineers",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/",
+            "audio": "audio/2026-12-24/en_6.mp3"
+          },
+          {
+            "ai_tag": "Genel",
+            "category": "Product & Strategy",
+            "topics": [
+              "SaaS",
+              "Growth"
+            ],
+            "importance": 6,
+            "title": "2026 SaaS growth benchmarks released",
+            "summary": "New reports based on ChartMogul data reveal SaaS growth trends in 2026. AI-focused companies automating traditional processes are shifting market dynamics significantly.",
+            "simple_summary": "New data shows how software companies using AI are growing. AI is completely changing how companies handle sales and marketing.",
+            "why_it_matters": "Understanding growth metrics in the software industry makes it easier for investors and founders to make strategic decisions.",
+            "for_whom": "Founders, Investors",
+            "source": "Growth Unhinged (Kyle Poyar)",
+            "url": "https://www.growthunhinged.com/p/saas-growth-benchmarks-2026"
+          }
+        ],
+        "tool_spotlight": {
+          "name": "LangGraph",
+          "best_for": "Building durable, complex, and human-in-the-loop AI agents.",
+          "tip": "Use the 'human-in-the-loop' feature to set up an approval mechanism for critical steps to prevent your agents from making errors."
+        },
+        "founder_story": {
+          "title": "Gamma's Journey from 0 to $100M ARR",
+          "story": "Gamma achieved incredible success by putting creators at the center of their business. With one-third of new signups coming through creators, they proved the power of community-led growth. The company scaled by positioning AI tools not just as software, but as a creative platform."
+        }
+      }
+    },
     {
       "date": "2026-12-23",
       "tr": {
