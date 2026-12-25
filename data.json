@@ -1,6 +1,322 @@
 {
-  "updated_at": "2026-12-24",
+  "updated_at": "2026-12-25",
   "reports": [
+    {
+      "date": "2026-12-25",
+      "tr": {
+        "headline": "Yapay zeka dünyasında ajanların otonomluğu artarken güvenlik ve denetim mekanizmaları ön plana çıkıyor.",
+        "tldr": "Bugün yapay zeka dünyasında ajanların gerçek iş süreçlerine entegrasyonu hız kazanırken, bu sistemlerin güvenliğini sağlamak için yeni denetim araçları geliştiriliyor. Geliştiriciler artık daha akıllı ve otonom sistemler kurmaya odaklanıyor.",
+        "news": [
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Araç",
+            "topics": [
+              "AI Ajanları",
+              "Otonom Ajanlar",
+              "Güvenlik"
+            ],
+            "importance": 10,
+            "title": "Google DeepMind: AI ajanları için gerçek zamanlı güvenlik denetimi",
+            "summary": "Google DeepMind, yapay zeka ajanlarının faaliyetlerini anlık olarak izleyen ve denetleyen yeni bir güvenlik aracı yayınladı. Bu sistem, ajanların beklenmedik davranışlarını engelleyerek daha güvenli bir çalışma ortamı sunmayı hedefliyor.",
+            "simple_summary": "Google, yapay zeka robotlarının yanlış şeyler yapmasını engelleyen yeni bir güvenlik sistemi geliştirdi. Bu sistem, robotların yaptığı her işi anlık olarak kontrol altında tutuyor.",
+            "why_it_matters": "Ajanların otonomluğu arttıkça, onları kontrol altında tutacak güvenlik katmanları kritik bir zorunluluk haline geliyor.",
+            "for_whom": "Geliştiriciler, Şirketler",
+            "source": "Google DeepMind",
+            "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+            "audio": "audio/2026-12-25/tr_0.mp3"
+          },
+          {
+            "ai_tag": "OpenAI",
+            "category": "Yeni Model",
+            "topics": [
+              "Finansal YZ",
+              "GPT-6.3"
+            ],
+            "importance": 9,
+            "title": "Finansal hizmetler için GPT-6.3 Astra duyuruldu",
+            "summary": "OpenAI, finansal sektörün karmaşık ihtiyaçlarına yönelik özelleştirilmiş GPT-6.3 Astra modelini tanıttı. Bu model, gelişmiş finansal akıl yürütme, veri tarama ve şirket analizi araçlarıyla donatıldı.",
+            "simple_summary": "OpenAI, finans dünyası için özel olarak tasarlanmış çok daha zeki bir yapay zeka modeli çıkardı. Bu model, karmaşık finansal verileri analiz edip şirketleri tarayabiliyor.",
+            "why_it_matters": "Finans sektörü, genel modellerden ziyade sektöre özel eğitilmiş ve güvenilirliği artırılmış modellere geçiş yapıyor.",
+            "for_whom": "Finans Uzmanları, Analistler",
+            "source": "OpenAI News",
+            "url": "https://openai.com/index/chatgpt-financial-services-updates",
+            "audio": "audio/2026-12-25/tr_1.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Araç",
+            "topics": [
+              "AI Ajanları",
+              "Kodlama Ajanları",
+              "Multi-Agent"
+            ],
+            "importance": 9,
+            "title": "Microsoft Agensh 1.5: Çoklu ajan sistemlerinde verimlilik",
+            "summary": "Microsoft Research, kodlama görevlerinde tek bir ajandan daha yüksek performans gösteren 16 ajanlı bir sistem olan Agensh 1.5'i yayınladı. Sistem, daha düşük maliyetle daha karmaşık yazılım problemlerini çözebiliyor.",
+            "simple_summary": "Microsoft, tek bir yapay zeka yerine 16 tanesinin birlikte çalışmasını sağlayan bir sistem geliştirdi. Bu yöntem, kod yazma görevlerinde daha hızlı ve ucuz sonuçlar veriyor.",
+            "why_it_matters": "Geleceğin yazılım geliştirme süreçleri, tek bir modelden ziyade iş birliği yapan ajan orduları tarafından yönetilecek.",
+            "for_whom": "Yazılım Geliştiriciler, Mühendisler",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/",
+            "audio": "audio/2026-12-25/tr_2.mp3"
+          },
+          {
+            "ai_tag": "OpenAI",
+            "category": "Yeni Model",
+            "topics": [
+              "Siber Güvenlik",
+              "GPT-6.2 Cyber"
+            ],
+            "importance": 8,
+            "title": "GPT-6.2 Cyber: Güvenlik odaklı yeni model",
+            "summary": "OpenAI, siber güvenlik açıklarını bulma ve yamama konusunda uzmanlaşmış GPT-6.2 Cyber modelini duyurdu. Model, kendi hatalarını test ederek daha güvenli kod çıktıları üretiyor.",
+            "simple_summary": "OpenAI, bilgisayar sistemlerindeki açıkları bulup kapatabilen özel bir yapay zeka modeli geliştirdi. Bu model, yazılımların daha güvenli hale gelmesine yardımcı oluyor.",
+            "why_it_matters": "Siber saldırıların arttığı bir dönemde, yapay zekanın savunma hattında aktif rol alması kurumsal güvenlik için hayati önem taşıyor.",
+            "for_whom": "Siber Güvenlik Uzmanları",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/",
+            "audio": "audio/2026-12-25/tr_3.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Ürün & Strateji",
+            "topics": [
+              "AI Ajanları",
+              "GTM Stratejisi",
+              "SaaS"
+            ],
+            "importance": 8,
+            "title": "Otonom GTM (Pazara Giriş) stratejileri",
+            "summary": "Kyle Poyar'ın analizine göre, en başarılı SaaS şirketleri yapay zekayı eski süreçlere yamamak yerine, 'kendi kendine giden' otonom pazara giriş süreçleri inşa ediyor.",
+            "simple_summary": "Başarılı şirketler artık yapay zekayı sadece bir ek özellik olarak kullanmıyor. Bunun yerine, satış ve pazarlama süreçlerini tamamen yapay zeka ile yönetmeye başlıyorlar.",
+            "why_it_matters": "Yapay zekayı sadece bir araç olarak gören şirketler, süreçlerini otomatize eden rakiplerine karşı hız kaybedecek.",
+            "for_whom": "Girişimciler, Pazarlama Yöneticileri",
+            "source": "Growth Unhinged",
+            "url": "https://www.growthunhinged.com/p/self-driving-gtm",
+            "audio": "audio/2026-12-25/tr_4.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Araç",
+            "topics": [
+              "AI Ajanları",
+              "OS3",
+              "Rabbit R1"
+            ],
+            "importance": 7,
+            "title": "Rabbit R1 için OS3 güncellemesi",
+            "summary": "Rabbit, R1 cihazı için 'ajan işletim sistemi' olarak tanımladığı OS3 güncellemesini yayınladı. Bu güncelleme, cihazın yeteneklerini ciddi oranda artırarak bir 'yeniden doğuş' süreci başlatıyor.",
+            "simple_summary": "Rabbit, R1 isimli yapay zeka cihazını yeni bir yazılımla baştan sona değiştirdi. Bu yeni yazılım, cihazın çok daha yetenekli ve akıllı çalışmasını sağlıyor.",
+            "why_it_matters": "Donanım üreticileri, yapay zeka ajanlarını doğrudan kullanıcıların ellerine ulaştırmak için işletim sistemi seviyesinde yeniliklere ihtiyaç duyuyor.",
+            "for_whom": "Teknoloji Meraklıları, Donanım Geliştiriciler",
+            "source": "The Verge",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+            "audio": "audio/2026-12-25/tr_5.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Yeni Model",
+            "topics": [
+              "AI Ajanları",
+              "Gemini Helium",
+              "Kodlama"
+            ],
+            "importance": 7,
+            "title": "Google Gemini Helium: 1M context kapasitesi",
+            "summary": "Google, 1 milyon bağlam penceresine sahip hızlı ve ekonomik kodlama modeli Gemini Helium'u duyurdu. Model, özellikle alt ajanların karmaşık görevleri yönetmesi için tasarlandı.",
+            "simple_summary": "Google, çok uzun metinleri tek seferde okuyabilen yeni ve ucuz bir yapay zeka modeli çıkardı. Bu model, özellikle yazılım işlerinde çok hızlı sonuç veriyor.",
+            "why_it_matters": "Daha büyük bağlam kapasitesi, ajanların bir projenin tamamını tek seferde anlamasını sağlayarak hata payını düşürüyor.",
+            "for_whom": "Yazılım Geliştiriciler",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/",
+            "audio": "audio/2026-12-25/tr_6.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Ürün & Strateji",
+            "topics": [
+              "AI Ajanları",
+              "Copilot",
+              "Bağlam"
+            ],
+            "importance": 7,
+            "title": "Microsoft Copilot: Bağlam, zekadan daha önemli",
+            "summary": "Microsoft, Copilot'un başarısının sadece modelin zekasıyla değil, iş bağlamını doğru kullanmasıyla ilgili olduğunu vurguluyor. Doğru bağlam, modeli daha verimli kılıyor.",
+            "simple_summary": "Microsoft, yapay zekanın sadece zeki olmasının yetmediğini, kullanıcının işini iyi tanıması gerektiğini söylüyor. Yapay zeka, çalıştığı ortamı ne kadar iyi anlarsa o kadar faydalı oluyor.",
+            "why_it_matters": "Sadece model kalitesine odaklanmak yerine, veriye ve bağlama odaklanmak gerçek iş verimliliğini artırıyor.",
+            "for_whom": "Şirket Yöneticileri, Ürün Yöneticileri",
+            "source": "Lenny's Newsletter",
+            "url": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why",
+            "audio": "audio/2026-12-25/tr_7.mp3"
+          }
+        ],
+        "tool_spotlight": {
+          "name": "Datasette Edit",
+          "best_for": "SQLite veritabanlarını temizleme ve düzenleme.",
+          "tip": "Veri setlerinizi hızlıca düzenlemek için edit.datasette.io üzerinden doğrudan tarayıcınızda çalışabilirsiniz."
+        },
+        "founder_story": {
+          "title": "Gamma'nın 100 Milyon Dolar ARR Yolculuğu",
+          "story": "Gamma, içerik oluşturucuların büyümedeki etkisini kullanarak 0'dan 100 milyon dolar yıllık gelire ulaştı. Yeni sign-up'ların üçte biri doğrudan içerik oluşturucular sayesinde geldi. Bu, topluluk odaklı büyümenin yapay zeka çağındaki gücünü kanıtlıyor."
+        },
+        "full_audio": "audio/2026-12-25/tr_full.mp3"
+      },
+      "en": {
+        "headline": "AI agents are becoming more autonomous, while security and oversight mechanisms take center stage.",
+        "tldr": "Today, the AI world is focusing on integrating agents into real-world workflows while building new tools to ensure safety. Developers are shifting their focus toward more autonomous and reliable systems.",
+        "news": [
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Tool",
+            "topics": [
+              "AI Agents",
+              "Autonomous Agents",
+              "Security"
+            ],
+            "importance": 10,
+            "title": "Google DeepMind: Real-time security oversight for AI agents",
+            "summary": "Google DeepMind has released a new security tool that monitors and oversees the activities of AI agents in real-time. This system aims to prevent unexpected agent behaviors, ensuring a safer operational environment.",
+            "simple_summary": "Google has developed a new security system that stops AI robots from doing the wrong things. This tool watches everything the robots do in real-time to keep them under control.",
+            "why_it_matters": "As agent autonomy increases, security layers to keep them in check become a critical necessity.",
+            "for_whom": "Developers, Companies",
+            "source": "Google DeepMind",
+            "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+          },
+          {
+            "ai_tag": "OpenAI",
+            "category": "New Model",
+            "topics": [
+              "Financial AI",
+              "GPT-6.3"
+            ],
+            "importance": 9,
+            "title": "GPT-6.3 Astra for Financial Services announced",
+            "summary": "OpenAI has introduced GPT-6.3 Astra, a model specialized for the complex needs of the financial sector. It is equipped with enhanced financial reasoning, data search, and company screening tools.",
+            "simple_summary": "OpenAI has released a much smarter AI model specifically for the finance world. This model can analyze complex financial data and screen companies with high accuracy.",
+            "why_it_matters": "The financial sector is moving away from general models toward industry-specific, highly reliable systems.",
+            "for_whom": "Financial Professionals, Analysts",
+            "source": "OpenAI News",
+            "url": "https://openai.com/index/chatgpt-financial-services-updates",
+            "audio": "audio/2026-12-25/en_1.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Tool",
+            "topics": [
+              "AI Agents",
+              "Coding Agents",
+              "Multi-Agent"
+            ],
+            "importance": 9,
+            "title": "Microsoft Agensh 1.5: Efficiency in multi-agent systems",
+            "summary": "Microsoft Research released Agensh 1.5, a 16-agent system that outperforms single agents in coding tasks. The system solves complex software problems at a lower cost.",
+            "simple_summary": "Microsoft created a system where 16 AI agents work together instead of just one. This approach gets coding tasks done faster and more cheaply.",
+            "why_it_matters": "The future of software development will be driven by teams of collaborating agents rather than single models.",
+            "for_whom": "Software Developers, Engineers",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/",
+            "audio": "audio/2026-12-25/en_2.mp3"
+          },
+          {
+            "ai_tag": "OpenAI",
+            "category": "New Model",
+            "topics": [
+              "Cybersecurity",
+              "GPT-6.2 Cyber"
+            ],
+            "importance": 8,
+            "title": "GPT-6.2 Cyber: Security-focused model",
+            "summary": "OpenAI announced GPT-6.2 Cyber, a model specialized in finding and patching security vulnerabilities. It tests its own fixes to produce safer code outputs.",
+            "simple_summary": "OpenAI has developed a special AI model that finds and fixes security holes in computer systems. This helps make software much safer to use.",
+            "why_it_matters": "With rising cyber threats, AI's active role in the defense line is vital for corporate security.",
+            "for_whom": "Cybersecurity Professionals",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Product & Strategy",
+            "topics": [
+              "AI Agents",
+              "GTM Strategy",
+              "SaaS"
+            ],
+            "importance": 8,
+            "title": "Autonomous GTM strategies",
+            "summary": "According to Kyle Poyar, the most successful SaaS companies are not just bolting AI onto old processes but building 'self-driving' autonomous go-to-market strategies.",
+            "simple_summary": "Successful companies no longer use AI as just an extra feature. Instead, they are using AI to fully manage their sales and marketing processes.",
+            "why_it_matters": "Companies that treat AI merely as a tool will lose speed against competitors who automate their entire workflows.",
+            "for_whom": "Founders, Marketing Executives",
+            "source": "Growth Unhinged",
+            "url": "https://www.growthunhinged.com/p/self-driving-gtm",
+            "audio": "audio/2026-12-25/en_4.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Tool",
+            "topics": [
+              "AI Agents",
+              "OS3",
+              "Rabbit R1"
+            ],
+            "importance": 7,
+            "title": "OS3 update for Rabbit R1",
+            "summary": "Rabbit has released the OS3 update for its R1 device, described as an 'agentic operating system.' This update significantly boosts the device's capabilities, marking a 'rebirth' for the hardware.",
+            "simple_summary": "Rabbit has completely changed its AI device, the R1, with a new software update. This new system makes the device much smarter and more capable.",
+            "why_it_matters": "Hardware manufacturers need OS-level innovations to get AI agents directly into the hands of users.",
+            "for_whom": "Tech Enthusiasts, Hardware Developers",
+            "source": "The Verge",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+            "audio": "audio/2026-12-25/en_5.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "New Model",
+            "topics": [
+              "AI Agents",
+              "Gemini Helium",
+              "Coding"
+            ],
+            "importance": 7,
+            "title": "Google Gemini Helium: 1M context capacity",
+            "summary": "Google announced Gemini Helium, a fast and affordable coding model with a 1 million context window, designed specifically for sub-agents to manage complex tasks.",
+            "simple_summary": "Google has released a new, cheap AI model that can read huge amounts of text at once. It is very fast at helping with coding work.",
+            "why_it_matters": "Larger context capacity allows agents to understand an entire project at once, reducing errors.",
+            "for_whom": "Software Developers",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/",
+            "audio": "audio/2026-12-25/en_6.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Product & Strategy",
+            "topics": [
+              "AI Agents",
+              "Copilot",
+              "Context"
+            ],
+            "importance": 7,
+            "title": "Microsoft Copilot: Context beats intelligence",
+            "summary": "Microsoft emphasizes that Copilot's success relies not just on model intelligence but on its ability to utilize business context effectively. Proper context makes the model more efficient.",
+            "simple_summary": "Microsoft says it is not enough for AI to be smart; it must also understand the user's specific work. The better the AI understands the environment, the more useful it becomes.",
+            "why_it_matters": "Focusing on data and context, rather than just model quality, drives real business efficiency.",
+            "for_whom": "Executives, Product Managers",
+            "source": "Lenny's Newsletter",
+            "url": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why"
+          }
+        ],
+        "tool_spotlight": {
+          "name": "Datasette Edit",
+          "best_for": "Cleaning and editing SQLite databases.",
+          "tip": "You can edit your datasets directly in your browser at edit.datasette.io for quick modifications."
+        },
+        "founder_story": {
+          "title": "Gamma's $100M ARR Journey",
+          "story": "Gamma reached $100M in annual recurring revenue by leveraging the influence of creators in their growth loop. One in three new signups came directly from creators. This proves the power of community-led growth in the AI era."
+        },
+        "full_audio": "audio/2026-12-25/en_full.mp3"
+      }
+    },
     {
       "date": "2026-12-24",
       "tr": {
