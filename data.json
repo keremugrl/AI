@@ -1,6 +1,314 @@
 {
-  "updated_at": "2026-12-25",
+  "updated_at": "2026-12-26",
   "reports": [
+    {
+      "date": "2026-12-26",
+      "tr": {
+        "headline": "Yapay zeka dünyasında ajanların yılı: Otonom sistemler artık iş süreçlerini devralıyor.",
+        "tldr": "2026'nın sonuna gelirken, yapay zeka artık sadece içerik üretmiyor; karmaşık görevleri yöneten otonom ajanlar haline geliyor. Büyük teknoloji şirketleri, güvenlik ve verimlilik odaklı yeni nesil ajan modellerini piyasaya sürüyor.",
+        "news": [
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Ajanları",
+            "topics": [
+              "AI Ajanları",
+              "Otonom Ajanlar",
+              "Kodlama"
+            ],
+            "importance": 10,
+            "title": "Microsoft Agensh 1.5 ile çoklu ajan dönemi",
+            "summary": "Microsoft, lider ajan gerektirmeyen yeni açık kaynaklı çoklu ajan sistemi Agensh 1.5'i tanıttı. 16 Claude ajanı, tek bir ajana göre daha düşük maliyetle çok daha yüksek başarı oranına ulaştı.",
+            "simple_summary": "Microsoft, tek bir akıllı yazılım yerine 16 tanesini birlikte çalıştıran yeni bir sistem geliştirdi. Bu yöntem, işlerin daha hızlı ve ucuza yapılmasını sağlıyor.",
+            "why_it_matters": "Çoklu ajan sistemleri, yapay zekanın tek başına yapamayacağı karmaşık işleri bölüşerek çözmesini sağlıyor.",
+            "for_whom": "Geliştiriciler, Şirketler",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/",
+            "audio": "audio/2026-12-26/tr_0.mp3"
+          },
+          {
+            "ai_tag": "OpenAI",
+            "category": "Yeni Model",
+            "topics": [
+              "Finans",
+              "GPT-6.3"
+            ],
+            "importance": 9,
+            "title": "ChatGPT for Financial Services ve GPT-6.3 Astra",
+            "summary": "OpenAI, finansal hizmetler için özelleştirilmiş yeni ChatGPT sürümünü GPT-6.3 Astra ile güncelledi. Sistem artık daha güçlü finansal akıl yürütme, şirket tarama ve veri analizi yeteneklerine sahip.",
+            "simple_summary": "OpenAI, bankacılar ve finans uzmanları için özel bir ChatGPT sürümü çıkardı. Bu yeni sürüm, karmaşık finansal verileri analiz edip şirketleri tarayabiliyor.",
+            "why_it_matters": "YZ'nin dikey sektörlerde derinlemesine uzmanlaşarak iş akışlarını otomatize etme eğilimini gösteriyor.",
+            "for_whom": "Finans Uzmanları, Şirketler",
+            "source": "OpenAI News",
+            "url": "https://openai.com/index/chatgpt-financial-services-updates",
+            "audio": "audio/2026-12-26/tr_1.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Yeni Model",
+            "topics": [
+              "AI Ajanları",
+              "Gemini",
+              "Kodlama"
+            ],
+            "importance": 9,
+            "title": "Google Gemini Helium: 1M bağlam penceresi",
+            "summary": "Google, 1 milyon bağlam penceresine sahip hızlı kodlama modeli Gemini Helium'u duyurdu. Model, düşük maliyetli yapısıyla alt ajanların çalışması için optimize edildi.",
+            "simple_summary": "Google, çok uzun dokümanları saniyeler içinde okuyabilen yeni bir yapay zeka modeli çıkardı. Bu model, özellikle yazılımcıların kodlarını kontrol etmesi için tasarlandı.",
+            "why_it_matters": "Uzun bağlam penceresi, yapay zekanın koca bir kütüphaneyi veya yazılım projesini tek seferde anlamasını mümkün kılıyor.",
+            "for_whom": "Geliştiriciler",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/",
+            "audio": "audio/2026-12-26/tr_2.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Araştırma",
+            "topics": [
+              "AI Ajanları",
+              "Güvenlik",
+              "Ajan Denetimi"
+            ],
+            "importance": 8,
+            "title": "Google DeepMind'dan gerçek zamanlı güvenlik denetimi",
+            "summary": "DeepMind, AI ajanlarının faaliyetlerini denetleyen yeni bir güvenlik ajanı tanıttı. Bu sistem, ajanların çalışma anında kontrol edilmesini sağlayarak riskleri azaltmayı hedefliyor.",
+            "simple_summary": "Google, yapay zeka ajanlarının hata yapmasını veya zararlı işler yapmasını engelleyen bir 'bekçi' sistem geliştirdi. Bu sistem, ajanları sürekli olarak takip ediyor.",
+            "why_it_matters": "Otonom ajanlar yaygınlaştıkça, onların denetimi güvenlik için en büyük öncelik haline geliyor.",
+            "for_whom": "Şirketler, Araştırmacılar",
+            "source": "Google DeepMind",
+            "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+            "audio": "audio/2026-12-26/tr_3.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Araç",
+            "topics": [
+              "AI Ajanları",
+              "Verimlilik",
+              "Otomasyon"
+            ],
+            "importance": 8,
+            "title": "Things uygulaması artık ChatGPT ve Claude ile çalışıyor",
+            "summary": "Popüler görev yönetimi uygulaması Things, ChatGPT ve Claude entegrasyonu kazandı. Kullanıcılar artık yapay zekaya görev oluşturma ve planlama yaptırabiliyor.",
+            "simple_summary": "Görevlerinizi takip ettiğiniz uygulama artık yapay zeka ile konuşabiliyor. Ona 'programımı ayarla' dediğinizde sizin yerinize işlerinizi planlıyor.",
+            "why_it_matters": "YZ'nin sadece içerik üretmekten çıkıp günlük araçlarımıza entegre olup işlerimizi yönettiğini gösteriyor.",
+            "for_whom": "Öğrenciler, Çalışanlar",
+            "source": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+            "audio": "audio/2026-12-26/tr_4.mp3"
+          },
+          {
+            "ai_tag": "Genel",
+            "category": "Ürün & Strateji",
+            "topics": [
+              "Yazılım",
+              "Gelecek"
+            ],
+            "importance": 7,
+            "title": "Kodlamayı öğrenmek hala değerli mi?",
+            "summary": "Sebastian Raschka, yapay zeka çağında yazılım geliştirmenin geleceğini tartışıyor. Kod yazma becerisinin, yapay zekayı denetlemek için hala kritik bir yetenek olduğunu savunuyor.",
+            "simple_summary": "Yapay zeka kod yazabiliyor olsa da, kodlamayı bilmek hala çok önemli. Çünkü yapay zekanın ürettiği işleri kontrol etmek ve düzeltmek için bu bilgiye ihtiyaç var.",
+            "why_it_matters": "YZ çağında insan uzmanlığının yerini neyin alacağı konusundaki tartışmalara net bir bakış sunuyor.",
+            "for_whom": "Öğrenciler, Geliştiriciler",
+            "source": "Ahead of AI",
+            "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
+            "audio": "audio/2026-12-26/tr_5.mp3"
+          },
+          {
+            "ai_tag": "Meta",
+            "category": "Ürün & Strateji",
+            "topics": [
+              "Telif",
+              "Yasal"
+            ],
+            "title": "Meta çalışanları yayıncılar konusundaki riskleri biliyordu",
+            "summary": "Mahkeme belgeleri, Meta çalışanlarının modellerini eğitmek için kullandıkları içeriklerin yayıncılara zarar verdiğini ve trafik çaldığını önceden bildiklerini ortaya koyuyor.",
+            "simple_summary": "Meta'nın kendi çalışanları, yapay zekalarının internetteki haber sitelerinden içerik çalarak onları zarara uğrattığını itiraf etmiş. Bu durum büyük bir yasal soruna dönüşebilir.",
+            "why_it_matters": "Büyük YZ modellerinin telif hakları ve etik eğitim verisi kullanımı konusundaki yasal baskıları artırıyor.",
+            "for_whom": "Şirketler, Hukukçular",
+            "source": "The Verge AI",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+            "audio": "audio/2026-12-26/tr_6.mp3"
+          },
+          {
+            "ai_tag": "Genel",
+            "category": "Araştırma",
+            "topics": [
+              "2026 Özeti",
+              "Teknoloji"
+            ],
+            "importance": 6,
+            "title": "2026'nın en iyi 20 yapay zeka teknolojisi",
+            "summary": "MarkTechPost, 2026 yılına damgasını vuran karar modelleri ve dünya modelleri gibi 20 temel teknolojiyi listeleyen bir rehber yayınladı.",
+            "simple_summary": "Bu yıl yapay zeka alanında en çok öne çıkan 20 teknoloji listelendi. Yeni nesil modellerin nasıl çalıştığını anlamak için harika bir özet.",
+            "why_it_matters": "Hızla değişen YZ dünyasında nelerin kalıcı olduğunu anlamak için bir yol haritası sunuyor.",
+            "for_whom": "Geliştiriciler, Araştırmacılar",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/",
+            "audio": "audio/2026-12-26/tr_7.mp3"
+          }
+        ],
+        "tool_spotlight": {
+          "name": "Gemini Helium",
+          "best_for": "Uzun kod dosyalarını analiz etme ve alt ajanları yönetme.",
+          "tip": "Karmaşık bir yazılım projesini tek seferde analiz ettirmek için Gemini Helium'un 1M bağlam penceresini kullanın."
+        },
+        "founder_story": {
+          "title": "Gamma'nın 0'dan 100M ARR'ye yolculuğu",
+          "story": "Gamma, içerik oluşturucuları iş modelinin merkezine koyarak büyük bir başarı yakaladı. Her üç yeni kullanıcıdan biri, başka bir içerik oluşturucu sayesinde platforma katıldı. Bu, topluluk odaklı büyümenin yapay zeka dünyasındaki gücünü kanıtlıyor."
+        },
+        "full_audio": "audio/2026-12-26/tr_full.mp3"
+      },
+      "en": {
+        "headline": "The year of AI agents: Autonomous systems are taking over workflows.",
+        "tldr": "As 2026 comes to a close, AI is moving beyond content generation to become autonomous agents that manage complex tasks. Tech giants are launching next-gen models focused on safety and operational efficiency.",
+        "news": [
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Agents",
+            "topics": [
+              "AI Agents",
+              "Autonomous Agents",
+              "Coding"
+            ],
+            "importance": 10,
+            "title": "Microsoft Agensh 1.5: The multi-agent era",
+            "summary": "Microsoft released Agensh 1.5, an open-source multi-agent harness that requires no lead agent. 16 Claude agents outperformed a single agent at the same cost on complex benchmarks.",
+            "simple_summary": "Microsoft built a system where 16 AI agents work together instead of just one. This helps companies finish complex tasks faster and cheaper.",
+            "why_it_matters": "Multi-agent systems allow AI to solve complex problems by dividing labor, much like a human team.",
+            "for_whom": "Developers, Companies",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/"
+          },
+          {
+            "ai_tag": "OpenAI",
+            "category": "New Model",
+            "topics": [
+              "Finance",
+              "GPT-6.3"
+            ],
+            "importance": 9,
+            "title": "ChatGPT for Financial Services with GPT-6.3 Astra",
+            "summary": "OpenAI updated its financial-focused ChatGPT with GPT-6.3 Astra, offering stronger financial reasoning, automated company screening, and expanded data tools.",
+            "simple_summary": "OpenAI released a special version of ChatGPT for bankers and financial experts. It can analyze complex financial documents and screen companies automatically.",
+            "why_it_matters": "It shows AI is becoming a specialized tool for vertical industries, moving beyond general-purpose use.",
+            "for_whom": "Finance Professionals, Companies",
+            "source": "OpenAI News",
+            "url": "https://openai.com/index/chatgpt-financial-services-updates"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "New Model",
+            "topics": [
+              "AI Agents",
+              "Gemini",
+              "Coding"
+            ],
+            "importance": 9,
+            "title": "Google Gemini Helium: 1M context window",
+            "summary": "Google released Gemini Helium, a fast 1M-context model optimized for coding and sub-agent tasks, maintaining affordable pricing.",
+            "simple_summary": "Google launched a new AI that can read huge amounts of information in seconds. It is designed to help programmers check and write code.",
+            "why_it_matters": "Large context windows allow AI to understand entire software projects or libraries in one go.",
+            "for_whom": "Developers",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Research",
+            "topics": [
+              "AI Agents",
+              "Safety",
+              "Agent Oversight"
+            ],
+            "importance": 8,
+            "title": "Google DeepMind's real-time security oversight",
+            "summary": "DeepMind introduced a new security agent that monitors other AI agents in real-time, aiming to reduce risks during autonomous operations.",
+            "simple_summary": "Google created a 'security guard' AI that watches other AI agents. It stops them from making mistakes or doing harmful things.",
+            "why_it_matters": "As agents become more autonomous, monitoring their behavior is critical for safe deployment.",
+            "for_whom": "Companies, Researchers",
+            "source": "Google DeepMind",
+            "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+            "audio": "audio/2026-12-26/en_3.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Tool",
+            "topics": [
+              "AI Agents",
+              "Productivity",
+              "Automation"
+            ],
+            "importance": 8,
+            "title": "Things app now works with ChatGPT and Claude",
+            "summary": "The popular task management app Things has added support for ChatGPT and Claude, allowing users to automate task creation and scheduling.",
+            "simple_summary": "Your favorite to-do list app now works with AI. You can tell it to organize your day, and it will plan your schedule for you.",
+            "why_it_matters": "This marks a shift where AI is deeply integrated into our daily tools to manage our lives.",
+            "for_whom": "Students, Professionals",
+            "source": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+          },
+          {
+            "ai_tag": "Genel",
+            "category": "Product & Strategy",
+            "topics": [
+              "Software",
+              "Future"
+            ],
+            "importance": 7,
+            "title": "Is it still worth learning to code?",
+            "summary": "Sebastian Raschka discusses the future of coding in the AI era, arguing that coding skills are still vital for overseeing and verifying AI-generated work.",
+            "simple_summary": "Even though AI can write code, learning to code is still very important. You need to know how to check and fix the work that AI creates.",
+            "why_it_matters": "It addresses the critical debate on the value of human expertise in an AI-dominated world.",
+            "for_whom": "Students, Developers",
+            "source": "Ahead of AI",
+            "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42"
+          },
+          {
+            "ai_tag": "Meta",
+            "category": "Product & Strategy",
+            "topics": [
+              "Copyright",
+              "Legal"
+            ],
+            "title": "Meta employees knew about publisher risk",
+            "summary": "Unredacted court filings reveal that Meta employees were aware that their AI models were benefiting from publisher content while potentially driving traffic away from those same sites.",
+            "simple_summary": "Internal documents show Meta knew their AI was taking content from websites without giving anything back. This could lead to major legal trouble.",
+            "why_it_matters": "It intensifies the legal and ethical pressure on big tech companies regarding how they train their AI models.",
+            "for_whom": "Companies, Lawyers",
+            "source": "The Verge AI",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+            "audio": "audio/2026-12-26/en_6.mp3"
+          },
+          {
+            "ai_tag": "Genel",
+            "category": "Research",
+            "topics": [
+              "2026 Review",
+              "Technology"
+            ],
+            "importance": 6,
+            "title": "Top 20 AI technologies of 2026",
+            "summary": "MarkTechPost published a guide to the 20 fundamental technologies, such as decision models and world models, that defined 2026.",
+            "simple_summary": "A list of the 20 most important AI technologies from this year. It is a great guide to understand how the newest AI systems actually work.",
+            "why_it_matters": "It provides a clear roadmap of what is truly changing in the fast-moving AI landscape.",
+            "for_whom": "Developers, Researchers",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/",
+            "audio": "audio/2026-12-26/en_7.mp3"
+          }
+        ],
+        "tool_spotlight": {
+          "name": "Gemini Helium",
+          "best_for": "Analyzing long code files and managing sub-agents.",
+          "tip": "Use the 1M context window of Gemini Helium to have it analyze your entire software repository at once."
+        },
+        "founder_story": {
+          "title": "Gamma's journey to $100M ARR",
+          "story": "Gamma scaled from $0 to $100M ARR by putting creators at the center of their business model. One in three new signups came from existing creators using the platform. This proves the power of community-led growth in the AI era."
+        },
+        "full_audio": "audio/2026-12-26/en_full.mp3"
+      }
+    },
     {
       "date": "2026-12-25",
       "tr": {
