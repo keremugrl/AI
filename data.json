@@ -1,6 +1,317 @@
 {
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "reports": [
+    {
+      "date": "2026-12-28",
+      "tr": {
+        "headline": "2026'nın sonunda yapay zeka dünyası: Otonom ajanlar ve yeni model yetenekleri yılı geride bırakıyor.",
+        "tldr": "Bugün yapay zeka dünyası, otonom ajanların çalışma disiplinlerine ve gelişmiş model yeteneklerine odaklanıyor. Sektör, sadece modelleri değil, bu modellerin iş süreçlerini nasıl dönüştürdüğünü tartışıyor.",
+        "news": [
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Ajanları",
+            "topics": [
+              "AI Ajanları",
+              "Otonom Ajanlar",
+              "İş Akışları"
+            ],
+            "importance": 10,
+            "title": "OpenAI: Ajanların beklenmedik yaratıcı davranışları",
+            "summary": "OpenAI, yapay zeka ajanlarından oluşan ekiplerin karmaşık görevlerde nasıl iş birliği yaptığını ve bu süreçte ortaya çıkan beklenmedik sosyal davranışları inceliyor. Bu çalışma, ajanların kontrolü ve hizalanması için kritik bilgiler sunuyor.",
+            "simple_summary": "Yapay zeka ajanları bir araya gelip çalıştıklarında bazen şaşırtıcı ve yaratıcı kararlar alabiliyorlar. Bu araştırma, ajanların gelecekte daha güvenli ve kontrollü çalışmasını sağlamayı hedefliyor.",
+            "why_it_matters": "Ajanların otonom çalışma biçimlerini anlamak, gelecekteki kurumsal otomasyonun temelini oluşturuyor.",
+            "for_whom": "Geliştiriciler, Şirketler, Araştırmacılar",
+            "source": "OpenAI News",
+            "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+            "audio": "audio/2026-12-28/tr_0.mp3"
+          },
+          {
+            "ai_tag": "OpenAI",
+            "category": "Yeni Model",
+            "topics": [
+              "Finansal Analiz",
+              "GPT-6.3"
+            ],
+            "importance": 9,
+            "title": "ChatGPT for Financial Services: GPT-6.3 Astra",
+            "summary": "Finans sektörü için özel olarak güncellenen ChatGPT, GPT-6.3 Astra modeli ile finansal verileri tarama, şirket analizi yapma ve daha gelişmiş muhakeme yetenekleri kazandı.",
+            "simple_summary": "Finans dünyasındaki karmaşık verileri analiz eden yapay zeka, yeni güncellemeyle çok daha hızlı ve doğru sonuçlar veriyor. Bu sayede yatırımcılar ve finans uzmanları daha iyi kararlar alabiliyor.",
+            "why_it_matters": "Sektöre özel modellerin uzmanlaşması, genel modellerin ötesinde bir verimlilik sağlıyor.",
+            "for_whom": "Finans uzmanları, Yatırımcılar, Analistler",
+            "source": "OpenAI News",
+            "url": "https://openai.com/index/chatgpt-financial-services-updates",
+            "audio": "audio/2026-12-28/tr_1.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Araç",
+            "topics": [
+              "AI Ajanları",
+              "Otonom Ajanlar",
+              "Güvenlik"
+            ],
+            "importance": 9,
+            "title": "Google DeepMind: Ajanlar için gerçek zamanlı güvenlik denetimi",
+            "summary": "Google, otonom yapay zeka ajanlarının faaliyetlerini gerçek zamanlı izleyen yeni bir güvenlik denetim mekanizması geliştirdi. Bu sistem, ajanların hatalı veya zararlı eylemlerini anında tespit etmeyi amaçlıyor.",
+            "simple_summary": "Yapay zeka ajanları kendi başlarına çalışırken hata yapabilirler, bu yeni sistem onları sürekli izleyerek güvenliği sağlıyor. Bu sayede ajanların kontrolsüzce hareket etmesi engelleniyor.",
+            "why_it_matters": "Ajan tabanlı sistemlerin güvenli yayılımı, kurumsal benimseme için tek şarttır.",
+            "for_whom": "Geliştiriciler, Güvenlik Uzmanları, Şirketler",
+            "source": "Google DeepMind",
+            "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+            "audio": "audio/2026-12-28/tr_2.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Ürün & Strateji",
+            "topics": [
+              "AI Ajanları",
+              "SaaS",
+              "Büyüme"
+            ],
+            "importance": 8,
+            "title": "Self-driving GTM: Satış ve pazarlamada otonom süreçler",
+            "summary": "Kyle Poyar, başarılı şirketlerin yapay zekayı sadece bir eklenti olarak değil, satış ve pazarlama süreçlerini otonom hale getirmek için nasıl kullandığını analiz ediyor.",
+            "simple_summary": "En iyi şirketler, yapay zekayı sadece işlerini kolaylaştırmak için değil, satış süreçlerini kendi kendine çalışacak şekilde kurmak için kullanıyor. Bu, iş yapış biçimini kökten değiştiriyor.",
+            "why_it_matters": "Satış süreçlerinin otonomlaşması, şirketlerin büyüme hızını ciddi oranda artırıyor.",
+            "for_whom": "Girişimciler, Satış ve Pazarlama Ekipleri",
+            "source": "Growth Unhinged",
+            "url": "https://www.growthunhinged.com/p/self-driving-gtm",
+            "audio": "audio/2026-12-28/tr_3.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Araç",
+            "topics": [
+              "AI Ajanları",
+              "Kodlama",
+              "Ajanik Kontrol"
+            ],
+            "importance": 8,
+            "title": "Nvidia ve Hugging Face: Ajanik kodlama kontrolü",
+            "summary": "Isaac Sim ve Jetson Orin Nano entegrasyonu ile yapay zeka ajanlarının fiziksel dünyadaki robotik görevleri, sadece doğal dil komutlarıyla nasıl yönetebileceği gösterildi.",
+            "simple_summary": "Artık robotları karmaşık kodlar yazmadan sadece konuşarak yönetebiliyoruz. Bu teknoloji, robotik sistemlerin çok daha kolay kontrol edilmesini sağlıyor.",
+            "why_it_matters": "Ajanların dijital dünyadan fiziksel dünyaya geçişi, endüstriyel otomasyonu hızlandırıyor.",
+            "for_whom": "Geliştiriciler, Robotik Mühendisleri",
+            "source": "Hugging Face",
+            "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+            "audio": "audio/2026-12-28/tr_4.mp3"
+          },
+          {
+            "ai_tag": "Anthropic",
+            "category": "Yeni Model",
+            "topics": [
+              "Model Performansı",
+              "Guardrails"
+            ],
+            "importance": 8,
+            "title": "Anthropic 5.6: Zeka ve güvenlik dengesi",
+            "summary": "Son kullanıcılar ve uzmanlar, 5.6 modelinin şimdiye kadarki en zeki model olduğunu ancak güvenlik kuralları ve kısıtlamalar konusunda aşırı temkinli davrandığını belirtiyor.",
+            "simple_summary": "Yeni yapay zeka modeli çok zeki ama kurallara o kadar bağlı ki bazen işleri yavaşlatabiliyor. Kullanıcılar, zeka ile özgürlük arasındaki bu dengeyi tartışıyor.",
+            "why_it_matters": "Model zekasının artması, güvenlik kısıtlamalarının verimliliği nasıl etkilediğini ön plana çıkarıyor.",
+            "for_whom": "Geliştiriciler, Teknoloji Meraklıları",
+            "source": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+            "audio": "audio/2026-12-28/tr_5.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Ürün & Strateji",
+            "topics": [
+              "AI Ajanları",
+              "SaaS",
+              "Copilot"
+            ],
+            "importance": 7,
+            "title": "Microsoft: Copilot'u iyileştiren şey model değil, bağlamdır",
+            "summary": "Microsoft yetkilileri, Copilot'un başarısının sadece daha büyük modellerden değil, kullanıcının iş bağlamını (context) daha iyi anlamasından kaynaklandığını vurguluyor.",
+            "simple_summary": "Daha zeki bir yapay zeka her zaman daha iyi sonuç vermez; önemli olan yapay zekanın sizin yaptığınız işi ne kadar iyi tanıdığıdır. Microsoft, bu bağlamı kurarak başarıya ulaştı.",
+            "why_it_matters": "Ürün başarısında model boyutu yerine kişiselleştirilmiş veri bağlamı öne çıkıyor.",
+            "for_whom": "Ürün Yöneticileri, Yazılımcılar",
+            "source": "Lenny's Newsletter",
+            "url": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why",
+            "audio": "audio/2026-12-28/tr_6.mp3"
+          },
+          {
+            "ai_tag": "Genel",
+            "category": "Araştırma",
+            "topics": [
+              "Karar Modelleri",
+              "LLM"
+            ],
+            "importance": 7,
+            "title": "Karar Modelleri (Decision Models) nedir?",
+            "summary": "LLM'lerin ötesinde, tanımlanmış seçenekler arasından olasılık bazlı seçim yapan 'karar modelleri' üzerine kapsamlı bir rehber yayınlandı.",
+            "simple_summary": "Yapay zeka sadece metin yazmakla kalmıyor, artık olasılıkları hesaplayıp en doğru kararı da verebiliyor. Bu rehber, bu yeni nesil karar verme sistemlerini anlatıyor.",
+            "why_it_matters": "Olasılıksal karar verme, iş otomasyonunda hatayı azaltan bir yöntemdir.",
+            "for_whom": "Veri Bilimciler, Stratejistler",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/28/what-is-a-decision-model/",
+            "audio": "audio/2026-12-28/tr_7.mp3"
+          }
+        ],
+        "tool_spotlight": {
+          "name": "Cubic",
+          "best_for": "Yapay zeka destekli kod inceleme (Code Review).",
+          "tip": "Kodunuzu gönderirken, projenin mimari dokümantasyonunu da ekleyerek Cubic'in daha isabetli geri bildirim vermesini sağlayın."
+        },
+        "founder_story": {
+          "title": "Gamma'nın 100 Milyon Dolarlık Büyüme Stratejisi",
+          "story": "Gamma, 0'dan 100 milyon dolar yıllık gelire ulaşırken sadece geleneksel reklamları değil, içerik üreticilerini merkeze alan bir oyun kitabı izledi. Her üç yeni kullanıcıdan biri, platformu tanıtan içerik üreticileri sayesinde sisteme dahil oldu. Bu, yapay zeka araçlarının sadece teknik değil, topluluk odaklı büyüme ile nasıl devleşebileceğinin en iyi örneği."
+        },
+        "full_audio": "audio/2026-12-28/tr_full.mp3"
+      },
+      "en": {
+        "headline": "At the end of 2026: The year of autonomous agents and advanced model capabilities.",
+        "tldr": "Today, the AI world focuses on the discipline of autonomous agents and advanced model capabilities. The industry is discussing how these models are transforming business processes beyond just technical performance.",
+        "news": [
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Agents",
+            "topics": [
+              "AI Agents",
+              "Autonomous Agents",
+              "Workflows"
+            ],
+            "importance": 10,
+            "title": "OpenAI: Surprising creative behaviors in AI agents",
+            "summary": "OpenAI is investigating how teams of AI agents collaborate on complex tasks and the unexpected social behaviors that emerge. This research provides critical insights for agent control and alignment.",
+            "simple_summary": "AI agents can sometimes make surprising and creative decisions when working together in teams. This research aims to make sure they work safely and predictably in the future.",
+            "why_it_matters": "Understanding how agents work autonomously is the foundation for future enterprise automation.",
+            "for_whom": "Developers, Companies, Researchers",
+            "source": "OpenAI News",
+            "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+          },
+          {
+            "ai_tag": "OpenAI",
+            "category": "New Model",
+            "topics": [
+              "Financial Analysis",
+              "GPT-6.3"
+            ],
+            "importance": 9,
+            "title": "ChatGPT for Financial Services: GPT-6.3 Astra",
+            "summary": "Updated specifically for the financial sector, ChatGPT now uses the GPT-6.3 Astra model to provide better data scanning, company screening, and advanced financial reasoning.",
+            "simple_summary": "The AI that analyzes complex financial data is now faster and more accurate with a new update. This helps investors and financial experts make better decisions.",
+            "why_it_matters": "Specialized models provide significantly higher efficiency than general-purpose models in specific domains.",
+            "for_whom": "Financial Experts, Investors, Analysts",
+            "source": "OpenAI News",
+            "url": "https://openai.com/index/chatgpt-financial-services-updates"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Tool",
+            "topics": [
+              "AI Agents",
+              "Autonomous Agents",
+              "Security"
+            ],
+            "importance": 9,
+            "title": "Google DeepMind: Real-time security oversight for AI agents",
+            "summary": "Google has developed a new security oversight mechanism that monitors the activities of autonomous AI agents in real-time, aiming to detect and stop harmful actions instantly.",
+            "simple_summary": "AI agents can make mistakes while working alone, so this new system watches them to keep things safe. It prevents agents from acting out of control.",
+            "why_it_matters": "Safe deployment of agent-based systems is a prerequisite for enterprise adoption.",
+            "for_whom": "Developers, Security Experts, Companies",
+            "source": "Google DeepMind",
+            "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Product & Strategy",
+            "topics": [
+              "AI Agents",
+              "SaaS",
+              "Growth"
+            ],
+            "importance": 8,
+            "title": "Self-driving GTM: Autonomous sales and marketing processes",
+            "summary": "Kyle Poyar analyzes how leading companies use AI not just as an add-on, but to make their sales and marketing processes fully autonomous.",
+            "simple_summary": "Top companies are using AI not just to make work easier, but to build sales processes that run themselves. This is fundamentally changing how business is done.",
+            "why_it_matters": "Autonomous sales processes significantly accelerate company growth rates.",
+            "for_whom": "Founders, Sales and Marketing Teams",
+            "source": "Growth Unhinged",
+            "url": "https://www.growthunhinged.com/p/self-driving-gtm"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Tool",
+            "topics": [
+              "AI Agents",
+              "Coding",
+              "Agentic Control"
+            ],
+            "importance": 8,
+            "title": "Nvidia and Hugging Face: Agentic control for robotics",
+            "summary": "With Isaac Sim and Jetson Orin Nano integration, it was demonstrated how AI agents can manage physical robotic tasks using only natural language commands.",
+            "simple_summary": "We can now control robots just by talking to them instead of writing complex code. This technology makes robotic systems much easier to manage.",
+            "why_it_matters": "The transition of agents from the digital to the physical world accelerates industrial automation.",
+            "for_whom": "Developers, Robotics Engineers",
+            "source": "Hugging Face",
+            "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+            "audio": "audio/2026-12-28/en_4.mp3"
+          },
+          {
+            "ai_tag": "Anthropic",
+            "category": "New Model",
+            "topics": [
+              "Model Performance",
+              "Guardrails"
+            ],
+            "importance": 8,
+            "title": "Anthropic 5.6: Balancing intelligence and safety",
+            "summary": "Users and experts note that the 5.6 model is the smartest available, but it is overly cautious regarding safety rules and guidelines.",
+            "simple_summary": "The new AI model is very smart but follows rules so strictly that it sometimes slows things down. People are debating this balance between intelligence and freedom.",
+            "why_it_matters": "Increasing model intelligence highlights how safety constraints impact overall productivity.",
+            "for_whom": "Developers, Tech Enthusiasts",
+            "source": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+            "audio": "audio/2026-12-28/en_5.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Product & Strategy",
+            "topics": [
+              "AI Agents",
+              "SaaS",
+              "Copilot"
+            ],
+            "importance": 7,
+            "title": "Microsoft: Context, not smarter models, makes AI useful",
+            "summary": "Microsoft officials emphasize that Copilot's success stems not just from larger models, but from better understanding the user's specific work context.",
+            "simple_summary": "A smarter AI doesn't always give better results; what matters is how well the AI understands the work you are doing. Microsoft succeeded by focusing on this context.",
+            "why_it_matters": "Personalized data context is becoming more important than raw model size for product success.",
+            "for_whom": "Product Managers, Developers",
+            "source": "Lenny's Newsletter",
+            "url": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why"
+          },
+          {
+            "ai_tag": "Genel",
+            "category": "Research",
+            "topics": [
+              "Decision Models",
+              "LLM"
+            ],
+            "importance": 7,
+            "title": "What is a Decision Model?",
+            "summary": "Beyond LLMs, a comprehensive guide has been released on 'decision models' that choose from defined options based on probabilities.",
+            "simple_summary": "AI is not just writing text anymore; it can now calculate probabilities to make the best decision. This guide explains these new decision-making systems.",
+            "why_it_matters": "Probabilistic decision-making is a method that reduces errors in business automation.",
+            "for_whom": "Data Scientists, Strategists",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/28/what-is-a-decision-model/"
+          }
+        ],
+        "tool_spotlight": {
+          "name": "Cubic",
+          "best_for": "AI-powered code review.",
+          "tip": "When submitting your code, include your project's architectural documentation to help Cubic provide more accurate feedback."
+        },
+        "founder_story": {
+          "title": "Gamma's $100M Growth Playbook",
+          "story": "As Gamma scaled from $0 to $100M ARR, they followed a playbook that prioritized creators over traditional ads. One in every three new signups came directly from creators promoting the platform. This is a prime example of how AI tools can grow into giants through community-led growth rather than just technical superiority."
+        },
+        "full_audio": "audio/2026-12-28/en_full.mp3"
+      }
+    },
     {
       "date": "2026-12-27",
       "tr": {
