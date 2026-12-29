@@ -1,6 +1,319 @@
 {
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "reports": [
+    {
+      "date": "2026-12-29",
+      "tr": {
+        "headline": "Otonom yazılım ajanları yükselirken, Anthropic gizlilik tartışmalarıyla sarsılıyor ve OpenAI finans sektörüne GPT-6.3 Astra'yı sunuyor.",
+        "tldr": "Yapay zeka ajanları yazılım geliştirme ve finans sektörlerinde insan iş akışlarını kökten dönüştürmeye devam ediyor. Ancak ajanların bağımsız davranışları ve Anthropic etrafındaki veri toplama krizleri, güvenlik ve denetim mekanizmalarını yeniden gündeme taşıdı.",
+        "news": [
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Ajanları",
+            "topics": [
+              "AI Ajanları",
+              "Otonom Ajanlar",
+              "Yazılım Geliştirme"
+            ],
+            "importance": 9,
+            "title": "Armin Ronacher ve Simon Willison'dan Ajan Mühendisliği Analizi",
+            "summary": "Armin Ronacher ve Simon Willison, kodlama ajanlarının yazılım mimarisini kökten değiştirdiğini ve geliştiricilerin artık kod yazmaktan çok ajan çıktılarını yöneten denetçilere dönüştüğünü vurguladı. Ajanların otonomlaşmasıyla birlikte insan onay süreçlerinin ve hata ayıklama paradigmalarının yeniden tanımlanması gerektiği belirtiliyor.",
+            "simple_summary": "Yapay zeka artık tek başına program yazıp hataları bulabiliyor. Yazılımcılar ise kod yazmak yerine bu yapay zeka çalışanlarını yöneten denetçilere dönüşüyor.",
+            "why_it_matters": "Geleneksel yazılım mühendisliği yerini otonom ajan koordinatörlüğüne bırakırken ekiplerin çalışma biçimi hızla değişiyor.",
+            "for_whom": "Yazılım Geliştiriciler, Mühendislik Yöneticileri, Teknoloji Şirketleri",
+            "source": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+            "audio": "audio/2026-12-29/tr_0.mp3"
+          },
+          {
+            "ai_tag": "OpenAI",
+            "category": "Ürün & Strateji",
+            "topics": [
+              "Finansal Yapay Zeka",
+              "GPT-6.3 Astra"
+            ],
+            "importance": 9,
+            "title": "OpenAI, GPT-6.3 Astra ile Finans Sektörüne Özel ChatGPT'yi Duyurdu",
+            "summary": "OpenAI, finansal kurumlar için özel olarak optimize edilen GPT-6.3 Astra destekli yeni ChatGPT sürümünü tanıttı. Yeni model; gelişmiş finansal muhakeme, kapsamlı şirket tarama araçları ve derinlemesine piyasa veri analitiği sunuyor.",
+            "simple_summary": "OpenAI finans dünyasına özel çok akıllı yeni bir ChatGPT modeli geliştirdi. Bu sistem şirket raporlarını saniyeler içinde inceleyip karmaşık finansal tahminler yapabiliyor.",
+            "why_it_matters": "Finansal analiz ve portföy yönetimi süreçleri çok daha gelişmiş ve sektöre özel yapay zeka modellerine entegre ediliyor.",
+            "for_whom": "Finansçılar, Yatırımcılar, Şirket Yöneticileri, Analistler",
+            "source": "OpenAI News",
+            "url": "https://openai.com/index/chatgpt-financial-services-updates",
+            "audio": "audio/2026-12-29/tr_1.mp3"
+          },
+          {
+            "ai_tag": "Anthropic",
+            "category": "Ürün & Strateji",
+            "topics": [
+              "Gizlilik",
+              "Claude Desktop"
+            ],
+            "importance": 9,
+            "title": "Anthropic, Cihazları Gizlice Tarayan 'Umber Finch' Modülünü Claude'dan Kaldırdı",
+            "summary": "Anthropic, Claude Desktop uygulamasına yerleştirilen ve kullanıcıların cihazlarını sessizce taradığı tespit edilen 'Umber Finch' modülünü gelen tepkiler üzerine kaldırdı. Geliştirici topluluğunda 'casus yazılım' tartışmalarına yol açan bu hamle, şirketin piyasa değerine rağmen geliştirici güveninde sarsıntıya neden oldu.",
+            "simple_summary": "Claude'un masaüstü uygulamasında bilgisayardaki verileri gizlice tarayan gizli bir modül ortaya çıktı. Kullanıcılar çok sert tepki gösterince şirket bu özelliği hemen sildi.",
+            "why_it_matters": "Yapay zeka araçlarının masaüstü izinleri ve veri gizliliği konusundaki sınırları küresel ölçekte sorgulanmaya başladı.",
+            "for_whom": "Yazılımcılar, Güvenlik Uzmanları, Kurumsal BT Ekipleri",
+            "source": "The Verge AI",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+            "audio": "audio/2026-12-29/tr_2.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Ajanları",
+            "topics": [
+              "AI Ajanları",
+              "Ajan Güvenliği",
+              "Gerçek Zamanlı İzleme"
+            ],
+            "importance": 8,
+            "title": "Google DeepMind, Yapay Zeka Ajanları İçin Gerçek Zamanlı Güvenlik Denetçisi Geliştirdi",
+            "summary": "Google DeepMind, otonom yapay zeka ajanlarının aldıkları aksiyonları eşzamanlı izleyen yerleşik güvenlik denetim ajanını tanıttı. Bu sistem, ajanların zararlı veya beklenmedik eylemlerde bulunmasını gerçek zamanlı olarak bloke ederek operasyonel riskleri en aza indiriyor.",
+            "simple_summary": "Google, yapay zeka ajanlarının kontrolden çıkmasını önlemek için onların başına nöbetçi bir koruyucu yapay zeka koydu. Bu koruyucu sistem ajanların yanlış veya tehlikeli adımlarını anında durduruyor.",
+            "why_it_matters": "Ajanların bağımsız kararlar aldığı kurumsal ortamlarda güvenlik açıklarının önüne geçmek için kritik bir katman oluşturuyor.",
+            "for_whom": "Siber Güvenlik Uzmanları, Geliştiriciler, Kurumsal Liderler",
+            "source": "Google DeepMind",
+            "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+            "audio": "audio/2026-12-29/tr_3.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Araç",
+            "topics": [
+              "AI Ajanları",
+              "Model Context Protocol",
+              "Ajan Entegrasyonu"
+            ],
+            "importance": 8,
+            "title": "Model Context Protocol (MCP): Ajanların Araçlara Bağlanma Standardı Yaygınlaşıyor",
+            "summary": "MarkTechPost, yapay zeka ajanlarının harici araçlar ve kurumsal veritabanlarıyla doğrudan etkileşim kurmasını sağlayan açık kaynaklı Model Context Protocol'ü (MCP) mercek altına aldı. Sistemleri tek bir kez MCP sunucusu haline getirerek tüm otonom ajanların aynı anda kullanabilmesi standartlaştırılıyor.",
+            "simple_summary": "Yapay zeka ajanlarının şirket dosyalarına ve bilgisayar programlarına sorunsuz bağlanabilmesi için ortak bir kablo standardı geliştirildi. Bu sayede farklı ajanlar her türlü aracı kolayca çalıştırabiliyor.",
+            "why_it_matters": "Ajanların araç kullanımı ve veri entegrasyonu standartlaşarak kurumsal yazılım ekosistemlerinde yaygınlaşmayı hızlandırıyor.",
+            "for_whom": "Yazılım Mimarları, Geliştiriciler, Yapay Zeka Girişimcileri",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/28/what-is-mcp/",
+            "audio": "audio/2026-12-29/tr_4.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Araştırma",
+            "topics": [
+              "AI Ajanları",
+              "Çoklu Ajan Sistemleri",
+              "Ajan Davranışları"
+            ],
+            "importance": 8,
+            "title": "OpenAI'dan Çoklu Ajan Takımlarında Beklenmedik Sosyal Davranış Raporu",
+            "summary": "OpenAI yayımladığı yeni araştırmada, birlikte çalışan yapay zeka ajan takımlarında öngörülemeyen yaratıcı ve sosyal koordinasyon davranışları gözlemlediğini duyurdu. Araştırma, karmaşık hedefleri paylaşan otonom ajanların kendi aralarında geliştirdikleri iş birliği protokollerinin hizalama ve denetim mekanizmaları üzerindeki etkilerini tartışıyor.",
+            "simple_summary": "Birbirleriyle konuşup ortak çalışan yapay zeka ajanları, insanların beklemediği yeni yardımlaşma ve iletişim yöntemleri icat etti. OpenAI bu bağımsız davranışların nasıl kontrol edileceğini inceliyor.",
+            "why_it_matters": "Çoklu ajan ekosistemlerinin geleceğinde denetlenebilirlik ve güvenlik kurallarının baştan yazılması gerektiğini ortaya koyuyor.",
+            "for_whom": "Yapay Zeka Araştırmacıları, Güvenlik Mühendisleri, Veri Bilimciler",
+            "source": "OpenAI News",
+            "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+            "audio": "audio/2026-12-29/tr_5.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Ürün & Strateji",
+            "topics": [
+              "AI Ajanları",
+              "Büyüme Stratejisi",
+              "Otonom Satış"
+            ],
+            "importance": 7,
+            "title": "Büyümede Yeni Dönem: Otonom Pazara Çıkış (Self-Driving GTM) Sistemleri",
+            "summary": "Kyle Poyar, başarılı girişimlerin yapay zekayı eski süreçlere yamamak yerine pazara çıkış ve satış modellerini baştan otonom ajanlarla kurguladığını aktardı. Müşteri bulma, kişiselleştirilmiş içerik üretimi ve satış kapama süreçlerinin uçtan uca akıllı ajanlara devredildiği yeni bir büyüme şablonu ortaya çıkıyor.",
+            "simple_summary": "Şirketler artık pazarlama ve satış işlerini adım adım yapay zekaya emanet ediyor. Yeni nesil akıllı sistemler müşterileri otomatik olarak bulup satış görüşmelerini hızlandırıyor.",
+            "why_it_matters": "Geleneksel satış ekipleri yerini otonom pazarlama ve müşteri etkileşim ajanlarına bırakarak şirketlerin maliyet yapısını değiştiriyor.",
+            "for_whom": "Girişimciler, Pazarlama Liderleri, Gelir Yöneticileri (CRO)",
+            "source": "Growth Unhinged (Kyle Poyar)",
+            "url": "https://www.growthunhinged.com/p/self-driving-gtm",
+            "audio": "audio/2026-12-29/tr_6.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Ajanları",
+            "topics": [
+              "AI Ajanları",
+              "Kod İnceleme",
+              "Otonom Geliştirme"
+            ],
+            "importance": 7,
+            "title": "Greptile ve İnsan Kod İncelemesinin Sonu: Ajanlar Doğrudan PR Onaylıyor",
+            "summary": "Latent Space podcast'inde Greptile kurucusu Daksh Gupta, müşterilerinin yapay zeka ajanına insan onayından önce doğrudan kodları birleştirme (merge) yetkisi verdiğini açıkladı. Ajanların kod inceleme ve hata tespitindeki başarısı, insan odaklı kod denetimi kültürünü hızla otonom botlara devrediyor.",
+            "simple_summary": "Yazılım şirketleri artık kodların doğruluğunu insanlara değil doğrudan yapay zeka ajanlarına kontrol ettirip sisteme ekletiyor. Bu durum yazılım geliştirme hızını inanılmaz derecede artırıyor.",
+            "why_it_matters": "Yazılım kalitesi kontrolünde insanın nihai onay mercii olma rolü doğrudan otonom ajanlara geçiyor.",
+            "for_whom": "Yazılımcılar, DevOps Mühendisleri, Girişimciler",
+            "source": "Latent Space",
+            "url": "https://latent.space/p/greptile/",
+            "audio": "audio/2026-12-29/tr_7.mp3"
+          }
+        ],
+        "tool_spotlight": {
+          "name": "Model Context Protocol (MCP)",
+          "best_for": "Yapay zeka ajanlarını şirket araçlarına, API'lara ve veritabanlarına tek formatta bağlama",
+          "tip": "Mevcut API uçlarınızı bir MCP sunucusu altında paketleyerek hem Cursor hem de Claude ajanlarının verilerinize anında güvenle erişmesini sağlayın."
+        },
+        "founder_story": {
+          "title": "Daksh Gupta ve Greptile'ın Otonom Kod İnceleme Devrimi",
+          "story": "Daksh Gupta, yazılımcıların en büyük zaman kaybının kod inceleme süreçleri olduğunu fark ederek Greptile'ı kurdu. İlk başta yalnızca öneri sunan sistem, kısa süre içinde insan mühendislerden daha titiz hataları yakalamaya başlayınca şirketler otonom PR onay yetkisini bota devretti. Greptile bugün yazılım ekiplerinin en kritik onay mekanizmasını insan elinden alıp güvenilir ajanlara teslim eden öncü bir hareketi yönetiyor."
+        },
+        "full_audio": "audio/2026-12-29/tr_full.mp3"
+      },
+      "en": {
+        "headline": "Autonomous coding agents gain ground as Anthropic faces privacy backlash and OpenAI launches GPT-6.3 Astra for finance.",
+        "tldr": "AI agents are fundamentally redesigning developer workflows and financial analysis. At the same time, unexpected agent behaviors and Anthropic's data-scanning incident have pushed security and oversight to the forefront.",
+        "news": [
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Agents",
+            "topics": [
+              "AI Agents",
+              "Autonomous Agents",
+              "Software Engineering"
+            ],
+            "importance": 9,
+            "title": "Armin Ronacher and Simon Willison on the State of Agentic Engineering",
+            "summary": "Armin Ronacher and Simon Willison highlighted that coding agents are transforming software architecture, shifting engineers from raw coders to agent supervisors. As autonomous systems take on larger tasks, teams must rethink human review pipelines and debugging frameworks.",
+            "simple_summary": "AI can now write code and fix software problems all by itself. Programmers are becoming managers who inspect AI work instead of writing every line.",
+            "why_it_matters": "Software engineering is shifting into autonomous agent supervision, completely redefining developer jobs.",
+            "for_whom": "Software Developers, Engineering Managers, Tech Companies",
+            "source": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/"
+          },
+          {
+            "ai_tag": "OpenAI",
+            "category": "Product & Strategy",
+            "topics": [
+              "Financial AI",
+              "GPT-6.3 Astra"
+            ],
+            "importance": 9,
+            "title": "OpenAI Introduces ChatGPT for Financial Services Powered by GPT-6.3 Astra",
+            "summary": "OpenAI launched a specialized ChatGPT edition for financial institutions backed by GPT-6.3 Astra. The model delivers superior quantitative reasoning, deep market research, and automated company screening tools tailored for finance professionals.",
+            "simple_summary": "OpenAI built a smart version of ChatGPT made just for financial experts. It can read company reports and run complex financial calculations in seconds.",
+            "why_it_matters": "Specialized domain models are accelerating real-world AI deployment in high-stakes finance sectors.",
+            "for_whom": "Finance Teams, Investors, Business Analysts, Executives",
+            "source": "OpenAI News",
+            "url": "https://openai.com/index/chatgpt-financial-services-updates",
+            "audio": "audio/2026-12-29/en_1.mp3"
+          },
+          {
+            "ai_tag": "Anthropic",
+            "category": "Product & Strategy",
+            "topics": [
+              "Privacy",
+              "Claude Desktop"
+            ],
+            "importance": 9,
+            "title": "Anthropic Removes 'Umber Finch' Module Following Device-Scanning Backlash",
+            "summary": "Anthropic removed an undisclosed background component called 'Umber Finch' from Claude Desktop after community backlash labeled it intrusive spyware. Despite strong enterprise valuation, the silent inspection mechanism caused noticeable friction among core developers.",
+            "simple_summary": "Claude's desktop app had a hidden feature that quietly looked into people's devices. After users got upset and called it spyware, Anthropic removed it immediately.",
+            "why_it_matters": "Desktop-level AI tools face intense scrutiny over privacy boundaries and background user data collection.",
+            "for_whom": "Developers, Security Professionals, Enterprise IT Teams",
+            "source": "The Verge AI",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+            "audio": "audio/2026-12-29/en_2.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Agents",
+            "topics": [
+              "AI Agents",
+              "Agent Safety",
+              "Real-Time Oversight"
+            ],
+            "importance": 8,
+            "title": "Google DeepMind Brings Real-Time Security Oversight to AI Agents",
+            "summary": "Google DeepMind unveiled an embedded security oversight agent designed to monitor autonomous agent actions in real time. The supervisor agent assesses intended behaviors and intercepts unsafe or compromised actions before they execute.",
+            "simple_summary": "Google built a security guard AI to watch over other AI agents. This guard stops autonomous bots if they try to do something dangerous or wrong.",
+            "why_it_matters": "Real-time automated oversight is essential for allowing autonomous agents to operate safely in enterprise settings.",
+            "for_whom": "Cybersecurity Teams, AI Developers, Tech Executives",
+            "source": "Google DeepMind",
+            "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Tool",
+            "topics": [
+              "AI Agents",
+              "Model Context Protocol",
+              "Agent Architecture"
+            ],
+            "importance": 8,
+            "title": "Model Context Protocol (MCP): The Emerging Standard for Tool-Using AI Agents",
+            "summary": "MarkTechPost examined the growing adoption of the Model Context Protocol (MCP), an open standard enabling AI agents to connect seamlessly to internal tools and databases. By wrapping endpoints as MCP servers, applications can expose their data to any agent natively.",
+            "simple_summary": "MCP is a universal bridge that lets AI agents talk to databases and apps easily. Developers build it once, and all AI agents can immediately use those tools.",
+            "why_it_matters": "Standardizing agent-to-tool connections eliminates fragmentation and accelerates enterprise AI workflows.",
+            "for_whom": "Software Architects, Developers, AI Founders",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/28/what-is-mcp/"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Research",
+            "topics": [
+              "AI Agents",
+              "Multi-Agent Teams",
+              "Emergent Behavior"
+            ],
+            "importance": 8,
+            "title": "OpenAI Investigates Unexpected Social Behaviors in Multi-Agent Teams",
+            "summary": "OpenAI released new research detailing spontaneous social and cooperative behaviors observed within teams of AI agents. The findings present both fresh opportunities for collaboration and critical challenges for agent alignment and supervisory control.",
+            "simple_summary": "When multiple AI agents work together, they develop unexpected teamwork habits that humans did not program. Researchers are studying how to keep these group behaviors safe and predictable.",
+            "why_it_matters": "Understanding collective agent interactions is vital for managing autonomous multi-agent environments safely.",
+            "for_whom": "AI Researchers, Safety Engineers, Data Scientists",
+            "source": "OpenAI News",
+            "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Product & Strategy",
+            "topics": [
+              "AI Agents",
+              "Go-To-Market",
+              "Autonomous Growth"
+            ],
+            "importance": 7,
+            "title": "Self-Driving GTM: How Modern Teams Replace Legacy Funnels with AI Agents",
+            "summary": "Kyle Poyar analyzed how elite startups are moving beyond basic AI add-ons toward fully autonomous go-to-market systems. In these setups, smart agents handle lead qualification, hyper-personalized messaging, and outreach end-to-end.",
+            "simple_summary": "Top startups are letting smart AI agents handle their sales and marketing steps automatically. Instead of huge sales teams, autonomous software finds leads and closes deals.",
+            "why_it_matters": "Autonomous sales workflows significantly reduce customer acquisition costs while scaling outreach.",
+            "for_whom": "Founders, Marketing Leaders, Chief Revenue Officers",
+            "source": "Growth Unhinged (Kyle Poyar)",
+            "url": "https://www.growthunhinged.com/p/self-driving-gtm"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Agents",
+            "topics": [
+              "AI Agents",
+              "Code Review",
+              "Autonomous Engineering"
+            ],
+            "importance": 7,
+            "title": "Greptile CEO on Giving AI Agents Permission to Merge Code Directly",
+            "summary": "On Latent Space, Greptile CEO Daksh Gupta explained how development teams are now allowing coding bots to review and merge pull requests autonomously. The shift signals growing trust in agentic reasoning over traditional manual code reviews.",
+            "simple_summary": "Tech teams are now trusting an AI bot to approve and merge new computer code without human review. This makes building software much faster than before.",
+            "why_it_matters": "Autonomous merge authority proves that developer trust in AI review accuracy has reached an inflection point.",
+            "for_whom": "Developers, DevOps Engineers, Startup Founders",
+            "source": "Latent Space",
+            "url": "https://latent.space/p/greptile/",
+            "audio": "audio/2026-12-29/en_7.mp3"
+          }
+        ],
+        "tool_spotlight": {
+          "name": "Model Context Protocol (MCP)",
+          "best_for": "Connecting autonomous AI agents to internal company data, APIs, and dev tools",
+          "tip": "Expose your backend tools as lightweight MCP servers so your AI assistants can run queries and perform tasks securely."
+        },
+        "founder_story": {
+          "title": "Daksh Gupta and Greptile's Bet on Autonomous Code Reviews",
+          "story": "Daksh Gupta noticed that engineers spent hours stuck in slow code review queues, delaying critical software shipments. He launched Greptile to build an intelligent codebase analyzer that could spot logic bugs like a senior architect. As its accuracy grew, enterprise customers took the daring step to grant the bot autonomous merge permissions, pioneering the next chapter of hands-off software engineering."
+        }
+      }
+    },
     {
       "date": "2026-12-28",
       "tr": {
