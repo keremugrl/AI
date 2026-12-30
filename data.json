@@ -1,6 +1,317 @@
 {
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "reports": [
+    {
+      "date": "2026-12-30",
+      "tr": {
+        "headline": "2026 yılı yapay zeka dünyasında güvenlik ve otonom ajanların yılı olarak tarihe geçti.",
+        "tldr": "Yapay zeka modelleri artık sadece metin üretmekle kalmıyor, karmaşık iş süreçlerini yöneten otonom ajanlara dönüşüyor. Yılın kapanışında güvenlik önlemleri ve ajan tabanlı iş akışları teknoloji dünyasının ana gündemini oluşturuyor.",
+        "news": [
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Araç",
+            "topics": [
+              "AI Ajanları",
+              "Ajan Çerçeveleri",
+              "İş Akışı"
+            ],
+            "importance": 10,
+            "title": "Ajan Çerçevesi (Agent Harness) Nedir ve Nasıl Çalışır?",
+            "summary": "Agent harness, bir yapay zeka modelinin otonom olarak görev yapmasını sağlayan yazılım katmanıdır. Bu sistem, modelin araçları kullanmasını, eylemleri denetlemesini ve iş akışını yönetmesini sağlar.",
+            "simple_summary": "Yapay zekanın bir işi kendi başına yapmasını sağlayan yazılım sistemlerine ajan çerçevesi denir. Bu sistemler, yapay zekanın hata yapmasını önlemek için sürekli kontrol mekanizmaları sunar.",
+            "why_it_matters": "Ajan çerçeveleri, yapay zekayı bir sohbet robotundan gerçek bir iş arkadaşına dönüştüren temel teknolojidir.",
+            "for_whom": "Geliştiriciler, Şirketler",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/30/what-is-an-agent-harness/",
+            "audio": "audio/2026-12-30/tr_0.mp3"
+          },
+          {
+            "ai_tag": "OpenAI",
+            "category": "Ürün & Strateji",
+            "topics": [
+              "Finans",
+              "GPT-6.3"
+            ],
+            "importance": 9,
+            "title": "ChatGPT for Financial Services, GPT-6.3 Astra ile Güncellendi",
+            "summary": "OpenAI, finansal hizmetler için özelleştirilmiş yeni ChatGPT sürümünü tanıttı. Güncelleme, gelişmiş finansal veri tarama ve şirket analizi gibi profesyonel araçlar sunuyor.",
+            "simple_summary": "ChatGPT, finans uzmanları için çok daha akıllı ve veriye dayalı hale getirildi. Artık karmaşık borsa verilerini ve şirket raporlarını çok daha hızlı analiz edebiliyor.",
+            "why_it_matters": "Finansal sektörde yapay zekanın veri analizi yetkinliği, karar alma süreçlerini tamamen dijitalleştiriyor.",
+            "for_whom": "Finans Uzmanları, Analistler",
+            "source": "OpenAI News",
+            "url": "https://openai.com/index/chatgpt-financial-services-updates",
+            "audio": "audio/2026-12-30/tr_1.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Araştırma",
+            "topics": [
+              "AI Ajanları",
+              "Güvenlik",
+              "Ajanlar"
+            ],
+            "importance": 9,
+            "title": "Yapay Zeka Ajanları İçin Gerçek Zamanlı Güvenlik Gözetimi",
+            "summary": "Google DeepMind, yapay zeka ajanlarının faaliyetlerini anlık olarak denetleyen yeni bir güvenlik sistemi geliştirdi. Bu sistem, ajanların hatalı veya tehlikeli eylemlerini gerçek zamanlı olarak engelliyor.",
+            "simple_summary": "Google, yapay zeka ajanlarının yanlış bir şey yapmasını engellemek için anlık çalışan bir güvenlik sistemi kurdu. Bu sayede ajanlar iş yaparken sürekli izleniyor.",
+            "why_it_matters": "Otonom ajanların yaygınlaşması için güvenli bir çalışma ortamı sağlamak kritik bir zorunluluktur.",
+            "for_whom": "Şirketler, Geliştiriciler",
+            "source": "Google DeepMind",
+            "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+            "audio": "audio/2026-12-30/tr_2.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Ürün & Strateji",
+            "topics": [
+              "AI Ajanları",
+              "Loom",
+              "İş Akışı"
+            ],
+            "importance": 8,
+            "title": "Loom'un Yapay Zeka Stratejisi: Küçük Ekiplerle Büyük İşler",
+            "summary": "Loom, Mac uygulamasını altı hafta içinde tamamen yapay zeka ile yeniden inşa etti. Codex ve Cursor gibi araçların kullanımı, küçük ekiplerin verimliliğini devasa oranda artırdı.",
+            "simple_summary": "Loom şirketi, yapay zeka araçlarını kullanarak uygulamalarını çok kısa sürede yeniden yazdı. Bu, küçük ekiplerin artık çok daha büyük projeleri hızlıca bitirebileceğini gösteriyor.",
+            "why_it_matters": "Yapay zeka, yazılım geliştirme süreçlerini hızlandırarak startup'ların rekabet gücünü artırıyor.",
+            "for_whom": "Girişimciler, Yazılımcılar",
+            "source": "Lenny's Newsletter",
+            "url": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
+            "audio": "audio/2026-12-30/tr_3.mp3"
+          },
+          {
+            "ai_tag": "OpenAI",
+            "category": "Araştırma",
+            "topics": [
+              "Animasyon",
+              "Yaratıcılık"
+            ],
+            "importance": 8,
+            "title": "Yapay Zeka ile Animasyon Dünyaları Oluşturmak",
+            "summary": "OpenAI, sanatçıların tamamen düzenlenebilir animasyonlar oluşturmasını sağlayan yeni bir önizleme sundu. Bu teknoloji, karmaşık animasyon üretimini daha erişilebilir kılıyor.",
+            "simple_summary": "OpenAI, yapay zeka kullanarak kolayca çizgi film veya animasyon yapmanızı sağlayan bir araç geliştirdi. Artık profesyonel olmayanlar bile kendi dünyalarını tasarlayabiliyor.",
+            "why_it_matters": "Yaratıcı içerik üretiminin demokratikleşmesi, medya sektöründe yeni bir dönemi başlatıyor.",
+            "for_whom": "Sanatçılar, İçerik Üreticileri",
+            "source": "OpenAI News",
+            "url": "https://openai.com/index/animating-worlds",
+            "audio": "audio/2026-12-30/tr_4.mp3"
+          },
+          {
+            "ai_tag": "Genel",
+            "category": "Araştırma",
+            "topics": [
+              "Kodlama",
+              "Gelecek"
+            ],
+            "importance": 7,
+            "title": "Yapay Zeka Çağında Kodlama Öğrenmek Hala Gerekli mi?",
+            "summary": "Sebastian Raschka, yapay zekanın kod yazma yeteneklerine rağmen temel programlama bilgisinin hala neden kritik olduğunu tartışıyor. Kodlama, sistemin mantığını anlamak için bir zorunluluk olmaya devam ediyor.",
+            "simple_summary": "Yapay zeka kod yazabiliyor olsa da, kodlama öğrenmek hala çok önemli. Çünkü mantığı bilmek, yapay zekanın yazdığı hatalı kodu düzeltmenizi sağlar.",
+            "why_it_matters": "Yapay zeka araçlarını yönetmek ve denetlemek için temel teknik bilgiye sahip olmak, gelecekteki iş gücü için hayati önem taşıyor.",
+            "for_whom": "Öğrenciler, Geliştiriciler",
+            "source": "Ahead of AI",
+            "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
+            "audio": "audio/2026-12-30/tr_5.mp3"
+          },
+          {
+            "ai_tag": "Meta",
+            "category": "Ürün & Strateji",
+            "topics": [
+              "İş Gücü",
+              "Vizyon"
+            ],
+            "importance": 7,
+            "title": "Meta'nın Yapay Zeka Şefi: İnsan Sonrası Toplum",
+            "summary": "Meta'nın AI şefi Alexandr Wang, yapay zekanın insan kapasitesini aşacağı ve geleneksel çalışma hayatının değişeceği bir gelecek öngörüyor.",
+            "simple_summary": "Meta'nın üst düzey yöneticisi, yapay zekanın çok gelişeceğini ve gelecekte insanların çalışma şeklinin tamamen değişeceğini söylüyor. Bu, iş dünyası için köklü bir değişim demek.",
+            "why_it_matters": "Teknoloji devlerinin liderlerinin vizyonu, gelecekteki ekonomik modellerin nasıl şekilleneceğine dair ipuçları veriyor.",
+            "for_whom": "İş Liderleri, Politika Yapıcılar",
+            "source": "The Verge AI",
+            "url": "https://www.theverge.com/tech/1063402/meta-ai-alexandr-wang-recording",
+            "audio": "audio/2026-12-30/tr_6.mp3"
+          },
+          {
+            "ai_tag": "Google",
+            "category": "Ürün & Strateji",
+            "topics": [
+              "Donanım",
+              "Hata"
+            ],
+            "importance": 6,
+            "title": "Google, Pixel Cihazlardan Bir AI Özelliğini Daha Kaldırıyor",
+            "summary": "Google, Pixel 10 ve 11 cihazlarda bulunan 'Camera Coach' özelliğini kullanımdan kaldırıyor. Bu durum, teknoloji devlerinin sunduğu bazı özelliklerin beklenen başarıya ulaşamadığını gösteriyor.",
+            "simple_summary": "Google, yeni telefonlarına eklediği bir fotoğraf özelliğini iptal etti. Bu, yapay zekalı özelliklerin bile her zaman kullanıcı tarafından beğenilmeyebileceğini gösteriyor.",
+            "why_it_matters": "Kullanıcı deneyimi, yapay zeka özelliklerinin başarısında teknik yetenekten daha belirleyici bir faktör olabilir.",
+            "for_whom": "Teknoloji Kullanıcıları",
+            "source": "The Verge AI",
+            "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+            "audio": "audio/2026-12-30/tr_7.mp3"
+          }
+        ],
+        "tool_spotlight": {
+          "name": "Qwen-Image-3.5",
+          "best_for": "Yüksek kaliteli ve hızlı görsel düzenleme.",
+          "tip": "Görsel düzenleme projelerinizde 10 adede kadar referans görsel kullanarak tutarlı sonuçlar elde edebilirsiniz."
+        },
+        "founder_story": {
+          "title": "Gamma'nın 100 Milyon Dolar ARR Yolculuğu",
+          "story": "Gamma, içerik üreticilerini kendi büyüme stratejisinin merkezine koyarak 0'dan 100 milyon dolar yıllık gelire ulaştı. Her üç yeni kullanıcıdan biri, platformu kullanan içerik üreticileri sayesinde kazanıldı. Bu başarı, topluluk odaklı büyümenin yapay zeka ürünlerinde ne kadar etkili olduğunu kanıtlıyor."
+        },
+        "full_audio": "audio/2026-12-30/tr_full.mp3"
+      },
+      "en": {
+        "headline": "2026 goes down in history as the year of AI security and autonomous agents.",
+        "tldr": "AI models are evolving from text generators into autonomous agents that manage complex workflows. As the year ends, security measures and agent-based systems have become the core focus of the tech world.",
+        "news": [
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Tool",
+            "topics": [
+              "AI Agents",
+              "Agent Frameworks",
+              "Workflow"
+            ],
+            "importance": 10,
+            "title": "What is an Agent Harness and How Does It Work?",
+            "summary": "An agent harness is the software layer that allows an AI model to operate autonomously. It enables the model to use tools, inspect actions, and manage workflows effectively.",
+            "simple_summary": "An agent harness is a software system that lets AI work on its own. These systems include safety checks to make sure the AI doesn't make mistakes while doing tasks.",
+            "why_it_matters": "Agent harnesses are the essential technology that turns AI from a simple chatbot into a real, productive coworker.",
+            "for_whom": "Developers, Companies",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/30/what-is-an-agent-harness/",
+            "audio": "audio/2026-12-30/en_0.mp3"
+          },
+          {
+            "ai_tag": "OpenAI",
+            "category": "Product & Strategy",
+            "topics": [
+              "Finance",
+              "GPT-6.3"
+            ],
+            "importance": 9,
+            "title": "ChatGPT for Financial Services Updated with GPT-6.3 Astra",
+            "summary": "OpenAI has introduced a specialized version of ChatGPT for financial services. The update provides professional tools for advanced financial data screening and company analysis.",
+            "simple_summary": "ChatGPT is now much smarter and better at handling financial data. It can analyze complex stock information and company reports much faster than before.",
+            "why_it_matters": "AI's ability to analyze financial data is digitizing decision-making processes across the financial sector.",
+            "for_whom": "Financial Professionals, Analysts",
+            "source": "OpenAI News",
+            "url": "https://openai.com/index/chatgpt-financial-services-updates",
+            "audio": "audio/2026-12-30/en_1.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Research",
+            "topics": [
+              "AI Agents",
+              "Security",
+              "Agents"
+            ],
+            "importance": 9,
+            "title": "Bringing Real-time Security Oversight to AI Agents",
+            "summary": "Google DeepMind has developed a new security system that monitors AI agents in real-time. This system blocks erroneous or dangerous actions as they happen.",
+            "simple_summary": "Google created a new security system that watches AI agents while they work. If the AI tries to do something wrong, the system stops it immediately.",
+            "why_it_matters": "Creating a safe working environment is a critical necessity for the widespread adoption of autonomous agents.",
+            "for_whom": "Companies, Developers",
+            "source": "Google DeepMind",
+            "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+            "audio": "audio/2026-12-30/en_2.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Product & Strategy",
+            "topics": [
+              "AI Agents",
+              "Loom",
+              "Workflow"
+            ],
+            "importance": 8,
+            "title": "Inside Loom’s AI Playbook: Small Teams, Big Impact",
+            "summary": "Loom rebuilt its Mac app from scratch in six weeks using AI. The use of tools like Codex and Cursor allowed a small team to increase productivity significantly.",
+            "simple_summary": "Loom used AI tools to rewrite their app very quickly. This shows that small teams can now finish huge projects much faster than before.",
+            "why_it_matters": "AI is accelerating software development, increasing the competitive edge for startups.",
+            "for_whom": "Founders, Developers",
+            "source": "Lenny's Newsletter",
+            "url": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
+            "audio": "audio/2026-12-30/en_3.mp3"
+          },
+          {
+            "ai_tag": "OpenAI",
+            "category": "Research",
+            "topics": [
+              "Animation",
+              "Creativity"
+            ],
+            "importance": 8,
+            "title": "Animating Worlds with AI",
+            "summary": "OpenAI presented a new preview that allows artists to create fully editable animations. This technology makes complex animation production more accessible.",
+            "simple_summary": "OpenAI created a tool that lets you easily make cartoons or animations using AI. Now, even people who aren't experts can design their own worlds.",
+            "why_it_matters": "The democratization of creative content production is starting a new era in the media industry.",
+            "for_whom": "Artists, Content Creators",
+            "source": "OpenAI News",
+            "url": "https://openai.com/index/animating-worlds"
+          },
+          {
+            "ai_tag": "Genel",
+            "category": "Research",
+            "topics": [
+              "Coding",
+              "Future"
+            ],
+            "importance": 7,
+            "title": "Is It Still Worth Learning to Code in the Age of AI?",
+            "summary": "Sebastian Raschka discusses why fundamental programming knowledge remains critical despite AI's coding capabilities. Coding is still necessary to understand system logic.",
+            "simple_summary": "Even though AI can write code, learning to code is still very important. Understanding the logic helps you fix the mistakes that AI might make.",
+            "why_it_matters": "Having basic technical knowledge to manage and supervise AI tools is vital for the future workforce.",
+            "for_whom": "Students, Developers",
+            "source": "Ahead of AI",
+            "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
+            "audio": "audio/2026-12-30/en_5.mp3"
+          },
+          {
+            "ai_tag": "Meta",
+            "category": "Product & Strategy",
+            "topics": [
+              "Workforce",
+              "Vision"
+            ],
+            "importance": 7,
+            "title": "Meta’s AI Chief: A Post-AI Society",
+            "summary": "Meta's AI chief Alexandr Wang predicts a future where AI exceeds human capabilities and traditional working life changes fundamentally.",
+            "simple_summary": "Meta's top executive says AI will get so smart that the way humans work will change forever. This means big changes for the business world.",
+            "why_it_matters": "The vision of tech leaders provides clues on how future economic models will be shaped.",
+            "for_whom": "Business Leaders, Policymakers",
+            "source": "The Verge AI",
+            "url": "https://www.theverge.com/tech/1063402/meta-ai-alexandr-wang-recording",
+            "audio": "audio/2026-12-30/en_6.mp3"
+          },
+          {
+            "ai_tag": "Google",
+            "category": "Product & Strategy",
+            "topics": [
+              "Hardware",
+              "Error"
+            ],
+            "importance": 6,
+            "title": "Google Pulls Another Pixel AI Feature",
+            "summary": "Google is discontinuing the 'Camera Coach' feature on Pixel 10 and 11 devices. This shows that some AI-powered features may not meet user expectations.",
+            "simple_summary": "Google canceled a photo feature they added to their new phones. This shows that even AI features aren't always liked by users.",
+            "why_it_matters": "User experience can be more decisive than technical capability for the success of AI features.",
+            "for_whom": "Tech Users",
+            "source": "The Verge AI",
+            "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
+          }
+        ],
+        "tool_spotlight": {
+          "name": "Qwen-Image-3.5",
+          "best_for": "High-quality and fast image editing.",
+          "tip": "You can use up to 10 reference images in your editing projects to achieve consistent results."
+        },
+        "founder_story": {
+          "title": "Gamma's Journey to $100M ARR",
+          "story": "Gamma reached $100M in annual recurring revenue by placing creators at the center of its growth strategy. One in three new signups was acquired through creators using the platform. This success proves how effective community-led growth can be for AI products."
+        },
+        "full_audio": "audio/2026-12-30/en_full.mp3"
+      }
+    },
     {
       "date": "2026-12-29",
       "tr": {
