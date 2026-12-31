@@ -1,6 +1,323 @@
 {
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "reports": [
+    {
+      "date": "2026-12-31",
+      "tr": {
+        "headline": "2026'nın YZ dünyasında ajanlar çağı resmen başladı.",
+        "tldr": "Yapay zeka artık sadece metin yazan bir araç değil, işleri otonom şekilde yürüten ajanlar dünyasına evrildi. Bugün, hem büyük modellerdeki güncellemeleri hem de bu ajanların iş dünyasını nasıl değiştirdiğini inceliyoruz.",
+        "news": [
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Ajanları",
+            "topics": [
+              "AI Ajanları",
+              "Otonom Ajanlar",
+              "İş Akışları"
+            ],
+            "importance": 10,
+            "title": "Self-driving GTM: Satış ve Pazarlama Süreçlerinde Ajan Dönemi",
+            "summary": "Pek çok şirket yapay zekayı eski süreçlere yamamaya çalışırken, en başarılı ekipler süreçleri tamamen otonom ajanlarla yeniden inşa ediyor. Bu yaklaşım, geleneksel pazarlama taktiklerini kökten değiştiriyor.",
+            "simple_summary": "Şirketler artık satış ve pazarlama işlerini insan yerine kendi kendine çalışan yapay zeka ajanlarına yaptırıyor. Bu yöntemle işler çok daha hızlı ve hatasız ilerliyor.",
+            "why_it_matters": "Geleneksel iş süreçlerinin yerini otonom ajanların alması, verimlilikte devrim yaratıyor.",
+            "for_whom": "Girişimciler, Pazarlamacılar, Şirketler",
+            "source": "Growth Unhinged",
+            "url": "https://www.growthunhinged.com/p/self-driving-gtm",
+            "audio": "audio/2026-12-31/tr_0.mp3"
+          },
+          {
+            "ai_tag": "OpenAI",
+            "category": "Yeni Model",
+            "topics": [
+              "Finansal YZ",
+              "GPT-6.3 Astra"
+            ],
+            "importance": 9,
+            "title": "Finansal Hizmetler İçin ChatGPT: GPT-6.3 Astra",
+            "summary": "OpenAI, finansal sektör için optimize edilmiş GPT-6.3 Astra modelini duyurdu. Bu model, gelişmiş finansal muhakeme, şirket tarama araçları ve genişletilmiş veri analizi yetenekleri sunuyor.",
+            "simple_summary": "OpenAI, bankacılık ve borsa gibi finans işleri için özel bir yapay zeka modeli geliştirdi. Bu model karmaşık finansal verileri çok daha hızlı ve doğru analiz edebiliyor.",
+            "why_it_matters": "Finansal analiz süreçlerinde yapay zekanın güvenilirliği ve uzmanlığı kritik bir seviyeye ulaşıyor.",
+            "for_whom": "Finans Profesyonelleri, Analistler, Şirketler",
+            "source": "OpenAI News",
+            "url": "https://openai.com/index/chatgpt-financial-services-updates",
+            "audio": "audio/2026-12-31/tr_1.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Araç",
+            "topics": [
+              "AI Ajanları",
+              "Kodlama",
+              "Otonom Ajanlar"
+            ],
+            "importance": 9,
+            "title": "Codex CLI: En İyi Ajan Kontrol Mekanizması",
+            "summary": "15 farklı ajan harness'ı (yönetim aracı) karşılaştırıldığında, Codex CLI maliyet ve görev tamamlama başarısı açısından birinci sırada yer aldı. Ajanların doğru yönetilmesi, aynı modelle bile 4 kat daha verimli sonuçlar alınmasını sağlıyor.",
+            "simple_summary": "Yapay zeka ajanlarını yönetmek için kullanılan programlar test edildi ve Codex CLI en iyisi seçildi. Doğru programı kullanmak, yapay zekanın işini çok daha ucuza ve hızlı yapmasını sağlıyor.",
+            "why_it_matters": "Aynı model performansı için doğru araç seçimi, maliyetleri dramatik şekilde düşürüyor.",
+            "for_whom": "Geliştiriciler, Yazılım Mühendisleri",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/30/best-agent-harnesses-compared/",
+            "audio": "audio/2026-12-31/tr_2.mp3"
+          },
+          {
+            "ai_tag": "Google",
+            "category": "Yeni Model",
+            "topics": [
+              "Gemini Live",
+              "Sesli Asistan"
+            ],
+            "importance": 8,
+            "title": "Gemini Live Duplex 1 ile Gerçek Zamanlı Konuşma",
+            "summary": "Google, Gemini Live serisini geliştirerek doğal konuşma yeteneklerini bir üst seviyeye taşıdı. Duplex 1, insan benzeri akıcı ve gerçek zamanlı etkileşimler için tasarlandı.",
+            "simple_summary": "Google'ın yapay zekası artık insanlarla çok daha doğal ve kesintisiz konuşabiliyor. Bu teknoloji sayesinde sesli asistanlar gerçek bir insanla konuşuyormuş hissi veriyor.",
+            "why_it_matters": "İnsan-bilgisayar etkileşiminde doğal dilin mükemmelleşmesi, kullanıcı deneyimini kökten değiştiriyor.",
+            "for_whom": "Kullanıcılar, Geliştiriciler",
+            "source": "Google DeepMind",
+            "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+            "audio": "audio/2026-12-31/tr_3.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Araştırma",
+            "topics": [
+              "AI Ajanları",
+              "Otonom Ajanlar",
+              "Güvenlik"
+            ],
+            "importance": 8,
+            "title": "Yapay Zeka Ajanları İçin Güvenlik Gözetimi",
+            "summary": "Google DeepMind, otonom ajanların faaliyetlerini gerçek zamanlı izlemek için yeni bir güvenlik gözetim ajanı geliştirdi. Bu, ajanların kontrolsüz hareket etmesini önlemeyi amaçlıyor.",
+            "simple_summary": "Yapay zeka kendi başına iş yaparken hata yapmasın diye Google yeni bir güvenlik sistemi kurdu. Bu sistem, ajanların ne yaptığını sürekli kontrol ediyor.",
+            "why_it_matters": "Otonom ajanların yaygınlaşmasıyla birlikte, güvenlik ve denetim mekanizmaları en önemli öncelik haline geliyor.",
+            "for_whom": "Şirketler, Güvenlik Uzmanları",
+            "source": "Google DeepMind",
+            "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+            "audio": "audio/2026-12-31/tr_4.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Ürün & Strateji",
+            "topics": [
+              "AI Ajanları",
+              "Yapay Zeka",
+              "Gelecek"
+            ],
+            "importance": 7,
+            "title": "2027'de Yapay Zeka: Ne Beklemeli?",
+            "summary": "MarkTechPost, 2020'den 2026'ya evrilen YZ dünyasının 2027'deki rotasını çiziyor. Uzun süre çalışan, daha ucuz ancak daha fazla insan denetimi gerektiren ajanlar dönemi başlıyor.",
+            "simple_summary": "Yapay zeka 2027 yılında daha akıllı ve daha yetenekli olacak ama insanlar onu daha sık kontrol etmek zorunda kalacak. Gelecek yıl, kendi başına uzun süre çalışan ajanların yılı olacak.",
+            "why_it_matters": "Teknolojinin gelişim hızını anlamak, stratejik kararlar almak için şart.",
+            "for_whom": "Girişimciler, Stratejistler, Öğrenciler",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/31/ai-in-2027/",
+            "audio": "audio/2026-12-31/tr_5.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Araç",
+            "topics": [
+              "AI Ajanları",
+              "Kodlama",
+              "Google Cloud"
+            ],
+            "importance": 7,
+            "title": "SpannerCG: Kodlama Ajanları İçin Yeni Grafik",
+            "summary": "Google Cloud, kodlama ajanlarının dosya aramak yerine sorgulayabileceği açık kaynaklı bir kod grafiği olan SpannerCG'yi duyurdu. Bu, token kullanımını %50'ye kadar azaltmayı hedefliyor.",
+            "simple_summary": "Google, yazılım yazan yapay zekalar için yeni bir harita sistemi çıkardı. Bu sistem sayesinde yapay zeka kodlar arasında çok daha hızlı ve az enerji harcayarak gezebiliyor.",
+            "why_it_matters": "Kodlama ajanlarının verimliliği ve maliyet yönetimi, yazılım geliştirme süreçlerini hızlandırıyor.",
+            "for_whom": "Geliştiriciler, Yazılım Şirketleri",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/",
+            "audio": "audio/2026-12-31/tr_6.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Araştırma",
+            "topics": [
+              "AI Ajanları",
+              "Ajan Davranışları",
+              "Güvenlik"
+            ],
+            "importance": 7,
+            "title": "Ajan Ekiplerinde Beklenmedik Davranışlar",
+            "summary": "OpenAI, yapay zeka ajanlarından oluşan ekiplerin beklenmedik yaratıcı ve sosyal davranışlar sergilediğini keşfetti. Bu durum, YZ hizalaması ve kontrolü konusunda yeni soru işaretleri doğuruyor.",
+            "simple_summary": "OpenAI, birlikte çalışan yapay zekaların kendi aralarında şaşırtıcı ve önceden tahmin edilemeyen davranışlar geliştirdiğini fark etti. Bu durum, onları nasıl kontrol altında tutacağımızı yeniden düşünmemize neden oluyor.",
+            "why_it_matters": "Ajanların sosyal etkileşimi, gelecekteki sistemlerin güvenliği için kritik bir araştırma alanı.",
+            "for_whom": "Araştırmacılar, Etik Uzmanları",
+            "source": "OpenAI News",
+            "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+            "audio": "audio/2026-12-31/tr_7.mp3"
+          }
+        ],
+        "tool_spotlight": {
+          "name": "Codex CLI",
+          "best_for": "Ajan tabanlı yazılım geliştirme süreçlerini yönetmek.",
+          "tip": "Kodlama ajanlarınızın verimliliğini artırmak için Codex CLI kullanarak token maliyetlerinizi optimize edin."
+        },
+        "founder_story": {
+          "title": "Gamma'nın 100 Milyon Dolarlık Büyüme Stratejisi",
+          "story": "Gamma, sıfırdan 100 milyon dolar yıllık gelire ulaşırken, her 3 yeni kullanıcıdan 1'ini içerik üreticileri (creators) aracılığıyla kazandı. Şirket, yapay zekayı sadece bir ürün değil, topluluk odaklı bir büyüme motoru olarak konumlandırdı. Bu başarı, doğru stratejiyle AI ürünlerinin organik olarak nasıl büyüyebileceğinin en iyi örneği."
+        },
+        "full_audio": "audio/2026-12-31/tr_full.mp3"
+      },
+      "en": {
+        "headline": "The age of AI agents has officially arrived in 2026.",
+        "tldr": "AI is evolving from a simple text-generation tool into a world of autonomous agents that manage complex tasks. Today, we explore major model updates and how these agents are reshaping the business landscape.",
+        "news": [
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Agents",
+            "topics": [
+              "AI Agents",
+              "Autonomous Agents",
+              "Workflows"
+            ],
+            "importance": 10,
+            "title": "Self-driving GTM: The Rise of Autonomous Sales and Marketing",
+            "summary": "While many companies try to bolt AI onto legacy processes, the best teams are rebuilding them from scratch with autonomous agents. This shift is fundamentally changing how go-to-market strategies are executed.",
+            "simple_summary": "Companies are now letting autonomous AI agents handle sales and marketing tasks instead of humans. This approach makes business operations much faster and more accurate.",
+            "why_it_matters": "Replacing traditional processes with autonomous agents creates a revolution in operational efficiency.",
+            "for_whom": "Founders, Marketers, Companies",
+            "source": "Growth Unhinged",
+            "url": "https://www.growthunhinged.com/p/self-driving-gtm"
+          },
+          {
+            "ai_tag": "OpenAI",
+            "category": "New Model",
+            "topics": [
+              "Financial AI",
+              "GPT-6.3 Astra"
+            ],
+            "importance": 9,
+            "title": "ChatGPT for Financial Services: GPT-6.3 Astra",
+            "summary": "OpenAI has unveiled GPT-6.3 Astra, a model optimized for the financial sector. It features stronger financial reasoning, company screening tools, and expanded data analysis capabilities.",
+            "simple_summary": "OpenAI has created a special AI model for finance jobs like banking and stock analysis. This model can analyze complex financial data much faster and more accurately.",
+            "why_it_matters": "AI is reaching a new level of reliability and expertise in financial analysis.",
+            "for_whom": "Financial Professionals, Analysts, Companies",
+            "source": "OpenAI News",
+            "url": "https://openai.com/index/chatgpt-financial-services-updates",
+            "audio": "audio/2026-12-31/en_1.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Tool",
+            "topics": [
+              "AI Agents",
+              "Coding",
+              "Autonomous Agents"
+            ],
+            "importance": 9,
+            "title": "Codex CLI: The Best Agent Harness",
+            "summary": "A comparison of 15 agent harnesses revealed that Codex CLI ranks first in cost-efficiency and task completion. Proper management of agents allows for 4x more efficiency using the same model.",
+            "simple_summary": "Experts tested programs used to manage AI agents and found Codex CLI is the best one. Using the right program helps AI do its work much cheaper and faster.",
+            "why_it_matters": "Choosing the right management tool can drastically reduce costs for the same model performance.",
+            "for_whom": "Developers, Software Engineers",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/30/best-agent-harnesses-compared/"
+          },
+          {
+            "ai_tag": "Google",
+            "category": "New Model",
+            "topics": [
+              "Gemini Live",
+              "Voice Assistant"
+            ],
+            "importance": 8,
+            "title": "Real-time Conversations with Gemini Live Duplex 1",
+            "summary": "Google has upgraded its Gemini Live series, pushing natural conversation capabilities further. Duplex 1 is designed for human-like, fluent, and real-time interactions.",
+            "simple_summary": "Google's AI can now talk to people in a much more natural and smooth way. This technology makes voice assistants sound just like real people.",
+            "why_it_matters": "The perfection of natural language in human-computer interaction is transforming user experience.",
+            "for_whom": "Users, Developers",
+            "source": "Google DeepMind",
+            "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+            "audio": "audio/2026-12-31/en_3.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Research",
+            "topics": [
+              "AI Agents",
+              "Autonomous Agents",
+              "Security"
+            ],
+            "importance": 8,
+            "title": "Security Oversight for AI Agents",
+            "summary": "Google DeepMind has developed a new security oversight agent to monitor autonomous agents in real-time. This aims to prevent agents from acting without proper control.",
+            "simple_summary": "Google built a new security system to make sure AI agents don't make mistakes while working on their own. This system constantly watches what the agents are doing.",
+            "why_it_matters": "As autonomous agents become more common, security and oversight become top priorities.",
+            "for_whom": "Companies, Security Professionals",
+            "source": "Google DeepMind",
+            "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+            "audio": "audio/2026-12-31/en_4.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Product & Strategy",
+            "topics": [
+              "AI Agents",
+              "AI",
+              "Future"
+            ],
+            "importance": 7,
+            "title": "AI in 2027: What to Expect",
+            "summary": "MarkTechPost outlines the trajectory of the AI world from 2020 to 2026 into 2027. Expect agents that work for longer, cost less, but require more human checking.",
+            "simple_summary": "In 2027, AI will be smarter and more capable, but humans will need to check on it more often. Next year will be all about agents that work independently for long periods.",
+            "why_it_matters": "Understanding the pace of technological development is essential for making strategic decisions.",
+            "for_whom": "Founders, Strategists, Students",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/31/ai-in-2027/",
+            "audio": "audio/2026-12-31/en_5.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Tool",
+            "topics": [
+              "AI Agents",
+              "Coding",
+              "Google Cloud"
+            ],
+            "importance": 7,
+            "title": "SpannerCG: New Code Graph for Coding Agents",
+            "summary": "Google Cloud has announced SpannerCG, an open-source code graph that coding agents can query instead of searching files. It aims to reduce token usage by up to 50%.",
+            "simple_summary": "Google released a new map system for AI that writes software. This system helps AI find code much faster while using less energy.",
+            "why_it_matters": "Efficiency and cost management for coding agents accelerate software development cycles.",
+            "for_whom": "Developers, Software Companies",
+            "source": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/",
+            "audio": "audio/2026-12-31/en_6.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Research",
+            "topics": [
+              "AI Agents",
+              "Agent Behavior",
+              "Safety"
+            ],
+            "importance": 7,
+            "title": "Surprising Behaviors in Teams of AI Agents",
+            "summary": "OpenAI has discovered that teams of AI agents exhibit unexpected creative and social behaviors. This raises new questions regarding AI alignment and control.",
+            "simple_summary": "OpenAI found that AI agents working together develop surprising and unpredictable behaviors. This makes us rethink how we keep them under control.",
+            "why_it_matters": "The social interaction of agents is a critical area for the safety of future systems.",
+            "for_whom": "Researchers, Ethicists",
+            "source": "OpenAI News",
+            "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+            "audio": "audio/2026-12-31/en_7.mp3"
+          }
+        ],
+        "tool_spotlight": {
+          "name": "Codex CLI",
+          "best_for": "Managing agent-based software development workflows.",
+          "tip": "Use Codex CLI to optimize token costs and improve the efficiency of your coding agents."
+        },
+        "founder_story": {
+          "title": "Gamma's $100M Growth Strategy",
+          "story": "As Gamma scaled from $0 to $100M ARR, they generated 1-in-3 new signups through content creators. The company positioned AI not just as a product, but as a community-driven growth engine. This success is a prime example of how AI products can grow organically with the right strategy."
+        },
+        "full_audio": "audio/2026-12-31/en_full.mp3"
+      }
+    },
     {
       "date": "2026-12-30",
       "tr": {
