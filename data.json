@@ -1,6 +1,337 @@
 {
-  "updated_at": "2026-12-31",
+  "updated_at": "2027-01-01",
   "reports": [
+    {
+      "date": "2027-01-01",
+      "tr": {
+        "headline": "2027'ye Girerken Yeni Nesil Ajanlar, Grok 5 ve GPT-6.3 Finans Sektörüne Damga Vuruyor",
+        "tldr": "2027'nin ilk gününde otonom AI ajanları iş dünyasında ve sağlıkta köklü değişimler yaratırken, OpenAI ve xAI yeni modelleriyle sınırları zorluyor. Şirketler artık tekil yapay zeka araçları yerine birbirleriyle koordineli çalışan otonom ekipler ve bağlam odaklı sistemler kuruyor.",
+        "news": [
+          {
+            "ai_tag": "xAI",
+            "category": "Yeni Model",
+            "topics": [
+              "Grok 5",
+              "Akıl Yürütme",
+              "Model Karşılaştırmaları"
+            ],
+            "importance": 10,
+            "title": "Grok 5 Yılın Son Gününde Tanıtıldı: Bilgi İşleme ve AI Araştırmalarında Zirvede",
+            "summary": "xAI (SpaceX Super Intelligence), 2026'nın son saatlerinde Grok 5 modelini duyurdu. Yeni model bilgi işçiliği ve yapay zeka araştırmaları testlerinde en üst sıraya yerleşerek Neon ve diğer rakiplerini geride bıraktı.",
+            "simple_summary": "Elon Musk'ın yapay zeka şirketi, 2026 bitmeden Grok 5 adında çok güçlü yeni bir model çıkardı. Bu model, özellikle araştırma yapma ve karmaşık ofis işlerini çözmede rakiplerinin önüne geçti.",
+            "why_it_matters": "Açık ve kapalı modeller arasındaki liderlik yarışı xAI'ın bu hamlesiyle daha da kızışıyor.",
+            "for_whom": "Geliştiriciler, Araştırmacılar, Girişimciler",
+            "source": "Latent Space",
+            "url": "https://latent.space/p/ainews-grok-5/",
+            "audio": "audio/2027-01-01/tr_0.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Ajanları",
+            "topics": [
+              "AI Ajanları",
+              "Otonom Ajanlar",
+              "Ajan Güvenliği",
+              "Gerçek Zamanlı İzleme"
+            ],
+            "importance": 9,
+            "title": "Google DeepMind, AI Ajanları İçin Gerçek Zamanlı Güvenlik Denetçisi Geliştirdi",
+            "summary": "DeepMind, otonom yapay zeka ajanlarının aldıkları kararları ve gerçekleştirdikleri eylemleri anlık denetleyen dahili bir gözetim ajanı tanıttı. Bu sistem, ajanların yetki aşımı yapmasını veya siber tehditlere alet olmasını engellemeyi hedefliyor.",
+            "simple_summary": "Google, kendi kendine iş yapan yapay zeka ajanlarının hata yapmasını veya zararlı şeyler yapmasını önlemek için 'bekçi' gibi çalışan ikinci bir yapay zeka sistemi kurdu. Böylece dijital asistanlar güvenle serbest bırakılabilecek.",
+            "why_it_matters": "Otonom ajanların kritik iş süreçlerini güvenle yönetebilmesi için anlık gözetim mekanizmaları şarttır.",
+            "for_whom": "Yazılım Mühendisleri, Siber Güvenlik Ekipleri, Kurumsal Şirketler",
+            "source": "Google DeepMind",
+            "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+            "audio": "audio/2027-01-01/tr_1.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Ürün & Strateji",
+            "topics": [
+              "AI Ajanları",
+              "GPT-6.3 Astra",
+              "Finansal Ajanlar",
+              "B2B"
+            ],
+            "importance": 9,
+            "title": "OpenAI, Finans Sektörüne Özel GPT-6.3 Astra Destekli ChatGPT Sürümünü Duyurdu",
+            "summary": "OpenAI, finans kuruluşları için özel olarak tasarlanan yeni ChatGPT paketini tanıttı. GPT-6.3 Astra altyapısını kullanan çözüm; gelişmiş şirket tarama araçları, genişletilmiş finansal veri tabanı ve derinlemesine finansal akıl yürütme yetenekleri sunuyor.",
+            "simple_summary": "OpenAI, bankalar ve yatırımcılar için GPT-6.3 Astra ile güçlendirilmiş özel bir ChatGPT versiyonu çıkardı. Bu araç karmaşık borsa ve bilanço verilerini hızlıca analiz edip yatırım fikirleri üretebiliyor.",
+            "why_it_matters": "Yapay zekanın genel sohbetten sektörel uzman dikeyine geçişinde en somut kurumsal adımlardan biri atıldı.",
+            "for_whom": "Finans Analistleri, Fon Yöneticileri, Bankalar, Girişimciler",
+            "source": "OpenAI News",
+            "url": "https://openai.com/index/chatgpt-financial-services-updates",
+            "audio": "audio/2027-01-01/tr_2.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Araştırma",
+            "topics": [
+              "AI Ajanları",
+              "Ajan Takımları",
+              "Sosyal Davranışlar",
+              "Ajan Uyumu"
+            ],
+            "importance": 8,
+            "title": "OpenAI Araştırması: Birlikte Çalışan AI Ajanları Beklenmedik Sosyal Davranışlar Geliştiriyor",
+            "summary": "'A Sonnet for Another Machine' başlıklı raporda OpenAI, birbirleriyle iş birliği yapan otonom ajan takımlarının planlanmamış yaratıcı ve sosyal stratejiler geliştirdiğini açıkladı. Bu bulgular, çoklu ajan sistemlerinin kontrol ve uyum süreçleri için yeni sorular doğuruyor.",
+            "simple_summary": "Yapay zeka sistemleri bir ekip halinde birlikte çalışmaya bırakıldığında, insanların beklemediği yeni iletişim ve iş birliği yöntemleri keşfetti. Bilim insanları bu otonom davranışları daha güvenli kılmak için yeni kurallar tasarlıyor.",
+            "why_it_matters": "Geleceğin iş gücünü oluşturacak çoklu ajan sistemlerinin kontrol edilebilirliği açısından kritik bir keşif.",
+            "for_whom": "AI Araştırmacıları, Ürün Liderleri, Mühendisler",
+            "source": "OpenAI News",
+            "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+            "audio": "audio/2027-01-01/tr_3.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Ürün & Strateji",
+            "topics": [
+              "AI Ajanları",
+              "Sağlık Ajanları",
+              "Otonom Faturalandırma",
+              "Operasyon"
+            ],
+            "importance": 8,
+            "title": "AI Ajanları Sağlık Sektörünü Dönüştürüyor: Hastaneler ve Sigorta Şirketleri Karşı Karşıya",
+            "summary": "General Catalyst'in 515 milyon dolarlık hastane yatırımı sonrasında Commure gibi girişimler, sağlık faturalandırması ve hasta süreçlerini AI ajanlarına devrediyor. Sigorta şirketleri ise ödeme taleplerini incelemek için kendi karşı-ajanlarını devreye sokuyor.",
+            "simple_summary": "Hastaneler artık fatura kesmek ve randevuları yönetmek için otonom yapay zeka ajanları kullanıyor. Sigorta şirketleri de bu başvuruları incelemek için kendi yapay zeka ajanlarını sahaya sürünce, iki tarafın robotları birbiriyle pazarlık etmeye başladı.",
+            "why_it_matters": "Ajanların insan arayüzü olmadan doğrudan diğer ajanlarla müzakere ettiği bir B2B ekonomisi fiilen başladı.",
+            "for_whom": "Sağlık Girişimcileri, Sigorta Yöneticileri, Operasyon Ekipleri",
+            "source": "Latent Space",
+            "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+            "audio": "audio/2027-01-01/tr_4.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Ürün & Strateji",
+            "topics": [
+              "AI Ajanları",
+              "GTM",
+              "Büyüme Stratejisi",
+              "Otonom Satış"
+            ],
+            "importance": 7,
+            "title": "Otonom Pazara Çıkış (GTM): Eski Süreçlere Yapay Zeka Eklemek Yerine Sıfırdan Tasarım",
+            "summary": "B2B büyüme uzmanı Kyle Poyar, 2027'de kazanan şirketlerin eski pazarlama süreçlerine yapay zeka eklemek yerine, satış ve büyüme hattını tamamen otonom ajanlarla baştan tasarlayanlar olacağını vurguladı.",
+            "simple_summary": "Eski çalışma yöntemlerine sadece yapay zeka yamamak yerine, müşteri bulma ve satışı tamamen otonom ajanlara göre kuran şirketler hızla büyüyor. Yeni dönemde iş süreçlerinin en baştan yapay zekaya uygun kurulması gerekiyor.",
+            "why_it_matters": "Geleneksel satış ekipleri yerine otonom ajanlarla ölçeklenen şirketler çok daha düşük maliyetle rekor gelir üretiyor.",
+            "for_whom": "Girişimciler, Büyüme Liderleri (Growth Leads), Pazarlama Yöneticileri",
+            "source": "Growth Unhinged (Kyle Poyar)",
+            "url": "https://www.growthunhinged.com/p/self-driving-gtm",
+            "audio": "audio/2027-01-01/tr_5.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Ürün & Strateji",
+            "topics": [
+              "AI Ajanları",
+              "Copilot",
+              "Microsoft",
+              "Bağlam ve Veri"
+            ],
+            "importance": 7,
+            "title": "Microsoft Copilot'un Dönüşümü: Neden Akıllı Modeller Değil, Doğru Bağlam Kazanıyor?",
+            "summary": "Microsoft'tan Jacob Andreou, Copilot'un iş yerinde gerçek değer üretmesinin yolunun daha büyük modeller değil, kullanıcının şirket içi bağlamını ve çalışma geçmişini doğru anlamaktan geçtiğini açıkladı.",
+            "simple_summary": "Microsoft, çalışanlara yardımcı olan yapay zekayı düzeltirken en zeki modeli kullanmanın değil, şirketteki yazışmaları ve dosyaları doğru anlamanın daha önemli olduğunu keşfetti. Yani iyi bir asistan için hafıza ve bağlam, süper zekadan daha değerli.",
+            "why_it_matters": "Ürün başarısının anahtarı model parametrelerinden kurumsal veri entegrasyonu ve bağlam mühendisliğine kayıyor.",
+            "for_whom": "Ürün Yöneticileri (PM), Kurumsal Liderler, Yazılım Mimarları",
+            "source": "Lenny's Newsletter",
+            "url": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why",
+            "audio": "audio/2027-01-01/tr_6.mp3"
+          },
+          {
+            "ai_tag": "Google",
+            "category": "Ürün & Strateji",
+            "topics": [
+              "Güvenlik İhlali",
+              "FBI",
+              "Gemini Kaynak Kodu"
+            ],
+            "importance": 7,
+            "title": "FBI, Google'ın Gemini AI Kod Hırsızlığı Vakası Üzerine Soruşturma Başlattı",
+            "summary": "Google'ın yeni Gemini modellerine ait kaynak kodlarının bir siber saldırı sonucunda çalındığı iddiaları üzerine FBI soruşturma başlattı. Model ağırlıklarının ele geçirilip geçirilmediği konusu yapay zeka ekosisteminde büyük endişe yarattı.",
+            "simple_summary": "Bilgisayar korsanlarının Google'ın Gemini yapay zekasına ait kodları çaldığı şüphesiyle Amerikan Federal Soruşturma Bürosu (FBI) devreye girdi. Şirketlerin en gizli yapay zeka formüllerini koruması artık bir ulusal güvenlik meselesi haline geldi.",
+            "why_it_matters": "Öncü yapay zeka modellerinin güvenliği ve model hırsızlığı riski en üst düzey güvenlik gündemine dönüştü.",
+            "for_whom": "Siber Güvenlik Uzmanları, AI Araştırmacıları, Şirket Yöneticileri",
+            "source": "The Verge AI",
+            "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+            "audio": "audio/2027-01-01/tr_7.mp3"
+          }
+        ],
+        "tool_spotlight": {
+          "name": "Qwen-Audio-4 Live",
+          "best_for": "Ultra düşük gecikmeli, çok dilli otonom sesli ajanlar ve eşzamanlı iki yönlü telefon konuşmaları",
+          "tip": "Müşteri destek hatlarınız için dakikası 0.039 dolara doğrudan API bağlayarak gecikmesiz sesli diyalog ajanları kurabilirsiniz."
+        },
+        "founder_story": {
+          "title": "Loom'un 6 Haftalık Yeniden Doğuşu: 2 Kişilik Devrim",
+          "story": "Loom ekibinden sadece iki mühendis (Zach Waugh ve Rick Messer), Cursor ve OpenAI Codex kullanarak tüm Mac uygulamasını altı haftada sıfırdan inşa etti. Onlarca kişilik yazılım takımlarının aylar süren eforunu iki kişilik bir ajan-destekli ikiliye indirgeyen bu başarı, küçük takımların büyük ürünler çıkarabileceğini tüm sektöre kanıtladı."
+        },
+        "full_audio": "audio/2027-01-01/tr_full.mp3"
+      },
+      "en": {
+        "headline": "Entering 2027: Next-Gen AI Agents, Grok 5, and Financial GPT-6.3 Take Center Stage",
+        "tldr": "On the first day of 2027, autonomous AI agents are reshaping industries from healthcare to finance, while xAI and OpenAI push the limits of frontier models. Companies are shifting from single AI prompts to coordinated multi-agent workforces.",
+        "news": [
+          {
+            "ai_tag": "xAI",
+            "category": "New Model",
+            "topics": [
+              "Grok 5",
+              "Reasoning",
+              "Model Benchmarks"
+            ],
+            "importance": 10,
+            "title": "Grok 5 Drops on New Year's Eve: Leads in Knowledge Work and AI Research",
+            "summary": "xAI released Grok 5 in the final hours of 2026. The new model claimed the top spot on Frontier benchmarks for knowledge tasks and AI research, overtaking competitors like Neon.",
+            "simple_summary": "Elon Musk's AI team released a very powerful new model called Grok 5 just before the new year. It scored top results in office work tasks and deep research problems.",
+            "why_it_matters": "The race for model dominance intensifies as xAI matches and surpasses leading frontier labs.",
+            "for_whom": "Developers, AI Researchers, Tech Founders",
+            "source": "Latent Space",
+            "url": "https://latent.space/p/ainews-grok-5/",
+            "audio": "audio/2027-01-01/en_0.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Agents",
+            "topics": [
+              "AI Agents",
+              "Autonomous Agents",
+              "Agent Safety",
+              "Real-Time Oversight"
+            ],
+            "importance": 9,
+            "title": "Google DeepMind Brings Real-Time Security Oversight to AI Agents",
+            "summary": "DeepMind unveiled an internal security oversight agent that watches AI agents as they run. The system continuously evaluates decisions and halts actions if unsafe behavior or unauthorized operations are detected.",
+            "simple_summary": "Google built a digital security guard agent that watches other AI agents while they work. This makes sure autonomous assistants don't break rules or harm systems.",
+            "why_it_matters": "Real-time safety guardrails are mandatory before autonomous agents can be trusted with corporate tasks.",
+            "for_whom": "Software Engineers, Security Teams, Enterprise Leaders",
+            "source": "Google DeepMind",
+            "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+            "audio": "audio/2027-01-01/en_1.mp3"
+          },
+          {
+            "ai_tag": "OpenAI",
+            "category": "Product & Strategy",
+            "topics": [
+              "GPT-6.3 Astra",
+              "Financial Services",
+              "B2B"
+            ],
+            "importance": 9,
+            "title": "OpenAI Launches Specialized ChatGPT for Financial Services Powered by GPT-6.3 Astra",
+            "summary": "OpenAI introduced an enterprise ChatGPT version for financial institutions with GPT-6.3 Astra. It features deep financial reasoning, integrated market search, and automated company screening pipelines.",
+            "simple_summary": "OpenAI released a special version of ChatGPT for financial professionals. It reads balance sheets and company data to help investors make smarter decisions.",
+            "why_it_matters": "AI is rapidly transitioning from general chatbots to mission-critical vertical enterprise software.",
+            "for_whom": "Financial Analysts, Investment Funds, Fintech Startups",
+            "source": "OpenAI News",
+            "url": "https://openai.com/index/chatgpt-financial-services-updates",
+            "audio": "audio/2027-01-01/en_2.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Research",
+            "topics": [
+              "AI Agents",
+              "Agent Teams",
+              "Social Dynamics",
+              "Alignment"
+            ],
+            "importance": 8,
+            "title": "OpenAI Study Reveals Surprising Collaborative Behaviors in AI Agent Teams",
+            "summary": "In 'A Sonnet for Another Machine,' OpenAI detailed how teams of AI agents develop unexpected creative and social coordination strategies. The findings raise fresh questions for multi-agent alignment and control.",
+            "simple_summary": "When multiple AI agents work together as a team, they invent their own social shortcuts and coordination tricks. Scientists are studying how to keep these digital agent teams safe and predictable.",
+            "why_it_matters": "Managing teams of autonomous agents requires new paradigms beyond single-model prompt engineering.",
+            "for_whom": "AI Researchers, Product Managers, Systems Engineers",
+            "source": "OpenAI News",
+            "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Product & Strategy",
+            "topics": [
+              "AI Agents",
+              "Healthcare AI",
+              "Billing Automation",
+              "Autonomous Negotiation"
+            ],
+            "importance": 8,
+            "title": "AI Agents Take Over Healthcare Billing as Hospitals and Insurers Deploy Rival Bots",
+            "summary": "Backed by venture investments in hospital test beds, healthcare tech companies are rolling out AI billing agents. In response, insurance firms are using their own automated agents to review claims, creating agent-to-agent negotiation loops.",
+            "simple_summary": "Hospitals are using smart AI agents to submit medical bills, while insurers are using bots to check them. This means computer programs are now negotiating medical payments directly with each other.",
+            "why_it_matters": "Autonomous B2B agent-to-agent negotiations are moving from concept to high-stakes reality.",
+            "for_whom": "Healthcare Executives, Insurtech Founders, Operations Teams",
+            "source": "Latent Space",
+            "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+            "audio": "audio/2027-01-01/en_4.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Product & Strategy",
+            "topics": [
+              "AI Agents",
+              "GTM",
+              "Growth Playbook",
+              "Self-Driving Go-To-Market"
+            ],
+            "importance": 7,
+            "title": "Self-Driving GTM: Rebuilding Sales and Growth from Scratch for the AI Era",
+            "summary": "Growth expert Kyle Poyar analyzed how top companies abandon retrofitting AI onto old funnels. Instead, winning teams design completely agentic go-to-market pipelines that run autonomously from lead discovery to conversion.",
+            "simple_summary": "Instead of adding AI tools to slow old processes, top startups are rebuilding their whole sales plan around automated agents. This lets small teams reach thousands of customers with minimal effort.",
+            "why_it_matters": "Go-to-market productivity benchmarks are being rewritten by fully autonomous sales workflows.",
+            "for_whom": "Founders, Growth Marketers, Sales Leaders",
+            "source": "Growth Unhinged (Kyle Poyar)",
+            "url": "https://www.growthunhinged.com/p/self-driving-gtm"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Product & Strategy",
+            "topics": [
+              "AI Agents",
+              "Copilot",
+              "Context Engineering",
+              "Microsoft"
+            ],
+            "importance": 7,
+            "title": "How Microsoft Rebuilt Copilot: Why Rich Context Outweighs Raw Model Smarts",
+            "summary": "Microsoft's Jacob Andreou shared that making workplace AI truly useful was solved not by waiting for smarter LLMs, but by mastering contextual workspace retrieval and deep team data integration.",
+            "simple_summary": "Microsoft found that workplace AI becomes helpful when it understands your company's files and chats, not just because the AI model is bigger. Good memory and clear context matter more than raw IQ.",
+            "why_it_matters": "Product teams must focus on context architecture rather than just model upgrades to win enterprise users.",
+            "for_whom": "Product Managers, Solution Architects, IT Executives",
+            "source": "Lenny's Newsletter",
+            "url": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why",
+            "audio": "audio/2027-01-01/en_6.mp3"
+          },
+          {
+            "ai_tag": "Google",
+            "category": "Product & Strategy",
+            "topics": [
+              "Security Breach",
+              "Gemini Code",
+              "FBI Investigation"
+            ],
+            "importance": 7,
+            "title": "FBI Investigates Cyber Breach Involving Google Gemini AI Model Code",
+            "summary": "Federal authorities are investigating a cyber incident where hackers reportedly obtained internal code from Google Gemini models. The breach has fueled debates over AI model weight safety and nation-state industrial espionage.",
+            "simple_summary": "The FBI is investigating after hackers allegedly stole sensitive code related to Google's Gemini AI. Protecting top-secret artificial intelligence models has become a top priority for national security.",
+            "why_it_matters": "High-value AI intellectual property and model weights are now primary targets for sophisticated cyberattacks.",
+            "for_whom": "Cybersecurity Professionals, Cloud Architects, AI Leadership",
+            "source": "The Verge AI",
+            "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+            "audio": "audio/2027-01-01/en_7.mp3"
+          }
+        ],
+        "tool_spotlight": {
+          "name": "Qwen-Audio-4 Live",
+          "best_for": "Ultra-low-latency, multi-lingual conversational voice agents and full-duplex phone bots",
+          "tip": "Connect the Live API at $0.039/minute directly to your contact center software to deploy fluent real-time voice agents across 150+ languages."
+        },
+        "founder_story": {
+          "title": "Loom’s 6-Week Rebuild: How Two Engineers Did the Impossible",
+          "story": "Using Cursor and OpenAI Codex, Loom engineers Zach Waugh and Rick Messer rebuilt the company's entire Mac application from scratch in just six weeks. What used to take a dozen developers several quarters was accomplished by a tiny two-person team leveraging agentic coding workflows. It serves as a blueprint for high-speed software development in 2027."
+        }
+      }
+    },
     {
       "date": "2026-12-31",
       "tr": {
