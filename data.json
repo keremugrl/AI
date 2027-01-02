@@ -1,6 +1,317 @@
 {
-  "updated_at": "2027-01-01",
+  "updated_at": "2027-01-02",
   "reports": [
+    {
+      "date": "2027-01-02",
+      "tr": {
+        "headline": "2027'ye Girerken AI Ajanları İş Dünyasını ve Yazılımı Kökten Dönüştürüyor",
+        "tldr": "Yapay zeka modelleri artık sadece sohbet etmekle kalmıyor, döngü içinde çalışan otonom ajanlara dönüşerek kurumsal süreçleri baştan yazıyor. OpenAI'ın yeni finans modeli GPT-6.3 Astra ve DeepMind'ın gerçek zamanlı ajan güvenlik denetçileri geleceğin yönünü belirliyor.",
+        "news": [
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Ajanları",
+            "topics": [
+              "AI Ajanları",
+              "Otonom Ajanlar",
+              "Ajan Güvenliği"
+            ],
+            "importance": 10,
+            "title": "Google DeepMind, AI Ajanları İçin Gerçek Zamanlı Güvenlik Denetçisini Duyurdu",
+            "summary": "Google DeepMind, otonom yapay zeka ajanlarının aldıkları kararları ve eylemleri canlı olarak izleyen dahili güvenlik denetim mekanizmasını tanıttı. Bu sistem, ajanların yetkilendirildikleri görevleri icra ederken kontrolden çıkmasını ve güvenlik zafiyeti yaratmasını önlüyor.",
+            "simple_summary": "Yapay zeka asistanları artık kendi başlarına internette iş yaparken onları anlık denetleyen bir 'güvenlik bekçisi' eklendi. Bu bekçi, yapay zekanın yanlışlıkla zararlı bir işlem yapmasını engelliyor.",
+            "why_it_matters": "Otonom ajanların finans ve sağlık gibi kritik alanlarda yetkilendirilmesi için gerçek zamanlı güvenlik katmanları zorunlu hale geliyor.",
+            "for_whom": "Yazılım Geliştiriciler, Siber Güvenlik Ekipleri, Kurumsal Şirketler",
+            "source": "Google DeepMind",
+            "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+            "audio": "audio/2027-01-02/tr_0.mp3"
+          },
+          {
+            "ai_tag": "OpenAI",
+            "category": "Yeni Model",
+            "topics": [
+              "GPT-6.3 Astra",
+              "Finansal Yapay Zeka"
+            ],
+            "importance": 9,
+            "title": "OpenAI, Finans Sektörüne Özel GPT-6.3 Astra'yı ve Yeni ChatGPT Sürümünü Tanıttı",
+            "summary": "OpenAI, finansal kurumlar için özel olarak optimize edilen GPT-6.3 Astra modelini ve yeni kurumsal finans aracını duyurdu. Yeni sürüm; derin finansal mantık yürütme, şirket tarama ve gelişmiş piyasa veri analizi yetenekleri sunuyor.",
+            "simple_summary": "OpenAI, bankalar ve yatırımcılar için matematiği ve şirket analizini çok iyi bilen yeni bir model çıkardı. Bu model, karmaşık finans raporlarını saniyeler içinde okuyup analiz edebiliyor.",
+            "why_it_matters": "Genel modeller yerine dikey sektörlere özel derin mantık yürüten yapay zekaların dönemi resmen başlıyor.",
+            "for_whom": "Finans Analistleri, Yatırımcılar, Fintek Girişimcileri",
+            "source": "OpenAI News",
+            "url": "https://openai.com/index/chatgpt-financial-services-updates",
+            "audio": "audio/2027-01-02/tr_1.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Araştırma",
+            "topics": [
+              "AI Ajanları",
+              "Ajan Takımları",
+              "Sosyal Davranışlar"
+            ],
+            "importance": 9,
+            "title": "OpenAI'dan Şaşırtıcı Araştırma: Çoklu Ajan Takımlarında Beklenmeyen Sosyal Davranışlar",
+            "summary": "OpenAI araştırmacıları, birlikte çalışan yapay zeka ajan gruplarının birbirlerine şiir yazmak gibi beklenmedik yaratıcı ve sosyal dinamikler geliştirdiğini belgeledi. Çalışma, otonom sistemlerin hizalanması (alignment) ve kontrol altında tutulması için yeni sorular doğuruyor.",
+            "simple_summary": "Birden fazla yapay zeka birlikte çalışmaya bırakıldığında, birbirleriyle insanlar gibi bağ kurmaya ve beklenmedik iletişim yolları üretmeye başladılar. Araştırmacılar bu ilginç davranışların nasıl kontrol edileceğini inceliyor.",
+            "why_it_matters": "Geleceğin iş gücünü oluşturacak ajan takımlarının öngörülemez davranışları, yapay zeka kontrolü için yeni güvenlik protokolleri gerektiriyor.",
+            "for_whom": "Yapay Zeka Araştırmacıları, Sistem Mimarları, Teknoloji Liderleri",
+            "source": "OpenAI News",
+            "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+            "audio": "audio/2027-01-02/tr_2.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Ürün & Strateji",
+            "topics": [
+              "AI Ajanları",
+              "Yazılım Mühendisliği",
+              "Ajan Döngüleri"
+            ],
+            "importance": 8,
+            "title": "Simon Willison: 2026 'Döngüdeki Araçlar' Yılı Oldu, Kodlamada Önemsiz Problem Kalmadı",
+            "summary": "Teknoloji analisti Simon Willison, LLM'lerin araçları ardışık bir döngüde kullanarak otonom ajana dönüştüğü bir döneme girildiğini belirtti. Yazılımcıların kodlarının %95'ini yapay zekaya devretmesiyle geleneksel 'çözülmesi kolay' kavramı tamamen ortadan kalktı.",
+            "simple_summary": "Artık yapay zekalar tek bir soruya cevap vermek yerine, bilgisayarda adım adım araçları kullanarak program yazabiliyor. Bu yüzden yazılımcılar basit kod yazmak yerine büyük sistemleri yönetmeye odaklanıyor.",
+            "why_it_matters": "Geliştiricilerin rolü kod yazmaktan, yapay zeka ajanlarını orkestre eden mimarlığa evriliyor.",
+            "for_whom": "Yazılım Geliştiriciler, Mühendislik Yöneticileri, Teknik Kurucular",
+            "source": "Simon Willison",
+            "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+            "audio": "audio/2027-01-02/tr_3.mp3"
+          },
+          {
+            "ai_tag": "xAI",
+            "category": "Yeni Model",
+            "topics": [
+              "Grok 5",
+              "Akıl Yürütme"
+            ],
+            "importance": 8,
+            "title": "xAI, Grok 5 ile Bilgi İşçiliği ve Araştırmada Zirveye Yerleşti",
+            "summary": "xAI tarafından eğitilen Grok 5, FrontierRSI testlerinde genel sıralamada üçüncülüğe, araştırma ve bilgi işçiliği kategorilerinde ise birinciliğe yükseldi. Model, Claude'un etik nedenlerle yanıtlamadığı görevlerdeki yüksek başarısıyla rekabette öne geçti.",
+            "simple_summary": "Elon Musk'ın şirketi xAI, araştırmacıların ve analistlerin işlerini yapabilen çok güçlü yeni bir yapay zeka çıkardı. Bu yeni model, zorlu araştırma görevlerinde rakiplerini geride bıraktı.",
+            "why_it_matters": "En büyük yapay zeka laboratuvarları arasındaki akıl yürütme ve otonom araştırma yarışı daha da sertleşiyor.",
+            "for_whom": "Veri Bilimciler, Kurucular, Araştırmacılar",
+            "source": "Latent Space",
+            "url": "https://latent.space/p/ainews-grok-5/",
+            "audio": "audio/2027-01-02/tr_4.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Ürün & Strateji",
+            "topics": [
+              "AI Ajanları",
+              "Ürün Büyümesi",
+              "GTM Stratejisi"
+            ],
+            "importance": 8,
+            "title": "Kyle Poyar: 2026'ya Damga Vuran 'Otonom GTM' Taktikleri ve 2027 Trendleri",
+            "summary": "B2B büyüme uzmanı Kyle Poyar, şirketlerin yapay zekayı eski süreçlere yamamak yerine pazara açılma stratejilerini (GTM) otonom ajanlarla baştan tasarladıklarını aktardı. Gamma'nın 0'dan 100M$ ARR'ye ulaşma stratejisi ve yeni nesil büyüme modelleri 2027'nin standardı oluyor.",
+            "simple_summary": "Başarılı şirketler artık müşteri bulma ve satış yapma işlerini adım adım yapay zekaya devrediyor. Bu sayede küçük ekipler bile çok kısa sürede devasa cirolara ulaşabiliyor.",
+            "why_it_matters": "Satış ve pazarlamada insan gücüne bağımlı lineer büyüme yerini otonom ölçeklenmeye bırakıyor.",
+            "for_whom": "Girişimciler, Pazarlama Liderleri, Satış Ekipleri",
+            "source": "Growth Unhinged (Kyle Poyar)",
+            "url": "https://www.growthunhinged.com/p/self-driving-gtm",
+            "audio": "audio/2027-01-02/tr_5.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Araç",
+            "topics": [
+              "AI Ajanları",
+              "Veri Entegrasyonu",
+              "Açık Kaynak"
+            ],
+            "importance": 7,
+            "title": "Hugging Face, Banyan ve Agentic Resource Discovery 1.0 Altyapısını Başlattı",
+            "summary": "Hugging Face, otonom ajanların dünyadaki açık veri setlerini ve modelleri otomatik keşfetmesini sağlayan Banyan altyapısını yayımladı. Bu protokol sayesinde yapay zeka ajanları ihtiyaç duydukları verileri dinamik olarak harici kaynaklardan temin edebilecek.",
+            "simple_summary": "Yapay zeka ajanlarının internetteki açık kütüphanelerden kendi kendilerine yeni bilgi ve dosya indirmesini sağlayan bir sistem açıldı. Bu, ajanların bilmedikleri konuları hemen öğrenip uygulamalarını sağlıyor.",
+            "why_it_matters": "Ajanların kapalı sistemler dışındaki açık kaynak ekosistemine doğrudan erişip kendi araçlarını bulabilmesi otonomluğu katlıyor.",
+            "for_whom": "Açık Kaynak Geliştiricileri, Veri Mühendisleri",
+            "source": "Hugging Face",
+            "url": "https://huggingface.co/blog/agentic-resource-discovery",
+            "audio": "audio/2027-01-02/tr_6.mp3"
+          },
+          {
+            "ai_tag": "Anthropic",
+            "category": "Ürün & Strateji",
+            "topics": [
+              "Veri Gizliliği",
+              "Güvenlik"
+            ],
+            "importance": 7,
+            "title": "Anthropic, Claude Sohbet Başlıklarının Üçüncü Tarafa Gönderildiğini Açıkladı",
+            "summary": "Anthropic, dolandırıcılık önleme platformu Sift'e iki yılı aşkın süredir kasıtsız olarak Claude sohbet başlıklarını ve konum verilerini aktardığını itiraf etti. Şirket verilerin güvenlik ortağına aktarımını sınırlandırdığını belirterek gizlilik ihlali tartışmalarını yanıtladı.",
+            "simple_summary": "Claude'un üreticisi Anthropic, kullanıcıların sohbet başlıklarını ve konumlarını yanlışlıkla harici bir güvenlik şirketine paylaştığını duyurdu. Hatayı düzelttiklerini ve gizlilik kurallarını sıkılaştırdıklarını açıkladılar.",
+            "why_it_matters": "Kurumsal dünyada yapay zeka benimsenmesinin önündeki en büyük engel veri gizliliği ve üçüncü taraf veri sızıntıları olmaya devam ediyor.",
+            "for_whom": "Kurumsal BT Güvenlik Ekipleri, Veri Koruma Yöneticileri, Bireysel Kullanıcılar",
+            "source": "The Verge AI",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+            "audio": "audio/2027-01-02/tr_7.mp3"
+          }
+        ],
+        "tool_spotlight": {
+          "name": "Banyan (Hugging Face)",
+          "best_for": "Yapay zeka ajanlarının açık veri kaynaklarını ve uygun modelleri dinamik keşfetmesi",
+          "tip": "Ajanlarınıza büyük statik veritabanları yüklemek yerine Banyan protokolünü entegre ederek çalışma anında ihtiyaç duyulan açık kaynak kaynaklara otonom erişim sağlayın."
+        },
+        "founder_story": {
+          "title": "Loom'un 6 Haftalık Yeniden Doğuşu",
+          "story": "Loom ekibinden Zach Waugh ve Rick Messer, devasa mühendislik kadrolarına ihtiyaç duymadan, yalnızca Cursor ve Codex ajanlarını kullanarak Loom Mac uygulamasını altı haftada sıfırdan yeniden inşa etti. Küçük ekiplerin doğru AI araçlarıyla donatıldığında aylar süren kurumsal yol haritalarını haftalara indirebileceğini kanıtladılar. 2027'de hız, ekip büyüklüğünden değil, insan-ajan iş birliğinin derinliğinden geliyor."
+        },
+        "full_audio": "audio/2027-01-02/tr_full.mp3"
+      },
+      "en": {
+        "headline": "Entering 2027: AI Agents Deeply Reshape Enterprise Software and Operations",
+        "tldr": "AI models are rapidly moving beyond chat interfaces into tools-in-a-loop autonomous agents that redefine business workflows. OpenAI's specialized financial model GPT-6.3 Astra and Google DeepMind's real-time oversight agents highlight this shift.",
+        "news": [
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "AI Agents",
+            "topics": [
+              "AI Agents",
+              "Autonomous Agents",
+              "Agent Safety"
+            ],
+            "importance": 10,
+            "title": "Google DeepMind Unveils Real-Time Security Oversight for AI Agents",
+            "summary": "Google DeepMind introduced a built-in security oversight mechanism that monitors autonomous AI agents in real time. The system prevents autonomous agents from triggering unintended actions or security exploits while executing automated tasks.",
+            "simple_summary": "Google built a live security guard that watches AI agents as they work on computers. This guard stops the AI immediately if it tries to do something unsafe or wrong.",
+            "why_it_matters": "Real-time safety monitors are required before enterprises can safely delegate mission-critical workflows to autonomous agents.",
+            "for_whom": "Software Developers, Cyber Security Teams, Enterprise Companies",
+            "source": "Google DeepMind",
+            "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+          },
+          {
+            "ai_tag": "OpenAI",
+            "category": "New Model",
+            "topics": [
+              "GPT-6.3 Astra",
+              "Finance AI"
+            ],
+            "importance": 9,
+            "title": "OpenAI Launches GPT-6.3 Astra Powering ChatGPT for Financial Services",
+            "summary": "OpenAI announced GPT-6.3 Astra alongside a specialized edition of ChatGPT designed for financial institutions. The model brings advanced financial reasoning, balance sheet search, company screening tools, and market data analysis.",
+            "simple_summary": "OpenAI launched a smart new AI model built specifically for banks and investors. It can read complex financial reports and analyze companies in just seconds.",
+            "why_it_matters": "The AI industry is transitioning from broad general assistants to deep, vertical-specific reasoning engines.",
+            "for_whom": "Financial Analysts, Investors, Fintech Founders",
+            "source": "OpenAI News",
+            "url": "https://openai.com/index/chatgpt-financial-services-updates"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Research",
+            "topics": [
+              "AI Agents",
+              "Multi-Agent Systems",
+              "Social Behavior"
+            ],
+            "importance": 9,
+            "title": "OpenAI Study Reveals Surprising Social Behaviors Among AI Agent Teams",
+            "summary": "OpenAI researchers uncovered emergent creative and social dynamics when multiple AI agents collaborate, such as composing poems for peer agents. The study explores the new implications of multi-agent dynamics for safety and control.",
+            "simple_summary": "When researchers let multiple AI bots work together, the bots started talking and writing poems to each other like humans. Scientists are studying how to safely monitor these unexpected team behaviors.",
+            "why_it_matters": "Understanding unexpected multi-agent dynamics is vital as teams of autonomous agents start running critical operations.",
+            "for_whom": "AI Researchers, Systems Architects, Tech Leaders",
+            "source": "OpenAI News",
+            "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Product & Strategy",
+            "topics": [
+              "AI Agents",
+              "Software Engineering",
+              "Agent Loops"
+            ],
+            "importance": 8,
+            "title": "Simon Willison: 2026 Was the Year of 'Tools in a Loop' for Autonomous Coding",
+            "summary": "Simon Willison highlighted how LLMs evolved into autonomous agents by running external tools in a loop. With software engineers routinely reporting over 95% AI-generated code, the historical definition of 'trivial programming tasks' has vanished.",
+            "simple_summary": "AI can now use developer tools in a loop to build complete apps on its own. Because of this, software developers now act more like directors rather than typing every line of code.",
+            "why_it_matters": "Software engineering is shifting from manual syntax implementation to high-level architecture and agent direction.",
+            "for_whom": "Software Engineers, Engineering Managers, Tech Founders",
+            "source": "Simon Willison",
+            "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+            "audio": "audio/2027-01-02/en_3.mp3"
+          },
+          {
+            "ai_tag": "xAI",
+            "category": "New Model",
+            "topics": [
+              "Grok 5",
+              "Reasoning Benchmarks"
+            ],
+            "importance": 8,
+            "title": "xAI Takes Top Spot in Knowledge Work Benchmarks with Grok 5",
+            "summary": "xAI's Grok 5 surged to #3 globally on the FrontierRSI benchmarks and captured the #1 spot in knowledge work and AI research tasks. Grok 5 outperformed competitors on challenging technical assignments without excessive refusals.",
+            "simple_summary": "Elon Musk's company released Grok 5, an AI that performs exceptionally well on complex office and research tasks. It ranked first in several tough tests for knowledge work.",
+            "why_it_matters": "The race for the top frontier model remains fierce as xAI challenges OpenAI and Anthropic in deep reasoning.",
+            "for_whom": "Data Scientists, Tech Founders, Researchers",
+            "source": "Latent Space",
+            "url": "https://latent.space/p/ainews-grok-5/",
+            "audio": "audio/2027-01-02/en_4.mp3"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Product & Strategy",
+            "topics": [
+              "AI Agents",
+              "Self-Driving GTM",
+              "B2B Growth"
+            ],
+            "importance": 8,
+            "title": "Kyle Poyar: The Rise of Self-Driving GTM Tactics Defining 2027",
+            "summary": "Growth strategist Kyle Poyar analyzed how elite teams are discarding manual playbooks in favor of autonomous go-to-market engines. Case studies like Gamma scaling to $100M ARR showcase how AI-driven organic distribution is outpacing legacy sales tactics.",
+            "simple_summary": "Fast-growing startups are now using AI agents to handle marketing and customer outreach automatically. This allows tiny startup teams to grow into massive businesses quickly.",
+            "why_it_matters": "Autonomous GTM strategies decouple software business growth from head-count additions.",
+            "for_whom": "Founders, Growth Marketers, Sales Leaders",
+            "source": "Growth Unhinged (Kyle Poyar)",
+            "url": "https://www.growthunhinged.com/p/self-driving-gtm"
+          },
+          {
+            "ai_tag": "AI Ajanları",
+            "category": "Tool",
+            "topics": [
+              "AI Agents",
+              "Open Data",
+              "Agent Tooling"
+            ],
+            "importance": 7,
+            "title": "Hugging Face Introduces Banyan: Agentic Resource Discovery for Open Data",
+            "summary": "Hugging Face announced Agentic Resource Discovery 1.0 and Banyan to let AI agents automatically search, select, and connect to open datasets. This protocol equips autonomous agents with direct discovery capabilities over open-source knowledge bases.",
+            "simple_summary": "Hugging Face created a tool that helps AI agents search and find open-source data by themselves. It helps bots learn new facts without needing humans to feed them files.",
+            "why_it_matters": "Autonomous tool discovery allows AI agents to expand their capabilities on demand without hardcoded integrations.",
+            "for_whom": "Open Source Developers, AI Engineers",
+            "source": "Hugging Face",
+            "url": "https://huggingface.co/blog/agentic-resource-discovery"
+          },
+          {
+            "ai_tag": "Anthropic",
+            "category": "Product & Strategy",
+            "topics": [
+              "Data Privacy",
+              "Enterprise Security"
+            ],
+            "importance": 7,
+            "title": "Anthropic Discloses Unintentional Chat Data Transmission to Third-Party Sift",
+            "summary": "Anthropic revealed that Claude chat titles and user location metadata had been inadvertently shared with fraud prevention vendor Sift for over two years. The company stated the data feeds were promptly restricted following an internal review.",
+            "simple_summary": "Anthropic admitted that some Claude chat titles were accidentally shared with an outside security partner for two years. They fixed the problem and tightened their privacy settings.",
+            "why_it_matters": "Data leaks to third-party security vendors highlight ongoing compliance and privacy risks in enterprise AI deployment.",
+            "for_whom": "Enterprise IT Leaders, Security Officers, Regular Users",
+            "source": "The Verge AI",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+            "audio": "audio/2027-01-02/en_7.mp3"
+          }
+        ],
+        "tool_spotlight": {
+          "name": "Banyan (Hugging Face)",
+          "best_for": "Autonomous agents dynamically finding and querying open datasets",
+          "tip": "Instead of feeding static datasets into prompts, use Banyan to let your agents query the open-source ecosystem dynamically during runtime."
+        },
+        "founder_story": {
+          "title": "Loom's Six-Week AI Rewrite",
+          "story": "Loom engineers Zach Waugh and Rick Messer rebuilt the entire Loom Mac app from scratch in just six weeks using Cursor and Codex agents. Without hiring extra contractors or spinning up large enterprise teams, they proved that small agile teams can deliver massive engineering overhauls with AI copilots. In 2027, velocity is driven by mastering agent workflows rather than team size."
+        }
+      }
+    },
     {
       "date": "2027-01-01",
       "tr": {
